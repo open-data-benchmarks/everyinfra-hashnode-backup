@@ -1,7 +1,7 @@
 ---
 title: "capability_denied 403 Fix: $0 Charged, 3 Root Causes"
 slug: capability-denied-trial-key-error
-canonical_url: 
+canonical_url: https://everyinfra.com/en/blog/capability-denied-trial-key-error
 hashnode_url: https://everyinfra.hashnode.dev/capability-denied-trial-key-error
 synced_at: 2026-12-18T06:45:20+08:00
 ---
