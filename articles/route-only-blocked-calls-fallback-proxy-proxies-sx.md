@@ -1,7 +1,7 @@
 ---
 title: "Fallback proxy: route only the blocked calls through a residential exit — Architecture & Cost"
 slug: route-only-blocked-calls-fallback-proxy-proxies-sx
-canonical_url: 
+canonical_url: https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx
 hashnode_url: https://everyinfra.hashnode.dev/route-only-blocked-calls-fallback-proxy-proxies-sx
 synced_at: 2026-12-17T21:50:22+08:00
 ---
