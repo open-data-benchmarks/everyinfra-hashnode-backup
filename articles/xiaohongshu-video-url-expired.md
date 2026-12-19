@@ -3,7 +3,7 @@ title: "Xiaohongshu Video URLs Expired: sign, t & HEAD Fixes"
 slug: xiaohongshu-video-url-expired
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-video-url-expired
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-video-url-expired
-synced_at: 2026-12-19T22:14:22+08:00
+synced_at: 2026-12-20T03:22:30+08:00
 ---
 
 Three distinct root causes trigger expired-looking RedNote (`xiaohongshu`) MP4 failures: a rotated CDN host path, a CDN rejecting `HEAD` while streaming `GET`, or an expired `sign`/`t` query pair. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Every diagnostic probe below ran at `$0.005556` per valid resolution on [EveryInfra Xiaohongshu Video API](https://everyinfra.com/en/xiaohongshu-api/video?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) (zero charge on `$0` `422` parameter errors).
@@ -609,3 +609,13 @@ Verification note: we checked this article against the EveryInfra catalog (read 
 *Originally published on the EveryInfra blog: [Xiaohongshu video URL expired: sign, t and HEAD checks tested on the most stable Xiaohongshu (RedNote) API](https://everyinfra.com/en/blog/xiaohongshu-video-url-expired). This article was written with AI assistance; numbers come from direct API runs and cited vendor references.*
 
 Next step: Explore live payloads and USD rates on [Xiaohongshu Video API](https://everyinfra.com/en/xiaohongshu-api/video?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) or jump straight to the [EveryInfra Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).
+
+### Deep-Dive Xiaohongshu (RedNote) Engineering Guides (Live Endpoints & Cost Telemetry)
+
+- [Search API: Filters, Sort & Cursor Pagination](https://everyinfra.com/en/blog/xiaohongshu-search-api-filters-sort-pagination?ref=c1-hashnode-b3) — `keyword`, `sort`, `date_range`, `content_type`, and `xsec_token` retention
+- [Comments Batch Export (`comments_batch`) Guide](https://everyinfra.com/en/blog/xiaohongshu-comments-batch-export-api-guide?ref=c1-hashnode-b3) — 1–20 URLs/call, `billed_by: "urls"`, `partial`/`missed`, and nested `sub_comments`
+- [Pugongying Creator Square API (`pgy_content_square`)](https://everyinfra.com/en/blog/xiaohongshu-pugongying-influencer-creator-api?ref=c1-hashnode-b3) — screening creator `view_count`, `is_ad`, and follower tiers at `$16.00/1K`
+- [Brand Sentiment & Hashtag Monitoring API](https://everyinfra.com/en/blog/xiaohongshu-brand-sentiment-hashtag-monitoring-api?ref=c1-hashnode-b3) — crisis alerting & deduplicated comment ingest
+- [Competitor Tracking (`user_posts`) API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=c1-hashnode-b3) — cursor pagination & content delta diffs
+- [E-Commerce Product Search & Buyer Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=c1-hashnode-b3) — `product_search`, `product_detail`, and `reviews` (`rating`, `service_rating`, `logistics_rating`)
+- [10-Provider Cost Benchmark (100K/1M calls/mo)](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=c1-hashnode-b3) & [Qovia Xiaohongshu API Alternative](https://everyinfra.com/en/blog/qovia-xiaohongshu-api-alternative?ref=c1-hashnode-b3)
