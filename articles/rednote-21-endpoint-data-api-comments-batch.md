@@ -3,7 +3,7 @@ title: "RedNote (Xiaohongshu) 21-Endpoint Data API: Bulk Notes & `comments_batch
 slug: rednote-21-endpoint-data-api-comments-batch
 canonical_url: https://everyinfra.com/en/xiaohongshu-api
 hashnode_url: https://everyinfra.hashnode.dev/rednote-21-endpoint-data-api-comments-batch
-synced_at: 2026-12-20T00:18:11+08:00
+synced_at: 2026-12-20T03:22:26+08:00
 ---
 
 **TL;DR:** Collect public Xiaohongshu (RedNote) notes, `xsec_token` share links, batch comments across up to `20` notes per call (`comments_batch`), and e-commerce product reviews via stateless HTTPS calls—`20` sync endpoints at **`$5.56 / 1K`** (`$0.005556`) and creator-square discovery (`pgy_content_square`) at **`$16.00 / 1K`** (`$0.016`), with `$0/mo` subscription and zero login cookies.
@@ -106,3 +106,13 @@ def export_brand_notes_and_comments(keyword: str, max_notes: int = 20) -> dict:
 - **MCP Integration**: All `21` Xiaohongshu endpoints are simultaneously callable from Claude Code, Cursor, or ChatGPT via the single remote MCP gateway `https://api.everyinfra.com/mcp`.
 
 Inspect full parameter schemas, response examples, and live USD pricing tiers on the [EveryInfra Xiaohongshu API page](https://everyinfra.com/en/xiaohongshu-api?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-xhs-b1).
+
+### Deep-Dive Xiaohongshu (RedNote) Engineering Guides (Live Endpoints & Cost Telemetry)
+
+- [Search API: Filters, Sort & Cursor Pagination](https://everyinfra.com/en/blog/xiaohongshu-search-api-filters-sort-pagination?ref=c1-xhs-hashnode-b1) — `keyword`, `sort`, `date_range`, `content_type`, and `xsec_token` retention
+- [Comments Batch Export (`comments_batch`) Guide](https://everyinfra.com/en/blog/xiaohongshu-comments-batch-export-api-guide?ref=c1-xhs-hashnode-b1) — 1–20 URLs/call, `billed_by: "urls"`, `partial`/`missed`, and nested `sub_comments`
+- [Pugongying Creator Square API (`pgy_content_square`)](https://everyinfra.com/en/blog/xiaohongshu-pugongying-influencer-creator-api?ref=c1-xhs-hashnode-b1) — screening creator `view_count`, `is_ad`, and follower tiers at `$16.00/1K`
+- [Brand Sentiment & Hashtag Monitoring API](https://everyinfra.com/en/blog/xiaohongshu-brand-sentiment-hashtag-monitoring-api?ref=c1-xhs-hashnode-b1) — crisis alerting & deduplicated comment ingest
+- [Competitor Tracking (`user_posts`) API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=c1-xhs-hashnode-b1) — cursor pagination & content delta diffs
+- [E-Commerce Product Search & Buyer Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=c1-xhs-hashnode-b1) — `product_search`, `product_detail`, and `reviews` (`rating`, `service_rating`, `logistics_rating`)
+- [10-Provider Cost Benchmark (100K/1M calls/mo)](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=c1-xhs-hashnode-b1) & [Qovia Xiaohongshu API Alternative](https://everyinfra.com/en/blog/qovia-xiaohongshu-api-alternative?ref=c1-xhs-hashnode-b1)
