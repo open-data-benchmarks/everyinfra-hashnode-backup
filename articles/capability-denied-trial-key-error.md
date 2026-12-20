@@ -3,7 +3,7 @@ title: "capability_denied 403 Fix: $0 Charged, 3 Root Causes"
 slug: capability-denied-trial-key-error
 canonical_url: https://everyinfra.com/en/blog/capability-denied-trial-key-error
 hashnode_url: https://everyinfra.hashnode.dev/capability-denied-trial-key-error
-synced_at: 2026-12-18T06:45:20+08:00
+synced_at: 2026-12-20 12:26 SGT
 ---
 
 > **Key benchmarks (measured):**
@@ -101,7 +101,7 @@ EveryInfra's live catalog shows why isolating platform domains protects your wal
 | Console restricted key | Console → `API Keys → Restrict access` | Only manually checked products, platforms, and caps | 200 if both checked; 403 if either platform omitted | Shared wallet plus optional per-key USD spend limit | Production isolation by pipeline or AI agent |
 | Standard full-scope key | Console → Create Key (unrestricted) | All enabled products and 121 data platforms | Both `taobao/search` and `xiaohongshu/search` return 200 | Shared wallet (`$10` min top-up, balance never expires) | Multi-platform analytics and sourcing pipelines |
 
-Clearing a single-platform trial-key 403 takes two steps. First, open `API Keys` in the EveryInfra console and create an unrestricted standard key or a key checking both Taobao and Xiaohongshu. Copy the full key immediately because the console displays it only once. Second, confirm your balance on the [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Evaluators can star `everyinfra/everyinfra-agent-plugins` and `everyinfra/seo-skills` on GitHub for `$1` trial credit (valid 24 hours across 121 platforms, no CAPTCHA). For recurring workloads, complete a `$10` minimum non-expiring top-up, swap the new key into your environment, and rerun.
+Clearing a single-platform trial-key 403 takes two steps. First, open `API Keys` in the EveryInfra console and create an unrestricted standard key or a key checking both Taobao and Xiaohongshu. Copy the full key immediately because the console displays it only once. Second, confirm your balance on the [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Evaluators can star `everyinfra/everyinfra-agent-plugins` and `everyinfra/seo-skills` on GitHub for `$1` trial credit (valid 24 hours across 121 platforms). For recurring workloads, complete a `$10` minimum non-expiring top-up, swap the new key into your environment, and rerun.
 
 ## Cause 2: How do you inspect and fix missing console key permissions?
 
@@ -378,7 +378,7 @@ Under [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_
 
 | Tier / Top-Up | Terms & Validity (`2026-12-16` Pricing Page) | `taobao/search` Only (`$0.0135`/call) | `xiaohongshu/search` Only (`$0.00555556` exact) | 1:1 Mixed Pairs (`$0.019056`/pair) | Runway at 500 + 500 / Day | Rate-Limit & Discount Perks |
 | --- | --- | --- | --- | --- | --- | --- |
-| `$1` Free Trial | Star 2 specified GitHub repos, claim in console; valid 24h; no CAPTCHA | 74 calls | 180 calls | 52 pairs (104 calls) | 0.10 days (debugging) | Default 60 RPM account-wide |
+| `$1` Free Trial | Star 2 specified GitHub repos, claim in console; valid 24h | 74 calls | 180 calls | 52 pairs (104 calls) | 0.10 days (debugging) | Default 60 RPM account-wide |
 | `$10` Starter Min | Single minimum top-up; paid balance never expires | 740 calls | 1,800 calls | 524 pairs (1,048 calls) | 1.05 days | Default 60 RPM account-wide |
 | `$50` Growth | Paid balance never expires | 3,703 calls | 9,000 calls | 2,623 pairs (5,246 calls) | 5.25 days | Cumulative `$50` raises account to 180 RPM |
 | `$285.83` (30-Day Bill) | Exact total for 15,000 Taobao + 15,000 Xiaohongshu calls | 15,000 calls (`$202.50`) | 15,000 calls (`$83.33`) | 15,000 pairs (30,000 calls) | 30.00 days | Cumulative `$150` raises account to 600 RPM; list price applies under `$500` |
@@ -390,7 +390,7 @@ Four data and billing boundaries apply to `taobao/search`, `xiaohongshu/search`,
 
 - **Taobao search omits full SKU tables and most sales counts**: Per the [Taobao catalog](https://api.everyinfra.com/api/v1/social/catalog?platform=taobao), plain keyword queries paginate (`page` 1–50) but usually omit `sold_count`. Filtered queries do not paginate past page 1. Queries with `sort=popular`, `price_desc`, or `tmall_only=true` return at most 10 rows. Price-range queries (`min_price`, `max_price`) return up to 20 rows and may include prices outside the range. Pull full SKU variants via [Taobao Product Detail](https://everyinfra.com/en/taobao-api/product_detail?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`taobao/product_detail`). Full-page search results cache for 15 minutes, and identical repeats during that window still bill normally.
 - **Xiaohongshu search leaves some fields for detail calls**: Per the [Xiaohongshu catalog](https://api.everyinfra.com/api/v1/social/catalog?platform=xiaohongshu), `share_count: null` means omitted rather than zero. Some rows return summary text or cover images only. Call [Xiaohongshu Note Detail](https://everyinfra.com/en/xiaohongshu-api/note?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`xiaohongshu/note`) for full galleries and untruncated text. Signed `video_url` links expire, so download media promptly when archiving video.
-- **Trial credit boundaries**: The `$1` GitHub-star trial expires after 24 hours and cannot pay for CAPTCHA solving. It also does not count toward cumulative top-up thresholds (`$50` for 180 RPM). Production schedules should start with a `$10` or `$50` paid balance.
+- **Trial credit boundaries**: The `$1` GitHub-star trial expires after 24 hours and does not count toward cumulative top-up thresholds (`$50` for 180 RPM). Production schedules should start with a `$10` or `$50` paid balance.
 - **Public data only and per-page billing**: EveryInfra returns publicly visible listings and notes, never private seller orders, buyer phone numbers, or internal ad dashboards. Merchants needing private order data should use official APIs, compared in our 2026-11-22 [Taobao API options guide](https://everyinfra.com/en/blog/taobao-data-api-recommendation?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) and 2026-11-24 [Xiaohongshu API options guide](https://everyinfra.com/en/blog/xiaohongshu-api-official-vs-third-party?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Since 2026-11-30, list endpoints bill per page fetched, so multiply keywords by pages rather than row counts.
 
 ## What recent industry changes are tightening API key permissions and token lifetimes?
