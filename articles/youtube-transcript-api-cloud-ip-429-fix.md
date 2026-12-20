@@ -3,7 +3,7 @@ title: "Fix youtube-transcript-api 429 on AWS, GCP & Azure"
 slug: youtube-transcript-api-cloud-ip-429-fix
 canonical_url: https://everyinfra.com/en/blog/youtube-transcript-api-cloud-ip-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/youtube-transcript-api-cloud-ip-429-fix
-synced_at: 2026-12-19T22:14:46+08:00
+synced_at: 2026-12-20T11:38:12+08:00
 ---
 
 ```text
@@ -129,4 +129,4 @@ If a YouTube URL lacks closed captions (`has_transcript: false`), caption lookup
 
 *Originally published on the EveryInfra blog: [Fix youtube-transcript-api 429 & RequestBlocked on Cloud IPs](https://everyinfra.com/en/blog/youtube-transcript-api-cloud-ip-429-fix). This article was written with AI assistance; numbers come from direct API runs and cited vendor references.*
 
-Next step: Explore live payloads and USD rates on [YouTube Transcript API](https://everyinfra.com/en/youtube-api/transcript?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) or jump straight to the [EveryInfra Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).
+Next step: Test caption extraction without signup in the [Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-hashnode-b3), explore live payloads and USD rates on [YouTube Transcript API](https://everyinfra.com/en/youtube-api/transcript?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3), or jump straight to the [EveryInfra Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).
