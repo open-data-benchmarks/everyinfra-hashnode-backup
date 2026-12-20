@@ -1,4 +1,5 @@
 ---
+canonical_url: https://everyinfra.com/en/blog/chatgpt-for-marketing-48-connectors-live-data-gap
 title: "Build a Live ChatGPT for Marketing VoC Pipeline in Python"
 slug: chatgpt-for-marketing-live-voc-pipeline-python
 canonical_url: https://everyinfra.hashnode.dev/chatgpt-for-marketing-live-voc-pipeline-python
