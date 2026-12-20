@@ -3,7 +3,7 @@ title: "Douyin Mall Product Detail API: Live Schema & Pricing"
 slug: douyin-mall-product-detail-api
 canonical_url: https://everyinfra.com/en/blog/douyin-mall-product-detail-api
 hashnode_url: https://everyinfra.hashnode.dev/douyin-mall-product-detail-api
-synced_at: 2026-12-19T22:14:31+08:00
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 **Payload Anatomy & SKU Pricing Benchmark:** Pulling Douyin Mall SKU variants, prices, sales counters, and shop ratings takes one synchronous REST call rather than maintaining headless mobile emulators. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Full schema specs and rates are published in the [EveryInfra Douyin API docs](https://everyinfra.com/en/douyin-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
@@ -532,7 +532,7 @@ Yes, in `sales_trend` on each `douyin/product_search` row: daily units for the l
 1. Read the free catalog at `https://api.everyinfra.com/api/v1/social/catalog?platform=douyin` to check the parameters and fields of `douyin/product_search` and `douyin/product_detail`.
 1. Run the curl search above with a keyword you care about and pick `product_id` values whose leaf category matches.
 1. Read product detail with `douyin/product_detail`. Parameters are on the [Douyin product detail API page](https://everyinfra.com/en/douyin-api/product_detail?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3). You can try search on the [Douyin product search API page](https://everyinfra.com/en/douyin-api/product_search?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
-1. Put the monitor script in a daily scheduled job and estimate the monthly cost with the formula above. Prices are on [/pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
+1. Put the monitor script in a daily scheduled job and estimate the monthly cost with the formula above. Prices are on [/pricing](https://everyinfra.com/app?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication).
 
 Verification note: We checked this guide against four Douyin Shop open platform pages. They are the shop authorization guide, the self-use app authorization flow, the product API common parameter page and the product integration guide. We also checked it against the full text of China's price-marking rules and online trading supervision rules, all read on 2026-12-13. The 5 EveryInfra live calls and 1 deliberate 422 ran on 2026-12-13 between 00:12 and 00:35 SGT. We checked the unit price against the catalog again at 00:39 SGT. This article was written with AI assistance, and we checked each number and quote against the raw responses and source texts.
 

@@ -3,7 +3,7 @@ title: "Xiaohongshu Video URLs Expired: sign, t & HEAD Fixes"
 slug: xiaohongshu-video-url-expired
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-video-url-expired
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-video-url-expired
-synced_at: 2026-12-20T03:22:30+08:00
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 Three distinct root causes trigger expired-looking RedNote (`xiaohongshu`) MP4 failures: a rotated CDN host path, a CDN rejecting `HEAD` while streaming `GET`, or an expired `sign`/`t` query pair. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Every diagnostic probe below ran at `$0.005556` per valid resolution on [EveryInfra Xiaohongshu Video API](https://everyinfra.com/en/xiaohongshu-api/video?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) (zero charge on `$0` `422` parameter errors).
@@ -478,7 +478,7 @@ Some things sit outside what the API does. First, the API returns a play URL and
 
 Third, we did not test whether a saved URL keeps working after a note becomes deleted or private. Fourth, the URL points to Xiaohongshu's video server, which controls resolution and codec. If you need one uniform format, transcode the file after downloading.
 
-The [Xiaohongshu API pricing article](https://everyinfra.com/blog/xiaohongshu-api-pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) lists the prices of the other Xiaohongshu capabilities, and the [pricing page](https://everyinfra.com/pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) lists all prices. For the full flow of search, notes and comments and the cost of each step, see [Xiaohongshu data collection: full flow and cost test](https://everyinfra.com/blog/xiaohongshu-data-collection-search-notes-comments?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
+The [Xiaohongshu API pricing article](https://everyinfra.com/blog/xiaohongshu-api-pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) lists the prices of the other Xiaohongshu capabilities, and the [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication) lists all prices. For the full flow of search, notes and comments and the cost of each step, see [Xiaohongshu data collection: full flow and cost test](https://everyinfra.com/blog/xiaohongshu-data-collection-search-notes-comments?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
 
 ## Does Xiaohongshu publish how long video URLs stay valid?
 

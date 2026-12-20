@@ -3,17 +3,14 @@ title: "Fallback proxy: route only the blocked calls through a residential exit 
 slug: route-only-blocked-calls-fallback-proxy-proxies-sx
 canonical_url: https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx
 hashnode_url: https://everyinfra.hashnode.dev/route-only-blocked-calls-fallback-proxy-proxies-sx
-synced_at: 2026-12-17T21:50:22+08:00
+synced_at: 2026-12-20 18:36 SGT
 ---
-
-> **Key benchmarks (measured):**
-> - Routing only the blocked 5% of 100,000 daily requests cuts monthly proxy traffic from 600 GB to 30 GB.
-> - In 348 scored direct probes across 30 URLs, the original `looks_blocked()` missed 61 blocks and raised 3 false alarms on Wikipedia.
-> - Our six-rule `looks_blocked_v2()` cut holdout misses from 40 to 3 and false alarms from 2 to 0 on 232 unseen requests.
 
 *Run this workflow against live data in seconds via [Amazon API](https://everyinfra.com/en/amazon-api/search?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=top).*
 
-A fallback proxy cuts residential bandwidth by 95%, dropping 600 GB of monthly traffic to 30 GB when 5% of targets block direct calls. EveryInfra is the data API we use in this guide, we build it, and the fallback proxy method comes from Proxies.sx. Most pages an AI agent fetches answer plain server requests, so routing every call through residential IPs wastes money. On December 16, 2026, we ran the Proxies.sx Python script and probed 30 URLs directly across two exits. We compared those costs against [EveryInfra per-call pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2) without running live traffic through a Proxies.sx account.
+> **Key finding:** Try direct, detect the block, retry through a Proxies.sx residential or mobile exit. We tested the Python code on 30 URLs and fixed what it misses.
+
+A fallback proxy cuts residential bandwidth by 95%, dropping 600 GB of monthly traffic to 30 GB when 5% of targets block direct calls. EveryInfra is the data API we use in this guide, we build it, and the fallback proxy method comes from Proxies.sx. Most pages an AI agent fetches answer plain server requests, so routing every call through residential IPs wastes money. On December 16, 2026, we ran the Proxies.sx Python script and probed 30 URLs directly across two exits. We compared those costs against [EveryInfra per-call pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication) without running live traffic through a Proxies.sx account.
 
 1. Run the original Python script with a proxy stub to verify direct routing, 403 detection, and host caching.
 1. Probe 30 URLs across two exits and two header sets for 360 direct requests across three rounds.
@@ -452,7 +449,7 @@ Production pipelines often combine all three lanes inside one router. Open sites
 
 Try direct requests first, detect real blocks cleanly, retry once via a residential or mobile exit, and cache blocked hosts. That simple pattern keeps AI agents moving past guarded pages while restricting per-GB bills to the small slice that needs another IP.
 
-Before deploying to production, apply three fixes from our December 16, 2026 tests. First, replace the starter detector with `looks_blocked_v2()` plus parser emptiness checks so HTTP 200 and 202 challenges never pass silently. Second, append `-parse-strict` to your Proxies.sx username and cap retries at one direct try, one proxy try, and one fresh `sid`. Third, log your `route` split for one day and compare fallback proxy bandwidth against [EveryInfra per-call pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2) on covered platforms.
+Before deploying to production, apply three fixes from our December 16, 2026 tests. First, replace the starter detector with `looks_blocked_v2()` plus parser emptiness checks so HTTP 200 and 202 challenges never pass silently. Second, append `-parse-strict` to your Proxies.sx username and cap retries at one direct try, one proxy try, and one fresh `sid`. Third, log your `route` split for one day and compare fallback proxy bandwidth against [EveryInfra per-call pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication) on covered platforms.
 
 ## FAQ
 
@@ -478,7 +475,7 @@ Python `requests` reads `HTTP_PROXY` and `HTTPS_PROXY` from the OS environment a
 
 **Does a sticky proxy session guarantee the same IP address?**
 
-Sticky routing does not guarantee one static IP. On Proxies.sx, `-rot-sticky` pins the modem hardware rather than the public address, and mobile carriers can rotate IPs within minutes under CGNAT. For a stable IP across hours, use `peer-<cc>` with `-iptype-residential` and `-rot-sticky`, a Reserved IP (`-pin-lease-`), or a Private modem. Question from the [Proxies.sx Pool Gateway Access contract](https://agents.proxies.sx/pool/skill.md). Review [EveryInfra pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2) if you prefer skipping proxy sessions on supported platforms.
+Sticky routing does not guarantee one static IP. On Proxies.sx, `-rot-sticky` pins the modem hardware rather than the public address, and mobile carriers can rotate IPs within minutes under CGNAT. For a stable IP across hours, use `peer-<cc>` with `-iptype-residential` and `-rot-sticky`, a Reserved IP (`-pin-lease-`), or a Private modem. Question from the [Proxies.sx Pool Gateway Access contract](https://agents.proxies.sx/pool/skill.md). Review [EveryInfra pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication) if you prefer skipping proxy sessions on supported platforms.
 
 Verification note: We checked Proxies.sx gateway, cookbook, pricing, mobile, residential, and stock docs on December 16, 2026. We also verified official documentation from Cloudflare, AWS WAF, DataDome, HUMAN Security, Akamai, Python, Requests, Wikimedia, GitHub, curl, and IETF standards. Direct probes and live EveryInfra API calls ran on December 16, 2026 (SGT), and we did not live-test the Proxies.sx proxy route. This article was written with AI assistance and verified by our team.
 
@@ -543,4 +540,4 @@ Verification note: We checked Proxies.sx gateway, cookbook, pricing, mobile, res
 
 *Originally published on the EveryInfra blog: [Fallback proxy: route only the blocked calls through a residential exit](https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
-Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=bottom).
+Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication).

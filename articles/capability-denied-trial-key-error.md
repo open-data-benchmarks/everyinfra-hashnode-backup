@@ -3,7 +3,7 @@ title: "capability_denied 403 Fix: $0 Charged, 3 Root Causes"
 slug: capability-denied-trial-key-error
 canonical_url: https://everyinfra.com/en/blog/capability-denied-trial-key-error
 hashnode_url: https://everyinfra.hashnode.dev/capability-denied-trial-key-error
-synced_at: 2026-12-20 12:26 SGT
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 > **Key benchmarks (measured):**
@@ -18,7 +18,7 @@ HTTP 403 `capability_denied` on `POST /api/v1/social` means your API key passed 
 1. Audited [API documentation](https://everyinfra.com/en/docs?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2#auth) and [OpenAPI v2.0.0](https://api.everyinfra.com/openapi.json) for both 403 scope codes. Both `scope_denied` and `capability_denied` bill `$0`.
 1. Verified read-only `GET /api/v1/account` at 2026-12-16 02:12 SGT. It returns `key.name`, `key.prefix`, `expires_at`, and `balance.total_usd` at `$0` and 0 RPM.
 1. Ran 10 intentional 401, 422, and 400 calls across three timestamps (`02:14`, `02:17`, and `02:21` SGT). Missing headers and query keys returned HTTP 401 `missing_key` in 0.11–0.28 seconds at `$0`.
-1. Ran 3 rounds each of `taobao/search` (`$0.0135`) and `xiaohongshu/search` (`$0.005556`) with a standard key. Using [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) rules, 500 daily calls on each platform total `$285.83` for 30 days.
+1. Ran 3 rounds each of `taobao/search` (`$0.0135`) and `xiaohongshu/search` (`$0.005556`) with a standard key. Using [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication) rules, 500 daily calls on each platform total `$285.83` for 30 days.
 
 > **Key Takeaways**
 >
@@ -81,7 +81,7 @@ curl -s https://api.everyinfra.com/api/v1/account \
   }'
 ```
 
-The `account` payload reveals three extra diagnostic clues. First, `balance` splits `total_usd` into `paid_usd` and `bonus_usd`, showing whether you run on trial credit or paid balance. Second, `rate_limit.requests_per_minute` reports your account-wide cap. Accounts start at 60 RPM and rise automatically to 180 / 600 / 1,800 RPM at `$50` / `$150` / `$750` cumulative top-ups (or via 30-day speed packs). Meanwhile, `key_requests_per_minute` shows any per-key throttle (10 RPM on our shared test key). Third, `usage_24h.this_key` isolates 24-hour volume for that single key, helping teams spot wrong credentials in seconds.
+The `account` payload reveals three extra diagnostic clues. First, `balance` splits `total_usd` into `paid_usd` and `bonus_usd`, showing whether you run on welcome bonus balance or paid USD balance. Second, `rate_limit.requests_per_minute` reports your account-wide cap. Accounts start at 60 RPM and rise automatically to 180 / 600 / 1,800 RPM at `$50` / `$150` / `$750` cumulative top-ups (or via 30-day speed packs). Meanwhile, `key_requests_per_minute` shows any per-key throttle (10 RPM on our shared test key). Third, `usage_24h.this_key` isolates 24-hour volume for that single key, helping teams spot wrong credentials in seconds.
 
 ![Screenshot of the EveryInfra OpenAPI v2.0.0 Social403 response schema paired with a redacted GET /api/v1/account JSON response, highlighting fault, retryable, next_steps, key.name, and key.prefix fields.](https://everyinfra.com/articles/capability-denied-trial-key-error/img-openapi-403-screenshot.webp)
 
@@ -101,7 +101,7 @@ EveryInfra's live catalog shows why isolating platform domains protects your wal
 | Console restricted key | Console → `API Keys → Restrict access` | Only manually checked products, platforms, and caps | 200 if both checked; 403 if either platform omitted | Shared wallet plus optional per-key USD spend limit | Production isolation by pipeline or AI agent |
 | Standard full-scope key | Console → Create Key (unrestricted) | All enabled products and 121 data platforms | Both `taobao/search` and `xiaohongshu/search` return 200 | Shared wallet (`$10` min top-up, balance never expires) | Multi-platform analytics and sourcing pipelines |
 
-Clearing a single-platform trial-key 403 takes two steps. First, open `API Keys` in the EveryInfra console and create an unrestricted standard key or a key checking both Taobao and Xiaohongshu. Copy the full key immediately because the console displays it only once. Second, confirm your balance on the [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Evaluators can star `everyinfra/everyinfra-agent-plugins` and `everyinfra/seo-skills` on GitHub for `$1` trial credit (valid 24 hours across 121 platforms). For recurring workloads, complete a `$10` minimum non-expiring top-up, swap the new key into your environment, and rerun.
+Clearing a single-platform trial-key 403 takes two steps. First, open `API Keys` in the EveryInfra console and create an unrestricted standard key or a key checking both Taobao and Xiaohongshu. Copy the full key immediately because the console displays it only once. Second, confirm your balance on the [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication). Evaluators can star `everyinfra/everyinfra-agent-plugins` and `everyinfra/seo-skills` on GitHub for `$1` trial credit (valid 24 hours across 121 platforms). For recurring workloads, complete a `$10` minimum non-expiring top-up, swap the new key into your environment, and rerun.
 
 ## Cause 2: How do you inspect and fix missing console key permissions?
 
@@ -374,7 +374,7 @@ Our 2026-12-16 live calls and catalog confirm both unit rates. `taobao/search` b
 
 ![Stacked and grouped bar chart breaking down the 30-day cost of 500 daily Taobao searches plus 500 daily Xiaohongshu searches: 15,000 Taobao calls account for $202.50 (70.8%), 15,000 Xiaohongshu calls account for $83.33 (29.2%), totaling $285.83 ($9.53/day), with HTTP 403, 401, and 422 error calls shown at $0.](https://everyinfra.com/articles/capability-denied-trial-key-error/fig-05-30d-cost-breakdown-bar.en.light.svg)
 
-Under [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) rules verified on 2026-12-16 SGT and `GET /api/v1/account`, paid balances never expire and cumulative top-ups raise account RPM limits:
+Under [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication) rules verified on 2026-12-16 SGT and `GET /api/v1/account`, paid balances never expire and cumulative top-ups raise account RPM limits:
 
 | Tier / Top-Up | Terms & Validity (`2026-12-16` Pricing Page) | `taobao/search` Only (`$0.0135`/call) | `xiaohongshu/search` Only (`$0.00555556` exact) | 1:1 Mixed Pairs (`$0.019056`/pair) | Runway at 500 + 500 / Day | Rate-Limit & Discount Perks |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -386,11 +386,11 @@ Under [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_
 
 ![Horizontal bar chart comparing call capacity across $1 free trial, $10 minimum top-up, and $50 (180 RPM tier) levels: Taobao-only runs reach 74, 740, and 3,703 calls; Xiaohongshu-only runs reach 180, 1,800, and 9,000 calls; 1:1 mixed workloads reach 52, 524, and 2,623 paired queries.](https://everyinfra.com/articles/capability-denied-trial-key-error/fig-06-topup-runway-chart.en.light.svg)
 
-Four data and billing boundaries apply to `taobao/search`, `xiaohongshu/search`, and the `$1` trial credit:
+Four data and billing boundaries apply to `taobao/search`, `xiaohongshu/search`, and the `$1` welcome bonus:
 
 - **Taobao search omits full SKU tables and most sales counts**: Per the [Taobao catalog](https://api.everyinfra.com/api/v1/social/catalog?platform=taobao), plain keyword queries paginate (`page` 1–50) but usually omit `sold_count`. Filtered queries do not paginate past page 1. Queries with `sort=popular`, `price_desc`, or `tmall_only=true` return at most 10 rows. Price-range queries (`min_price`, `max_price`) return up to 20 rows and may include prices outside the range. Pull full SKU variants via [Taobao Product Detail](https://everyinfra.com/en/taobao-api/product_detail?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`taobao/product_detail`). Full-page search results cache for 15 minutes, and identical repeats during that window still bill normally.
 - **Xiaohongshu search leaves some fields for detail calls**: Per the [Xiaohongshu catalog](https://api.everyinfra.com/api/v1/social/catalog?platform=xiaohongshu), `share_count: null` means omitted rather than zero. Some rows return summary text or cover images only. Call [Xiaohongshu Note Detail](https://everyinfra.com/en/xiaohongshu-api/note?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`xiaohongshu/note`) for full galleries and untruncated text. Signed `video_url` links expire, so download media promptly when archiving video.
-- **Trial credit boundaries**: The `$1` GitHub-star trial expires after 24 hours and does not count toward cumulative top-up thresholds (`$50` for 180 RPM). Production schedules should start with a `$10` or `$50` paid balance.
+- **Welcome bonus boundaries**: The `$1` GitHub-star trial expires after 24 hours and does not count toward cumulative top-up thresholds (`$50` for 180 RPM). Production schedules should start with a `$10` or `$50` paid balance.
 - **Public data only and per-page billing**: EveryInfra returns publicly visible listings and notes, never private seller orders, buyer phone numbers, or internal ad dashboards. Merchants needing private order data should use official APIs, compared in our 2026-11-22 [Taobao API options guide](https://everyinfra.com/en/blog/taobao-data-api-recommendation?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) and 2026-11-24 [Xiaohongshu API options guide](https://everyinfra.com/en/blog/xiaohongshu-api-official-vs-third-party?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Since 2026-11-30, list endpoints bill per page fetched, so multiply keywords by pages rather than row counts.
 
 ## What recent industry changes are tightening API key permissions and token lifetimes?
@@ -440,7 +440,7 @@ Source: Search suggestion `".env changes not taking effect"` and official `pytho
 
 ### Does EveryInfra charge for a 403 `capability_denied` error, and will retrying fix it?
 
-Source: [MDN 403 Forbidden](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403) and EveryInfra [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). No charge (`$0`) and no recovery from retrying. EveryInfra bills `$0` for all 403, 401, 422, and 400 rejections and marks `retryable: false` with `fault: "account"`. Retrying unchanged requests only consumes RPM quota until you update the key or its permissions.
+Source: [MDN 403 Forbidden](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403) and EveryInfra [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication). No charge (`$0`) and no recovery from retrying. EveryInfra bills `$0` for all 403, 401, 422, and 400 rejections and marks `retryable: false` with `fault: "account"`. Retrying unchanged requests only consumes RPM quota until you update the key or its permissions.
 
 ### How can I check which key my script is actually sending without paying for a call?
 
@@ -460,7 +460,7 @@ Source: [EveryInfra OpenAPI v2.0.0](https://api.everyinfra.com/openapi.json) `So
 
 ### How many Taobao and Xiaohongshu searches fit in the `$1` trial vs the `$10` minimum top-up?
 
-Source: EveryInfra [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`2026-12-16`) and live unit rates. The `$1` GitHub-star trial (valid 24 hours) covers 74 `taobao/search` calls (`$0.0135`/call) or 180 `xiaohongshu/search` calls (`$0.00555556` exact, `$0.005556` displayed). The `$10` minimum top-up (balance never expires) covers 740 Taobao searches, 1,800 Xiaohongshu searches, or 524 paired 1:1 queries.
+Source: EveryInfra [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication) (`2026-12-16`) and live unit rates. The `$1` GitHub-star trial (valid 24 hours) covers 74 `taobao/search` calls (`$0.0135`/call) or 180 `xiaohongshu/search` calls (`$0.00555556` exact, `$0.005556` displayed). The `$10` minimum top-up (balance never expires) covers 740 Taobao searches, 1,800 Xiaohongshu searches, or 524 paired 1:1 queries.
 
 ### How do you fix 403 permission errors inside Claude or Cursor MCP clients?
 
@@ -469,7 +469,7 @@ Source: [Corcava MCP 403 guide](https://corcava.com/mcp/troubleshooting/forbidde
 ## Next Steps
 
 1. Use the [Quickstart guide](https://everyinfra.com/en/docs?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2#quickstart) to sign in to the console. Create a key for your target platforms. Export it as `EVERYINFRA_API_KEY`.
-1. Review the `$1` GitHub-star trial and `$10` minimum top-up on our [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2). Cumulative top-ups of `$50` / `$150` / `$750` raise accounts to 180 / 600 / 1,800 RPM (30-day speed packs also available).
+1. Review the `$1` GitHub-star trial and `$10` minimum top-up on our [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication). Cumulative top-ups of `$50` / `$150` / `$750` raise accounts to 180 / 600 / 1,800 RPM (30-day speed packs also available).
 1. Run the zero-charge `GET /api/v1/account` check. Confirm `key.prefix` matches your new key and rule out `.env` shadowing.
 1. Run one smoke query each on the [Taobao API](https://everyinfra.com/en/taobao-api?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`taobao/search`) and [Xiaohongshu API](https://everyinfra.com/en/xiaohongshu-api?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) (`xiaohongshu/search`). Browse all 121 platforms in the [Infra Marketplace](https://everyinfra.com/en/market?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) and [Remote MCP Server](https://everyinfra.com/en/mcp-server?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2).
 1. Combine your 403 handler with our [missing_param 422 guide](https://everyinfra.com/en/blog/missing-param-422-error?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2) and [API idempotency key guide](https://everyinfra.com/en/blog/api-idempotency-key-ai-agent-retry?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2).
@@ -545,4 +545,4 @@ Verification note: Checked against RFC 9110, RFC 6750, RFC 9457, IETF OAuth 2.1,
 
 *Originally published on the EveryInfra blog: [capability_denied 403 Fix: $0 Charged, 3 Root Causes](https://everyinfra.com/en/blog/capability-denied-trial-key-error). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
-EveryInfra is a pay-per-call data API for AI agents and developers: [everyinfra.com](https://everyinfra.com/en?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2).
+EveryInfra is a pay-per-call data API for AI agents and developers: [everyinfra.com](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication).

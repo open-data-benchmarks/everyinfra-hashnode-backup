@@ -3,7 +3,7 @@ title: "Fix youtube-transcript-api 429 on AWS, GCP & Azure"
 slug: youtube-transcript-api-cloud-ip-429-fix
 canonical_url: https://everyinfra.com/en/blog/youtube-transcript-api-cloud-ip-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/youtube-transcript-api-cloud-ip-429-fix
-synced_at: 2026-12-20T11:38:12+08:00
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 ```text
@@ -38,7 +38,7 @@ Before choosing between self-hosted proxy pools and a managed gateway, compare t
 | Open-source + `WebshareProxyConfig` | Dynamic residential proxy billing & credential rotation | Monthly proxy plan per GB | Manual exception handling & parser patches |
 | **EveryInfra REST (`youtube/transcript`)** | **Zero proxies** — single `Authorization: Bearer` header | **`$0.5556 / 1K`** (`$0.000556`/call) | **`422` billed `$0`**; uncaptioned audio fallback **`$2.50 / 1K min`** |
 
-Full tier rules, cumulative monthly volume discounts (`10%` at `$500`, `20%` at `$1,000`, `30%` at `$2,000` measured in `America/Denver`), and automatic `$0` failure protections are published on the [EveryInfra pricing catalog](https://everyinfra.com/en/pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
+Full tier rules, cumulative monthly volume discounts (`10%` at `$500`, `20%` at `$1,000`, `30%` at `$2,000` measured in `America/Denver`), and automatic `$0` failure protections are published on the [EveryInfra pricing catalog](https://everyinfra.com/app?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication).
 
 ## Operational Failure Modes Documented in Public GitHub Issues (`2026-12-11`–`12-15`)
 

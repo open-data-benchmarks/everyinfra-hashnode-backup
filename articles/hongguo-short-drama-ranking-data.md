@@ -3,7 +3,7 @@ title: "Pull All 7 Hongguo Short Drama Charts via REST API"
 slug: hongguo-short-drama-ranking-data
 canonical_url: https://everyinfra.com/en/blog/hongguo-short-drama-ranking-data
 hashnode_url: https://everyinfra.hashnode.dev/hongguo-short-drama-ranking-data
-synced_at: 2026-12-19T22:14:39+08:00
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 Automating daily market tracking across all seven Hongguo Short Drama leaderboards (`Hot`, `Prestige`, `Upcoming`, `New`, `Trending Search`, `Must-Watch`, `Most Saved`) requires clean normalized rank JSON rather than brittle APK hooks. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Quickstart curl/Python setup is documented on [EveryInfra Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).
@@ -436,7 +436,7 @@ Take an overseas licensing team that tracks live-action and AI titles. It pulls 
 
 A rights holder who watches 10 titles can pull one Hot category to 100 (5 pages, $0.04) and call details for 10 ($0.016). That is $0.056 a day, or $1.68 for 30 days. Search is extra: 20 genre keywords at one page each cost $0.32 a day, or $9.60 for 30 days. Empty results are free: an unreleased title or a search with no match returns nothing, and `charged_usd` is 0.
 
-These figures use the catalog price without discounts; the [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) is the reference. Our own live calls cost $0.3581, including 39 chart pages for $0.312 and 2 search pages for $0.032. Two detail calls cost $0.0032, one suggestion call $0.0016 and two YouTube research calls $0.0013. We also sent four deliberate test requests. The 401 and the two 422s were free, and the one with a `limit` parameter returned a page for $0.008. One 422 from a wrong parameter name and 3 empty results were also free.
+These figures use the catalog price without discounts; the [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication) is the reference. Our own live calls cost $0.3581, including 39 chart pages for $0.312 and 2 search pages for $0.032. Two detail calls cost $0.0032, one suggestion call $0.0016 and two YouTube research calls $0.0013. We also sent four deliberate test requests. The 401 and the two 422s were free, and the one with a `limit` parameter returned a page for $0.008. One 422 from a wrong parameter name and 3 empty results were also free.
 
 ## What can't you get from Hongguo short drama data?
 

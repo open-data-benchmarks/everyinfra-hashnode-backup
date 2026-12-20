@@ -3,7 +3,7 @@ title: "MCP 2026-07-28 Spec Audit: 30 Live Probing Checks"
 slug: mcp-2026-spec-production-readiness
 canonical_url: https://everyinfra.com/en/blog/mcp-2026-spec-production-readiness
 hashnode_url: https://everyinfra.hashnode.dev/mcp-2026-spec-production-readiness
-synced_at: 2026-12-20 12:26 SGT
+synced_at: 2026-12-20 18:36 SGT
 ---
 
 **Protocol Readiness TL;DR:** EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. When validating MCP servers built for the `2026-07-28` specification (`server/discover`, `-32020` header/body parity checks, and stateless `job_id` polling), 38 protocol/error checks cost **`$0`** while live data `tools/call` probes totaled `$0.011805` (`0.11s` 4xx median vs `0.73s` paid calls). Review the [EveryInfra MCP Server Integration Guide](https://everyinfra.com/en/mcp-server?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) before shipping production agent connectors.
@@ -437,7 +437,7 @@ Check these fields in the response. They match `response_fields` in the catalog.
 
 38 of the 51 requests had no charge. 19 of them are protocol probes with no key. 8 are calls with a key that failed or were free (wrong key, fake handle, job lookup, empty result, tool list). 3 are rate limit responses. 2 are REST errors (no key and a bad parameter).
 
-6 are protocol probes in the second batch. The 13 paid calls cost $0.011805 in total. The table below shows each capability. You can check each price on the [pricing page](https://everyinfra.com/en/pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) and in the free catalog. The Reddit platform page is [here](https://everyinfra.com/en/reddit-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3), and the GitHub platform page is [here](https://everyinfra.com/en/github-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
+6 are protocol probes in the second batch. The 13 paid calls cost $0.011805 in total. The table below shows each capability. You can check each price on the [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication) and in the free catalog. The Reddit platform page is [here](https://everyinfra.com/en/reddit-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3), and the GitHub platform page is [here](https://everyinfra.com/en/github-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
 
 | Capability | Paid calls | Price per call (USD) | Subtotal (USD) |
 | --- | --- | --- | --- |
