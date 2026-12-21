@@ -3,7 +3,7 @@ title: "Build a Live ChatGPT for Marketing VoC Pipeline in Python"
 slug: chatgpt-for-marketing-live-voc-pipeline-python
 canonical_url: https://everyinfra.com/en/blog/chatgpt-for-marketing-48-connectors-live-data-gap
 hashnode_url: https://everyinfra.hashnode.dev/chatgpt-for-marketing-live-voc-pipeline-python
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:35+08:00
 ---
 
 **TL;DR:** OpenAI launched **ChatGPT for Marketing** on December 18, 2026 with three core layers—a persistent `Marketing Space`, `11` built-in `@Marketing` skills, and `48–50` partner connectors—yet **zero built-in connectors** extract structured Voice-of-Customer (VoC) evidence from Trustpilot, G2, App Store reviews, Reddit complaints, and TikTok videos alongside live competitor landing pages. Below is the exact zero-dependency Python CLI and hosted MCP workflow from EveryInfra's open-source [`marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research) plugin that plugs that data gap.
@@ -169,3 +169,10 @@ Once connected alongside `plugins/everyinfra/skills/marketing-voc-research/SKILL
 1. **Generate a scoped USD PAYG key (`$0/mo`, non-expiring balance)**: [Open EveryInfra Console](https://everyinfra.com/app?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1)
 2. **Inspect schemas across all `138` platforms (`1,142` capabilities, zero login wall)**: [Browse EveryInfra API Docs](https://everyinfra.com/en/docs?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1)
 3. **Fork or run the zero-dependency VoC skill**: [`everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
+
+### Free Zero-Login Engineering Utilities (MIT Open-Source)
+
+Verify agent configurations and test payload conversions locally in your browser without creating an account:
+- **[MCP Config (`mcp.json`) Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html)** — lint and export `mcp.json` across Claude Desktop, Cursor, and Windsurf.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert HTTP cURL commands into Remote MCP calls and REST client code.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model per-1K PAYG USD spend vs. monthly recurring subscriptions ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
