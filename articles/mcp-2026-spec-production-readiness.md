@@ -3,7 +3,7 @@ title: "MCP 2026-07-28 Spec Audit: 30 Live Probing Checks"
 slug: mcp-2026-spec-production-readiness
 canonical_url: https://everyinfra.com/en/blog/mcp-2026-spec-production-readiness
 hashnode_url: https://everyinfra.hashnode.dev/mcp-2026-spec-production-readiness
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:26+08:00
 ---
 
 **Protocol Readiness TL;DR:** EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. When validating MCP servers built for the `2026-07-28` specification (`server/discover`, `-32020` header/body parity checks, and stateless `job_id` polling), 38 protocol/error checks cost **`$0`** while live data `tools/call` probes totaled `$0.011805` (`0.11s` 4xx median vs `0.73s` paid calls). Review the [EveryInfra MCP Server Integration Guide](https://everyinfra.com/en/mcp-server?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) before shipping production agent connectors.
@@ -557,6 +557,13 @@ First, open the [data market playground](https://everyinfra.com/en/market?ref=c1
 1. r/mcp: How are you all handling multi-step tool state under the new 2026-07-28 stateless spec?, Reddit, 2026-10-23, https://www.reddit.com/r/mcp/comments/1xd8ei4/how_are_you_all_handling_multistep_tool_state/
 1. r/mcp: Does the free Gemini on the web support MCP 2026-07-28?, Reddit, 2026-10-23, https://www.reddit.com/r/mcp/comments/1xddkxo/does_the_free_gemini_on_the_web_support_mcp/
 1. EveryInfra capability catalog (free), read 2026-11-09, https://api.everyinfra.com/api/v1/social/catalog
+
+### Free Zero-Login Engineering Utilities (MIT Open-Source)
+
+Verify agent configurations and test payload conversions locally in your browser without creating an account:
+- **[MCP Config (`mcp.json`) Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html)** — lint and export `mcp.json` across Claude Desktop, Cursor, and Windsurf.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert HTTP cURL commands into Remote MCP calls and REST client code.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model per-1K PAYG USD spend vs. monthly recurring subscriptions ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
