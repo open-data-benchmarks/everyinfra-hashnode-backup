@@ -1,9 +1,9 @@
 ---
-title: "Google Custom Search JSON API Shuts Down Jan 1, 2027 (10 Days Left): Drop-In Migration + Live Benchmark"
+title: "Google Custom Search JSON API Shuts Down Jan 1, 2027 (10 Days Left): Drop-In Migration Guide + Live Latency & Cost Benchmark"
 slug: google-custom-search-json-api-2027-shutdown-migration
 canonical_url: https://everyinfra.com/en/blog/google-custom-search-api-alternative
 hashnode_url: https://everyinfra.hashnode.dev/google-custom-search-json-api-2027-shutdown-migration
-synced_at: 2026-12-22T01:15:50+08:00
+synced_at: 2026-12-22T03:01:49+08:00
 ---
 
 Existing keys on **Google Custom Search JSON API (`customsearch.googleapis.com/customsearch/v1`)** shut down permanently on **January 1, 2027**—leaving **10 days** for teams still pulling open-web JSON results or using legacy `cx` identifiers (`developers.google.com/custom-search/v1/overview`). Google Vertex AI / Agent Search caps configured site search at **`50` domains** and offers no self-serve open-web replacement.
@@ -93,9 +93,10 @@ if __name__ == "__main__":
 ### Free Zero-Login Engineering Tools to Speed Up Migration (MIT Open-Source)
 
 Test queries, calculate your post-CSE savings, and verify bot policies in-browser without creating an account:
-- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — plug in your daily CSE query count (`$5/1K` vs `$0.694/1K`) to check exact monthly savings.
+- **[Google CSE Shutdown Migration Calculator (Free Tool #7)](https://everyinfra.github.io/everyinfra-browser-extension/google-cse-migration-calculator.html)** — plug in daily CSE volume, auto-strip legacy `cx` / `start` / `query` params, and export drop-in `cURL`, Python, Node.js, or Remote MCP snippets.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — compare `$5/1K` legacy search vs `$0.694/1K` flat USD monthly spend.
 - **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert existing `customsearch/v1` `cURL` commands into REST/MCP snippets.
-- **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — inspect crawlability and `/llms.txt` exposure across target domains ([Full 6-Tool MIT Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+- **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — inspect crawlability and `/llms.txt` exposure across target domains ([Full 10-Tool MIT Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
