@@ -3,7 +3,7 @@ title: "@everyinfra/cli: Cloud CLI for Claude Code (Zero Chrome)"
 slug: everyinfra-cloud-cli-opencli-without-chrome-claude-code
 canonical_url: standalone
 hashnode_url: https://everyinfra.hashnode.dev/everyinfra-cloud-cli-opencli-without-chrome-claude-code
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:30+08:00
 ---
 
 EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with `$0/mo` subscription, non-expiring balances, and `138` platforms (`1,142` cloud endpoints) accessible over REST, MCP, and now a zero-dependency open-source CLI (`@everyinfra/cli` for Node.js `>=18` and `everyinfra-cli` on PyPI).
@@ -161,3 +161,10 @@ Similarly, transient upstream `HTTP 503` responses return `"fault": "service"`, 
 1. **Create a scoped PAYG API key (`$0/mo`, non-expiring USD balance)**: [Open EveryInfra Console](https://everyinfra.com/app?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1)
 2. **Explore live parameters across all `138` platforms (`1,142` capabilities)**: [Browse No-Login Docs](https://everyinfra.com/en/docs?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1)
 3. **Star or install the MIT CLI + `SKILL.md`**: [`github.com/everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) · [`pypi.org/project/everyinfra-cli`](https://pypi.org/project/everyinfra-cli/)
+
+### Free Zero-Login Engineering Utilities (MIT Open-Source)
+
+Verify agent configurations and test payload conversions locally in your browser without creating an account:
+- **[MCP Config (`mcp.json`) Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html)** — lint and export `mcp.json` across Claude Desktop, Cursor, and Windsurf.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert HTTP cURL commands into Remote MCP calls and REST client code.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model per-1K PAYG USD spend vs. monthly recurring subscriptions ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
