@@ -3,7 +3,7 @@ title: "Pinduoduo Data API in Python: 16 Sync Endpoints & 50-SKU Check"
 slug: pinduoduo-15-endpoint-data-api
 canonical_url: https://everyinfra.com/en/pinduoduo-api
 hashnode_url: https://everyinfra.hashnode.dev/pinduoduo-15-endpoint-data-api
-synced_at: 2026-12-21T00:16:16+08:00
+synced_at: 2026-12-21T15:10:08+08:00
 ---
 
 **TL;DR:** Pull live Pinduoduo keyword search results, category and shop catalogs (`category_products` / `shop_products`), `50`-SKU Ten Billion Subsidy (`百亿补贴`) batch checks, verified buyer reviews, flash sales, and shop metadata over stateless HTTPS calls—starting at **`$3.00 / 1K`** (`$0.003`) for taxonomy discovery and **`$5.56 / 1K`** (`$0.005556`) for `search`, `category_products`, and `shop_products`, with **`$0/mo`** subscription and zero login cookies.
