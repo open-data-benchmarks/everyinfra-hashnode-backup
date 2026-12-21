@@ -3,7 +3,7 @@ title: "Supadata 429 Throttle & Transcript Pricing (2026)"
 slug: supadata-429-rate-limit-youtube-transcript-pricing
 canonical_url: https://everyinfra.com/en/blog/supadata-429-rate-limit-youtube-transcript-pricing
 hashnode_url: https://everyinfra.hashnode.dev/supadata-429-rate-limit-youtube-transcript-pricing
-synced_at: 2026-12-21T23:35:17+08:00
+synced_at: 2026-12-22T00:13:15+08:00
 ---
 
 ```text
@@ -197,6 +197,13 @@ Verification note: Drafted with AI assistance and verified by engineering agains
 1. IETF RFC 9110 & RFC 9457, "Problem Details for HTTP APIs", verified `2026-12-21`, [IETF RFC 9457](https://www.rfc-editor.org/rfc/rfc9457.html)
 1. DataForSEO Docs, "Google Ads Search Volume & CPC (`supadata`: `880/mo`, `$1.06 CPC`)", verified `2026-12-21`, [DataForSEO Search Volume API](https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/)
 1. Model Context Protocol, "MCP Specification (`2025-11-25`)", verified `2026-12-21`, [MCP Spec](https://modelcontextprotocol.io/specification/2025-11-25)
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
