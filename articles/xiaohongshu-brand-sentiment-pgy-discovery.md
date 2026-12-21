@@ -3,7 +3,7 @@ title: "Xiaohongshu Sentiment & Pugongying Creator API Guide"
 slug: xiaohongshu-brand-sentiment-pgy-discovery
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-pugongying-influencer-creator-api
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-brand-sentiment-pgy-discovery
-synced_at: 2026-12-20T23:44:48+08:00
+synced_at: 2026-12-21T15:10:51+08:00
 ---
 
 **TL;DR:** Combine organic RedNote keyword monitoring (`search` + `comments_batch`), e-commerce store signals (`product_search` + `product_detail` + `reviews`) at **`$5.56 / 1K`**, and Pugongying creator square benchmarking (`pgy_content_square` at **`$16.00 / 1K`**) inside one stateless USD workflow.
@@ -78,4 +78,4 @@ Explore live fields, sample payloads, and transparent per-call rates on the [Eve
 
 ---
 
-**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b2) · [Browse No-Login API Docs (`126` Platforms / `954` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b2)
+**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b2) · [Browse No-Login API Docs (`138` Platforms / `1,134` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b2)
