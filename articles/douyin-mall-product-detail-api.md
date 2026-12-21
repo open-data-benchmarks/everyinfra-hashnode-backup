@@ -3,7 +3,7 @@ title: "Douyin Mall Product Detail API: Live Schema & Pricing"
 slug: douyin-mall-product-detail-api
 canonical_url: https://everyinfra.com/en/blog/douyin-mall-product-detail-api
 hashnode_url: https://everyinfra.hashnode.dev/douyin-mall-product-detail-api
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:08+08:00
 ---
 
 **Payload Anatomy & SKU Pricing Benchmark:** Pulling Douyin Mall SKU variants, prices, sales counters, and shop ratings takes one synchronous REST call rather than maintaining headless mobile emulators. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Full schema specs and rates are published in the [EveryInfra Douyin API docs](https://everyinfra.com/en/douyin-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
@@ -579,6 +579,13 @@ Verification note: We checked this guide against four Douyin Shop open platform 
 1. Number.MAX_SAFE_INTEGER, MDN, read 2026-12-13: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_SAFE_INTEGER
 1. Python re module docs, Python, read 2026-12-13: https://docs.python.org/3/library/re.html
 1. Python datetime module docs, Python, read 2026-12-13: https://docs.python.org/3/library/datetime.html
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
