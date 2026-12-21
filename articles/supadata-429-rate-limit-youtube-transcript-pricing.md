@@ -3,7 +3,7 @@ title: "Supadata 429 Throttle & Transcript Pricing (2026)"
 slug: supadata-429-rate-limit-youtube-transcript-pricing
 canonical_url: https://everyinfra.com/en/blog/supadata-429-rate-limit-youtube-transcript-pricing
 hashnode_url: https://everyinfra.hashnode.dev/supadata-429-rate-limit-youtube-transcript-pricing
-synced_at: 2026-12-22T00:13:15+08:00
+synced_at: 2026-12-22T04:08:42+08:00
 ---
 
 ```text
@@ -210,3 +210,8 @@ Inspect social/transcript responses and calculate unit API economics in-browser 
 *Originally published on the EveryInfra blog: [Supadata 429 Throttle & Transcript Pricing (2026)](https://everyinfra.com/en/blog/supadata-429-rate-limit-youtube-transcript-pricing). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 EveryInfra is a pay-per-call data API for AI agents and developers: [everyinfra.com](https://everyinfra.com/en?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-a-b2).
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[YouTube / TikTok SRT & WebVTT Batch Cleaner & Converter (Tool #11)](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-hashnode-a-b2)**: Clean timestamps, strip duplicate rolling captions, export RAG Markdown/JSON, and calculate flat USD video transcript cost in browser (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-hashnode-a-b2)**.
