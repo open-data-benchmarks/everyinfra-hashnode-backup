@@ -3,7 +3,7 @@ title: "yt-dlp VK JSON Error & YouTube 429 Fix (2026) — Architecture & Cost"
 slug: yt-dlp-vk-json-error-youtube-429-fix
 canonical_url: https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/yt-dlp-vk-json-error-youtube-429-fix
-synced_at: 2026-12-22T00:13:19+08:00
+synced_at: 2026-12-22T04:08:47+08:00
 ---
 
 > **Key benchmarks (measured):**
@@ -261,3 +261,8 @@ Inspect social/transcript responses and calculate unit API economics in-browser 
 *Originally published on the EveryInfra blog: [yt-dlp VK JSON Error & YouTube 429 Fix (2026)](https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=bottom).
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[YouTube / TikTok SRT & WebVTT Batch Cleaner & Converter (Tool #11)](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-hashnode-d-b2)**: Clean timestamps, strip duplicate rolling captions, export RAG Markdown/JSON, and calculate flat USD video transcript cost in browser (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-hashnode-d-b2)**.
