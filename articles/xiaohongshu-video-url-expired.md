@@ -3,7 +3,7 @@ title: "Xiaohongshu Video URLs Expired: sign, t & HEAD Fixes"
 slug: xiaohongshu-video-url-expired
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-video-url-expired
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-video-url-expired
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:15+08:00
 ---
 
 Three distinct root causes trigger expired-looking RedNote (`xiaohongshu`) MP4 failures: a rotated CDN host path, a CDN rejecting `HEAD` while streaming `GET`, or an expired `sign`/`t` query pair. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Every diagnostic probe below ran at `$0.005556` per valid resolution on [EveryInfra Xiaohongshu Video API](https://everyinfra.com/en/xiaohongshu-api/video?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) (zero charge on `$0` `422` parameter errors).
@@ -604,6 +604,13 @@ Verification note: we checked this article against the EveryInfra catalog (read 
 1. [Xiaohongshu data API cost per 1,000 requests](https://everyinfra.com/blog/xiaohongshu-api-pricing?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3), EveryInfra blog, November 17, 2026
 1. [Xiaohongshu data collection: search, notes and comments, full flow and cost test](https://everyinfra.com/blog/xiaohongshu-data-collection-search-notes-comments?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3), EveryInfra blog, November 14, 2026
 
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
 ---
 
 *Originally published on the EveryInfra blog: [Xiaohongshu video URL expired: sign, t and HEAD checks tested on the most stable Xiaohongshu (RedNote) API](https://everyinfra.com/en/blog/xiaohongshu-video-url-expired). This article was written with AI assistance; numbers come from direct API runs and cited vendor references.*
@@ -619,4 +626,3 @@ Next step: Explore live payloads and USD rates on [Xiaohongshu Video API](https:
 - [Competitor Tracking (`user_posts`) API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=c1-hashnode-b3) — cursor pagination & content delta diffs
 - [E-Commerce Product Search & Buyer Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=c1-hashnode-b3) — `product_search`, `product_detail`, and `reviews` (`rating`, `service_rating`, `logistics_rating`)
 - [10-Provider Cost Benchmark (100K/1M calls/mo)](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=c1-hashnode-b3) & [Qovia Xiaohongshu API Alternative](https://everyinfra.com/en/blog/qovia-xiaohongshu-api-alternative?ref=c1-hashnode-b3)
-
