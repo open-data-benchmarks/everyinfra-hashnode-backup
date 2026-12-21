@@ -3,7 +3,7 @@ title: "Oxylabs Alternatives 2026: Per-1K USD Pricing, Balance Expiry, and 31 Li
 slug: oxylabs-alternatives
 canonical_url: https://everyinfra.com/en/blog/oxylabs-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/oxylabs-alternatives
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T15:10:55+08:00
 ---
 
 Engineering teams compare Oxylabs alternatives using two tests: effective cost per 1,000 results and monthly credit expiry rules. We develop and operate the [EveryInfra gateway](https://everyinfra.com/en/web-api?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-a-b2), and publish rates on our [pricing page](https://everyinfra.com/app?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication). On December 18, 2026 (SGT), we checked official pricing pages from Oxylabs and six scraping vendors.
@@ -170,7 +170,7 @@ Reviewing [Oxylabs Web API Quick Start](https://developers.oxylabs.io/get-starte
 | `webapi.oxylabs.io/v1/search` (`{"query", "max_results"}`) | `POST /api/v1/search` (`{"tool": "web", "params": {"q", "num"}}`) | Rename `query` to `q`, swap `max_results` to `num`, map `outline` to `snippet` |
 | `webapi.oxylabs.io/v1/scrape` (`{"url", "output": ["markdown"]}`) | `POST /api/v1/search` (`{"tool": "read", "params": {"url"}}`) | Read `results.content`; `$0.000694` flat per URL; dispatch batches concurrently |
 | Dedicated `/v1/scrape/amazon/search` or `realtime.oxylabs.io` | `POST /api/v1/social` (`{"platform": "amazon", "action": "search"}`) | Standardize on Bearer token headers and raise read timeout to 70s for Amazon |
-| AI `output: ["json"]` + [OxyParser](https://github.com/oxylabs/OxyParser) | Use native JSON on 126 `/v1/social` platforms or feed `read` output to own LLM | Removes `$3.00/1K` AI parsing fee and avoids upstream selector breakage |
+| AI `output: ["json"]` + [OxyParser](https://github.com/oxylabs/OxyParser) | Use native JSON on 138 `/v1/social` platforms or feed `read` output to own LLM | Removes `$3.00/1K` AI parsing fee and avoids upstream selector breakage |
 | `GET /stats/v1/...` (support-requested stats key) | Read inline `billing.charged_usd` or `GET /api/v1/account` | Single Bearer key handles both scraping requests and automated ledger audits |
 
 ![Six-step animated workflow diagram looping through parameter adaptation, pre-billing 401/422 validation at $0, REST and MCP routing, instant auto-refunds on 404 or empty search, 429 backoff, and ledger audit.](https://everyinfra.com/articles/oxylabs-alternatives/fig-02-oxylabs-migration-flow.en.light.svg)
