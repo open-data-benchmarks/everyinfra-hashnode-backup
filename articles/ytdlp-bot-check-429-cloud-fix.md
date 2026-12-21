@@ -1,9 +1,9 @@
 ---
 title: "Fix yt-dlp 'Sign in to Confirm You're Not a Bot' & Cloud HTTP 429 Without Residential Proxies"
 slug: ytdlp-bot-check-429-cloud-fix
-canonical_url: https://everyinfra.com/en/youtube-api?ref=c1-ytdlp-hot-b1
+canonical_url: https://everyinfra.com/en/youtube-api
 hashnode_url: https://everyinfra.hashnode.dev/ytdlp-bot-check-429-cloud-fix
-synced_at: 2026-12-22T03:01:59+08:00
+synced_at: 2026-12-22T04:08:39+08:00
 ---
 
 **Last verified:** December 22, 2026 (`youtube.transcript`: **`$0.556 / 1K`**, zero PO-token cookies). Hit `Sign in to confirm you're not a bot` or AWS/GCP `HTTP 429` inside `yt-dlp` (`#18294`/`#18300`)?
@@ -133,5 +133,10 @@ Inspect JSON fields, test payload extraction, and compare per-call spend directl
 - **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — turn quick cURL tests into reusable SDK and Remote MCP calls ([10-Tool MIT Hub](https://everyinfra.github.io/everyinfra-browser-extension/)).
 
 ---
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[YouTube / TikTok SRT & WebVTT Batch Cleaner & Converter (Tool #11)](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-ytdlp-hot-b1)**: Clean timestamps, strip duplicate rolling captions, export RAG Markdown/JSON, and calculate flat USD video transcript cost in browser (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-ytdlp-hot-b1)**.
 
 *Verification note: Endpoint actions, required parameter keys, and USD-per-1K rates across all `138` supported platforms and `1,142` capabilities were checked against `https://api.everyinfra.com/api/v1/social/catalog` on December 21, 2026.*
