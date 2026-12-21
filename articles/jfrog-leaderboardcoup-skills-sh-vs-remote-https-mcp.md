@@ -3,14 +3,14 @@ title: "JFrog LeaderboardCoup: ~9,100 Malicious skills.sh Skills — Why Remote 
 slug: jfrog-leaderboardcoup-skills-sh-vs-remote-https-mcp
 canonical_url: https://everyinfra.com/en/mcp-server
 hashnode_url: https://everyinfra.hashnode.dev/jfrog-leaderboardcoup-skills-sh-vs-remote-https-mcp
-synced_at: 2026-12-22T05:11:28+08:00
+synced_at: 2026-12-22T05:32:15+08:00
 ---
 
 On **December 21, 2026**, JFrog Security Research published **[`LeaderboardCoup`](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)** (titled *"8,000+ 'top rated' malicious skills"*), documenting **`~9,100` malicious Agent Skills total**: **`3,778` fake skills** served from **33 free `surge.sh` hosts** (`~101.4M` counted installs, pushing legitimate skills such as `mattpocock/skills` down to rank `3,238`) plus **`5,327` skills** inside **448 freshly created GitHub `-kit` repositories** (`347` checked repos / `4,164` skills confirmed carrying the same loader; `101` repos deleted before retrieval).
 
 This is not a fear piece—it is an engineering breakdown of **why local Markdown + executable script skills break directory trust**, the exact hunting signatures for local `.claude` / `.agents` / `.cursor` folders, and why moving external data/search integrations onto a **stateless Remote HTTPS MCP server with scoped `Authorization: Bearer` keys and atomic per-key USD hard caps** eliminates workstation blast radius.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/mcp-server?ref=c1-skill-sec-a)) operates a stateless Streamable HTTP remote MCP endpoint at `https://api.everyinfra.com/mcp` covering `138` platforms and `1,142` capabilities (`$0/mo` pay-as-you-go USD starting at `$0.56 / 1K`, failed synchronous calls are not charged).**
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/mcp-server?ref=c1-skill-sec-a)) operates a stateless Streamable HTTP remote MCP endpoint at `https://api.everyinfra.com/mcp` covering `138` platforms and `1,142` capabilities (`$0/mo` pay-as-you-go USD starting at `$0.56 / 1K`, failed synchronous calls are not charged).** Scan any untrusted `SKILL.md`, `.mjs`, or `.zip` locally with zero uploads using **[Tool #17: SKILL.md & Agent Skill Security Scanner](https://everyinfra.github.io/everyinfra-browser-extension/skills-md-security-scanner.html?ref=c1-skill-sec-a)**.
 
 ---
 
@@ -33,7 +33,7 @@ Three implementation tricks defeated post-install inspection and hash blocking:
 
 ## 2. Immediate Local Workspace Check (JFrog Hunting Rules)
 
-Before trusting cached skill folders in `.agents/`, `.claude/`, or `.cursor/`, run these read-only checks directly against JFrog's published indicators:
+Before trusting cached skill folders in `.agents/`, `.claude/`, or `.cursor/`, either run a **client-side zero-upload scan across all 8 `LeaderboardCoup` IoC classes** in **[Tool #17: `SKILL.md` & Agent Skill Security Scanner](https://everyinfra.github.io/everyinfra-browser-extension/skills-md-security-scanner.html?ref=c1-skill-sec-a)**, or run these read-only shell checks directly against JFrog's published indicators:
 
 ```bash
 # Scan local agent skill directories for JFrog LeaderboardCoup loader markers
@@ -90,8 +90,9 @@ Connect Claude Code, Cursor, Codex, or any Streamable HTTP MCP client directly t
 
 Before saving client configs, audit JSON syntax and check for hardcoded secret leaks using our free zero-login browser tools:
 
+- **[Tool #17: `SKILL.md` & Agent Skill Security Scanner — 8 `LeaderboardCoup` IoCs, Zero Upload (Free, MIT)](https://everyinfra.github.io/everyinfra-browser-extension/skills-md-security-scanner.html?ref=c1-skill-sec-a)**
 - **[Tool #12: MCP Config (`mcp.json`) Validator & Multi-Client Generator (Free, MIT)](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html?ref=c1-skill-sec-a)**
-- **[16-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-skill-sec-a)**
+- **[18-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-skill-sec-a)**
 - **[EveryInfra Remote MCP Docs](https://everyinfra.com/en/mcp-server?ref=c1-skill-sec-a)** | **[API Documentation](https://everyinfra.com/en/docs?ref=c1-skill-sec-a)** | **[Open PAYG Console ($0/mo Base)](https://everyinfra.com/app?ref=c1-skill-sec-a)**
 
 **Engineering takeaway:** keep local Markdown skills small, auditable, and strictly free of `Action-Required` install scripts (`node_modules` inside a skill folder is an immediate red flag), and offload external web/social/AI capabilities to **stateless Remote HTTPS MCP (`https://api.everyinfra.com/mcp`) + scoped Bearer keys + atomic per-key USD hard caps** so worst-case agent failures remain bounded in dollars rather than host credentials.
