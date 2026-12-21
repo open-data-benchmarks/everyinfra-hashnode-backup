@@ -3,7 +3,7 @@ title: "RedNote (Xiaohongshu) 21-Endpoint Data API: Bulk Notes & `comments_batch
 slug: rednote-21-endpoint-data-api-comments-batch
 canonical_url: https://everyinfra.com/en/xiaohongshu-api
 hashnode_url: https://everyinfra.hashnode.dev/rednote-21-endpoint-data-api-comments-batch
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T15:10:52+08:00
 ---
 
 **TL;DR:** Collect public Xiaohongshu (RedNote) notes, `xsec_token` share links, batch comments across up to `20` notes per call (`comments_batch`), and e-commerce product reviews via stateless HTTPS calls—`20` sync endpoints at **`$5.56 / 1K`** (`$0.005556`) and creator-square discovery (`pgy_content_square`) at **`$16.00 / 1K`** (`$0.016`), with `$0/mo` subscription and zero login cookies.
@@ -119,4 +119,4 @@ Inspect full parameter schemas, response examples, and live USD pricing tiers on
 
 ---
 
-> **Try EveryInfra Live (`126` Platforms / `954` Endpoints · `$0/mo` USD PAYG):** [Get API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication)
+> **Try EveryInfra Live (`138` Platforms / `1,134` Endpoints · `$0/mo` USD PAYG):** [Get API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication)
