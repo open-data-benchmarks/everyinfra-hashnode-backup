@@ -3,7 +3,7 @@ title: "capability_denied 403 Fix: $0 Charged, 3 Root Causes"
 slug: capability-denied-trial-key-error
 canonical_url: https://everyinfra.com/en/blog/capability-denied-trial-key-error
 hashnode_url: https://everyinfra.hashnode.dev/capability-denied-trial-key-error
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:11+08:00
 ---
 
 > **Key benchmarks (measured):**
@@ -541,9 +541,15 @@ Verification note: Checked against RFC 9110, RFC 6750, RFC 9457, IETF OAuth 2.1,
 1. [Shopify API Response Codes](https://shopify.dev/docs/api/usage/response-codes), Shopify Dev, accessed 2026-12-16
 1. [403 Forbidden — Fix MCP Permission Errors](https://corcava.com/mcp/troubleshooting/forbidden-403), Corcava Docs, accessed 2026-12-16
 
+### Free Zero-Login Migration & TCO Utilities (MIT Open-Source)
+
+Benchmark migration savings and test endpoint payloads locally in-browser with zero account setup:
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — calculate true USD TCO vs. fixed monthly seat plans.
+- **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — audit AI crawler access rules and `/llms.txt` readiness.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — translate brittle cURL commands into normalized JSON / MCP workflows ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
 ---
 
 *Originally published on the EveryInfra blog: [capability_denied 403 Fix: $0 Charged, 3 Root Causes](https://everyinfra.com/en/blog/capability-denied-trial-key-error). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 EveryInfra is a pay-per-call data API for AI agents and developers: [everyinfra.com](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication).
-
