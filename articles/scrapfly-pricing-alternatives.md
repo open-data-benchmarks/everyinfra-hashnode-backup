@@ -3,7 +3,7 @@ title: "How to Scrapfly Pricing (2026): 30x Credit Math & Alternatives"
 slug: scrapfly-pricing-alternatives
 canonical_url: https://everyinfra.com/en/blog/scrapfly-pricing-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/scrapfly-pricing-alternatives
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:22+08:00
 ---
 
 **TL;DR:** Compare Scrapfly's 25x residential and 30x JS credit multipliers, 404/410 billing, and 50% PAYG caps against flat USD routing from $0.556/1K.
@@ -210,9 +210,15 @@ Verification note: Drafted with AI assistance and reviewed by an engineer agains
 1. IETF RFC 9457, "Problem Details for HTTP APIs", [https://www.rfc-editor.org/rfc/rfc9457.html](https://www.rfc-editor.org/rfc/rfc9457.html)
 1. DataForSEO, "US Keyword CPC Telemetry (`scrapfly pricing` `$17.24 CPC`, `LOW`)", queried `2026-12-20`, [https://api.dataforseo.com/](https://api.dataforseo.com/)
 
+### Free Zero-Login Migration & TCO Utilities (MIT Open-Source)
+
+Benchmark migration savings and test endpoint payloads locally in-browser with zero account setup:
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — calculate true USD TCO vs. fixed monthly seat plans.
+- **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — audit AI crawler access rules and `/llms.txt` readiness.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — translate brittle cURL commands into normalized JSON / MCP workflows ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
 ---
 
 *Originally published on the EveryInfra blog: [Scrapfly Pricing (2026): 30x Credit Math & Alternatives](https://everyinfra.com/en/blog/scrapfly-pricing-alternatives). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 **Compare live schemas & per-call costs:** [Open Web API](https://everyinfra.com/en/web-api?ref=c1-hashnode-c-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b2&utm_content=bottom) · [Pay-per-call Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b2&utm_content=bottom)
-
