@@ -3,14 +3,14 @@ title: "30-Platform robots.txt AI Crawler Audit + Parse 3.07M & Indig 210M Citat
 slug: 30-platform-robots-txt-ai-citation-share-parse-indig-2026
 canonical_url: https://everyinfra.com/en/docs
 hashnode_url: https://everyinfra.hashnode.dev/30-platform-robots-txt-ai-citation-share-parse-indig-2026
-synced_at: 2026-12-22T06:27:57+08:00
+synced_at: 2026-12-22T06:35:26+08:00
 ---
 
 Every team optimizing documentation and technical articles for AI answers eventually hits the same two blind spots: **publishing on platforms whose `robots.txt` silently blocks every AI crawler**, and **measuring raw citation counts while engine answer denominators swing `-55%` to `+51%` overnight**.
 
 This engineering benchmark consolidates direct RFC 9309 `robots.txt` parses across **30 global developer and UGC platforms** (live-checked December 22, 2026 SGT) alongside primary-source findings from **[Parse (`3.07M` citations, `parse.gl`)](https://parse.gl/research/most-cited-domains-ai-answers)**, **Kevin Indig (`210M` prompts / `1.7B` citations, Dec 21, 2026)**, **BuzzStream (`4M` citations)**, and **Meltwater (`5.35M` citations)**.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/docs?ref=c1-geo-robots-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `138` platforms, and `1,142` live JSON endpoints—plus programmatic cross-engine citation probing (`ai_answers`) at `$1.25 / 1K` (failed synchronous calls are not charged).** Audit your own domain's crawler rules right in your browser with our **[AI Crawler `robots.txt` & `llms.txt` Validator](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html?ref=c1-geo-robots-a)** or browse the **[18-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-geo-robots-a)**.
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/docs?ref=c1-geo-robots-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `138` platforms, and `1,142` live JSON endpoints—plus programmatic cross-engine citation probing (`ai_answers`) at `$1.25 / 1K` (failed synchronous calls are not charged).** Audit your own domain's 22 AI crawler rules directly in your browser with our new **[Tool #20: RFC 9309 22-Bot AI Crawler `robots.txt` Auditor](https://everyinfra.github.io/everyinfra-browser-extension/ai-crawler-robots-txt-auditor.html?ref=c1-geo-robots-a)** alongside our **[`robots.txt` & `llms.txt` Validator](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html?ref=c1-geo-robots-a)** or the **[20-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-geo-robots-a)**.
 
 ---
 
@@ -111,8 +111,9 @@ def compute_citation_share(rows: list[dict], target_domain: str) -> dict:
     }
 ```
 
-Before pushing new product/docs pages to earn higher `citation_share`, verify crawler readiness and Schema markup across all free zero-login utilities in our **[18-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-geo-robots-a)**:
+Before pushing new product/docs pages to earn higher `citation_share`, verify crawler readiness and Schema markup across all free zero-login utilities in our **[20-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-geo-robots-a)**:
 
+- **[Tool #20: RFC 9309 22-Bot AI Crawler `robots.txt` Auditor (Free, MIT)](https://everyinfra.github.io/everyinfra-browser-extension/ai-crawler-robots-txt-auditor.html?ref=c1-geo-robots-a)** — check 22 AI search/training bots against live `robots.txt` rules cleanly.
 - **[AI Crawler `robots.txt` & `llms.txt` Validator + Generator](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html?ref=c1-geo-robots-a)** — verify `OAI-SearchBot`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, and `Google-Extended` directives cleanly.
 - **[`llms.txt` & AI Markdown Readiness Checker](https://everyinfra.github.io/everyinfra-browser-extension/llms-txt-ai-readiness-checker.html?ref=c1-geo-robots-a)** — audit SSR word count (`>= 300` words), Markdown parity, and crawler rules.
 - **[SERP Schema & JSON-LD Validator](https://everyinfra.github.io/everyinfra-browser-extension/serp-schema-jsonld-validator.html?ref=c1-geo-robots-a)** — validate `Organization`, `SoftwareApplication`, and `FAQPage` blocks.
