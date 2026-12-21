@@ -1,9 +1,9 @@
 ---
 title: "@everyinfra/cli: Cloud CLI for Claude Code (Zero Chrome)"
 slug: everyinfra-cloud-cli-opencli-without-chrome-claude-code
-canonical_url: https://github.com/everyinfra/everyinfra-cli
+canonical_url: standalone
 hashnode_url: https://everyinfra.hashnode.dev/everyinfra-cloud-cli-opencli-without-chrome-claude-code
-synced_at: 2026-12-21T02:33:45+08:00
+synced_at: 2026-12-21T15:10:12+08:00
 ---
 
 EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with `$0/mo` subscription, non-expiring balances, and `126` platforms (`954` cloud endpoints) accessible over REST, MCP, and now a zero-dependency open-source CLI (`@everyinfra/cli` for Node.js `>=18` and `everyinfra-cli` on PyPI).
