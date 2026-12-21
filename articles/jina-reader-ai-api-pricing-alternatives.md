@@ -3,7 +3,7 @@ title: "How to Jina Reader API Pricing & Alternatives (2026 Live Tests)"
 slug: jina-reader-ai-api-pricing-alternatives
 canonical_url: https://everyinfra.com/en/blog/jina-reader-ai-api-pricing-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/jina-reader-ai-api-pricing-alternatives
-synced_at: 2026-12-21T15:09:51+08:00
+synced_at: 2026-12-21T15:10:38+08:00
 ---
 
 **TL;DR:** Compare Jina Reader API token billing, 10K search minimums, and 40x OCR multipliers against flat $0.694/1K page read and map benchmarks.
@@ -144,7 +144,7 @@ Switching off Jina's header-driven API collapses a dozen configuration togglesâ€
 - **URL-to-Markdown (`X-Respond-With`, `X-Engine`, `X-Max-Tokens`)**: Replace custom Jina headers with `POST /api/v1/search` passing `{"tool": "read", "url": "..."}`. You stop juggling `curl` vs. `browser` routing flags or guessing per-URL `X-Token-Budget` ceilings, and pay the exact same `$0.000694` whether a response contains `500` or `50,000` tokens.
 - **Site Link Discovery**: Rather than parsing navigation trees out of raw page scrapes, call `{"tool": "map", "url": "..."}` (`$0.000694`) to pull up to `50` structured site URLs in roughly one second (`1,077.6 ms` measured `18:17:00 SGT`).
 - **Search Without a `10,000`-Token Floor**: Replace `s.jina.ai` with `{"tool": "web", "q": "...", "num": 5}` (`$0.000694`) or `POST /api/v1/social/duckduckgo/search` (`$0.000556` for `20` hits), paying solely for the URLs you actually inspect downstream.
-- **Drop-In Remote MCP**: AI IDEs and agent harnesses can point directly at `https://api.everyinfra.com/mcp/all` (`OAuth 2.0 + CIMD`), exposing all `17` search tools alongside `126` platform endpoints under one non-expiring prepaid balance with per-key USD caps, or integrate via standard [`urllib.request`](https://docs.python.org/3/library/urllib.request.html) and `httpx` clients without SDK bloat.
+- **Drop-In Remote MCP**: AI IDEs and agent harnesses can point directly at `https://api.everyinfra.com/mcp/all` (`OAuth 2.0 + CIMD`), exposing all `17` search tools alongside `138` platform endpoints under one non-expiring prepaid balance with per-key USD caps, or integrate via standard [`urllib.request`](https://docs.python.org/3/library/urllib.request.html) and `httpx` clients without SDK bloat.
 
 Run the `cURL` commands below to verify flat `read`, `map`, and MCP connectivity directly:
 
