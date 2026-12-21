@@ -1,9 +1,9 @@
 ---
 title: "Google Custom Search API Retires Jan 1, 2027 (10 Days Left): Bypass Vertex AI's 50-Domain Cap"
 slug: google-cse-vertex-ai-50-domain-cap-migration-2027
-canonical_url: https://everyinfra.com/en/blog/google-custom-search-api-alternative?ref=c1-cse-vtx-b1
+canonical_url: https://everyinfra.com/en/alternatives/google-custom-search
 hashnode_url: https://everyinfra.hashnode.dev/google-cse-vertex-ai-50-domain-cap-migration-2027
-synced_at: 2026-12-22T03:01:56+08:00
+synced_at: 2026-12-22T04:09:03+08:00
 ---
 
 Only **10 days remain** before **Google Custom Search JSON API (`customsearch.googleapis.com/customsearch/v1`)** permanently shuts down existing keys on **January 1, 2027** (`developers.google.com/custom-search/v1/overview`). Many teams clicking Google's official deprecation notice assume **Vertex AI Search** is a drop-in swap—until they hit its **`50`-domain configuration ceiling**, complex GCP project IAM setup, and lack of unrestricted open-web search.
@@ -71,3 +71,8 @@ Use the **[Google CSE Migration Calculator](https://everyinfra.github.io/everyin
 ---
 
 *This article was written with AI assistance. Shutdown rules and domain limits come directly from `developers.google.com/custom-search/v1/overview`, and EveryInfra REST/MCP timings were measured live on December 22, 2026 (`01:08–03:00 SGT`).*
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[SerpApi-to-EveryInfra Drop-In Migrator (Tool #13)](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-cse-vtx-b1)**: Map search parameters and estimate flat USD savings ($0.694/1K) across Google Search & SERP endpoints in your browser (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-cse-vtx-b1)**.
