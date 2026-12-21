@@ -3,7 +3,7 @@ title: "Fallback proxy: route only the blocked calls through a residential exit 
 slug: route-only-blocked-calls-fallback-proxy-proxies-sx
 canonical_url: https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx
 hashnode_url: https://everyinfra.hashnode.dev/route-only-blocked-calls-fallback-proxy-proxies-sx
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:19+08:00
 ---
 
 *Run this workflow against live data in seconds via [Amazon API](https://everyinfra.com/en/amazon-api/search?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=top).*
@@ -536,9 +536,15 @@ Verification note: We checked Proxies.sx gateway, cookbook, pricing, mobile, res
 1. Best Residential Proxies for Scraping: Why 200 OK Is Not Enough, Reddit r/WebScrapingInsider, checked December 16, 2026, https://www.reddit.com/r/WebScrapingInsider/comments/1ulj35e/best_residential_proxies_for_scraping_why_200_ok/
 1. Requests: How to Disable / Bypass Proxy, Stack Overflow, checked December 16, 2026, https://stackoverflow.com/questions/28521535/requests-how-to-disable-bypass-proxy
 
+### Free Zero-Login Migration & TCO Utilities (MIT Open-Source)
+
+Benchmark migration savings and test endpoint payloads locally in-browser with zero account setup:
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — calculate true USD TCO vs. fixed monthly seat plans.
+- **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — audit AI crawler access rules and `/llms.txt` readiness.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — translate brittle cURL commands into normalized JSON / MCP workflows ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
 ---
 
 *Originally published on the EveryInfra blog: [Fallback proxy: route only the blocked calls through a residential exit](https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication).
-
