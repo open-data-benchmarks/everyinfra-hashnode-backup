@@ -3,7 +3,7 @@ title: "Mine RedNote Notes and Export Comments at Scale in Python"
 slug: rednote-comment-sentiment-python-pipeline
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-comments-batch-export-api-guide
 hashnode_url: https://everyinfra.hashnode.dev/rednote-comment-sentiment-python-pipeline
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:38+08:00
 ---
 
 **TL;DR:** Build a stateless Python pipeline that searches RedNote (Xiaohongshu) posts, refreshes missing `xsec_token` URLs via `note`, paginates deterministic `comments` + nested `sub_comments`, and exports clean comment sentiment JSON—at **`$5.56 / 1K` calls** (`$0/mo` subscription, no cookies).
@@ -84,5 +84,12 @@ def collect_note_discussion(note_id_or_url: str, max_pages: int = 3, expand_repl
 Want multi-note batching in a single call? Swap single-note `comments` loops for `comments_batch` (`urls`: up to `20` tokenized note URLs per slice, `$5.56 / 1K` target notes). Check full parameter schemas and interactive testing on the [EveryInfra Xiaohongshu API page](https://everyinfra.com/en/xiaohongshu-api?ref=c1-xhs-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-xhs-b1).
 
 ---
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 **Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b3) · [Browse No-Login API Docs (`138` platforms /`1,142` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b3)
