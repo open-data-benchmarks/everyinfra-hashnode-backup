@@ -3,7 +3,7 @@ title: "Dual-MCP Competitor Research: Box MCP + Web Data"
 slug: box-mcp-server-competitor-research
 canonical_url: https://everyinfra.com/en/blog/box-mcp-server-competitor-research
 hashnode_url: https://everyinfra.hashnode.dev/box-mcp-server-competitor-research
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:22+08:00
 ---
 
 > **Architecture Pattern — Private Context + Live Public Signals:** Pairing `mcp.box.com` internal briefs with `api.everyinfra.com/mcp` public reviews cross-checks product claims at `$0.2856–$0.3356` per full competitor sweep. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. See live MCP endpoints on [EveryInfra MCP Server](https://everyinfra.com/en/mcp-server?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).
@@ -595,6 +595,13 @@ Verification note: Checked against Box MCP, MCP 2026-07-28, Claude, OpenAI, Grok
 1. Box (YouTube @box), *Securing MCP Server*, 2025-11-13, https://www.youtube.com/watch?v=KYWr454hGF0
 1. Reddit `r/mcp`, *Box MCP works great*, 2026-10-10, https://www.reddit.com/r/mcp/comments/1x2oit3/box_mcp_works_great/
 1. Reddit `r/ClaudeAI`, *Admin Thoughts on Box MCP*, 2026-11-13, https://www.reddit.com/r/ClaudeAI/comments/1xvkkew/claude_enterprise_admin_thoughts_on_the_box_mcp/
+
+### Free Zero-Login Engineering Utilities (MIT Open-Source)
+
+Verify agent configurations and test payload conversions locally in your browser without creating an account:
+- **[MCP Config (`mcp.json`) Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html)** — lint and export `mcp.json` across Claude Desktop, Cursor, and Windsurf.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert HTTP cURL commands into Remote MCP calls and REST client code.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model per-1K PAYG USD spend vs. monthly recurring subscriptions ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
