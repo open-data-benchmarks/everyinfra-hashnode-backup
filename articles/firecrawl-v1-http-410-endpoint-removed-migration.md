@@ -4,6 +4,7 @@ slug: firecrawl-v1-http-410-endpoint-removed-migration
 canonical_url: https://everyinfra.hashnode.dev/firecrawl-v1-http-410-endpoint-removed-migration
 hashnode_url: https://everyinfra.hashnode.dev/firecrawl-v1-http-410-endpoint-removed-migration
 synced_at: 2026-12-21T06:27:11+08:00
+cover_image: "https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/31718bc3-9979-4aa7-b255-1955eb150ccf.png"
 ---
 
 EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=k1-hot-fc410-c1-a-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription, non-expiring balances, and a flat **`$0.6944 / 1K`** standard rate across `read`, `web`, `map`, and `crawl`—avoiding monthly seat expiration or stealth proxy multipliers.
@@ -92,3 +93,5 @@ Or connect via Remote MCP (`https://api.everyinfra.com/mcp/all`) and CLI (`npx @
 
 - **Migrate off `HTTP 410` in minutes**: **[Open EveryInfra Console (`$0/mo` PAYG USD)](https://everyinfra.com/app?ref=k1-hot-fc410-c1-a-b1)**
 - **Side-by-side comparison**: **[Firecrawl vs EveryInfra](https://everyinfra.com/en/alternatives/firecrawl?ref=k1-hot-fc410-c1-a-b1)** | **[Firecrawl Pricing Explained](https://everyinfra.com/en/blog/firecrawl-pricing-explained?ref=k1-hot-fc410-c1-a-b1)** | **[API Documentation](https://everyinfra.com/en/docs?ref=k1-hot-fc410-c1-a-b1)**
+
+![Firecrawl v1 to EveryInfra 1:1 Migration Matrix](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/057fe088-b495-48fb-9215-0ac19e04f940.png)
