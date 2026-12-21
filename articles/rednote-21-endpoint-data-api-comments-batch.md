@@ -3,7 +3,7 @@ title: "RedNote (Xiaohongshu) 21-Endpoint Data API: Bulk Notes & `comments_batch
 slug: rednote-21-endpoint-data-api-comments-batch
 canonical_url: https://everyinfra.com/en/xiaohongshu-api
 hashnode_url: https://everyinfra.hashnode.dev/rednote-21-endpoint-data-api-comments-batch
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:43+08:00
 ---
 
 **TL;DR:** Collect public Xiaohongshu (RedNote) notes, `xsec_token` share links, batch comments across up to `20` notes per call (`comments_batch`), and e-commerce product reviews via stateless HTTPS calls—`20` sync endpoints at **`$5.56 / 1K`** (`$0.005556`) and creator-square discovery (`pgy_content_square`) at **`$16.00 / 1K`** (`$0.016`), with `$0/mo` subscription and zero login cookies.
@@ -119,5 +119,11 @@ Inspect full parameter schemas, response examples, and live USD pricing tiers on
 
 ---
 
-> **Try EveryInfra Live (`138` platforms /`1,142` Endpoints · `$0/mo` USD PAYG):** [Get API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication)
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
 
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
+> **Try EveryInfra Live (`138` platforms /`1,142` Endpoints · `$0/mo` USD PAYG):** [Get API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication)
