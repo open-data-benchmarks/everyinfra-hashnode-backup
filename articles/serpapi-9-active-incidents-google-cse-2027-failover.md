@@ -3,7 +3,7 @@ title: "SerpApi 9 Active Incidents & Google CSE 2027 Sunset: Multi-Engine Search
 slug: serpapi-9-active-incidents-google-cse-2027-failover
 canonical_url: https://everyinfra.com/en/docs
 hashnode_url: https://everyinfra.hashnode.dev/serpapi-9-active-incidents-google-cse-2027-failover
-synced_at: 2026-12-22T04:02:00+08:00
+synced_at: 2026-12-22T04:03:53+08:00
 ---
 
 At **03:56 SGT on December 22, 2026**, `https://status.serpapi.com/api/v2/incidents/unresolved.json` listed **9 concurrent unresolved incidents** (**5 major**, **4 minor**) breaking `site:` operator queries, `page > 3` Light Search pagination, Google AI Overview follow-ups, advanced operators, and `ebay.com` searches—while **Google Custom Search JSON API shuts down permanently on January 1, 2027** (`10` days away).
@@ -18,7 +18,7 @@ At **03:56 SGT on December 22, 2026**, `https://status.serpapi.com/api/v2/incide
 - **Google CSE sunsets in 10 days (Jan 1, 2027)**: Legacy `$5.00 / 1,000` JSON API access is closed to new customers and reaches end-of-life on January 1, 2027, while Vertex AI Search enforces a 50-domain ceiling on custom web engines.
 - **One flat failover contract fixes both**: Switch query routing and markdown extraction to `/api/v1/search` (**`$0.694 / 1K` USD**), offload marketplace `ebay.search` jobs to `/api/v1/social` (**`$1.389 / 1K` USD** for 20 rows), and eliminate surprise parameter charges with pre-billing `HTTP 422` validation (**`137–147 ms`**, **`$0.000`**).
 
-**Quick Navigation (`$0/mo` PAYG USD):** [CSE Migration Calculator (Free)](https://everyinfra.github.io/everyinfra-browser-extension/google-cse-migration-calculator.html?ref=c1-serpapi-9inc-a) | [12-Tool Open Hub (Tool #13 SerpApi Migrator joining next)](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-serpapi-9inc-a) | [SerpApi Alternatives Matrix](https://everyinfra.com/en/alternatives/serpapi?ref=c1-serpapi-9inc-a) | [API Docs](https://everyinfra.com/en/docs?ref=c1-serpapi-9inc-a)
+**Quick Navigation (`$0/mo` PAYG USD):** [CSE Migration Calculator (Free)](https://everyinfra.github.io/everyinfra-browser-extension/google-cse-migration-calculator.html?ref=c1-serpapi-9inc-a) | [SerpApi-to-EveryInfra Migrator (Free Tool #13)](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-serpapi-9inc-a) | [14-Tool Open Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-serpapi-9inc-a) | [SerpApi Alternatives Matrix](https://everyinfra.com/en/alternatives/serpapi?ref=c1-serpapi-9inc-a) | [API Docs](https://everyinfra.com/en/docs?ref=c1-serpapi-9inc-a)
 
 ---
 
@@ -133,6 +133,6 @@ If Claude Code, Cursor, or Windsurf is managing migration scripts for your team,
 
 Or run zero-setup migration checks right in your browser using our open-source **12-Tool Utility Suite (`MIT`)**:
 - **[Google CSE 2027 Migration Calculator (Free Tool #7)](https://everyinfra.github.io/everyinfra-browser-extension/google-cse-migration-calculator.html?ref=c1-serpapi-9inc-a)** — Instant cost calculator + Python/Node/MCP code generator (`$5/1K -> $0.694/1K`).
-- **[12-Tool Browser Engineering Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-serpapi-9inc-a)** — Zero-login developer tools (`Tool #13` dedicated SerpApi-to-EveryInfra Migrator arriving next in the same repository).
+- **[SerpApi-to-EveryInfra Migrator (Free Tool #13)](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-serpapi-9inc-a)** — Instant endpoint & cost migration calculator for active SerpApi pipelines (part of the **[14-Tool Open Engineering Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-serpapi-9inc-a)**).
 
 **[Start Free PAYG Console ($0/mo Base)](https://everyinfra.com/app?ref=c1-serpapi-9inc-a)** · **[Explore All Search & Scraping Docs](https://everyinfra.com/en/docs?ref=c1-serpapi-9inc-a)**
