@@ -1,9 +1,9 @@
 ---
 title: "Firecrawl v1 HTTP 410 (ENDPOINT_REMOVED): v2 Silent Traps & Migration"
 slug: firecrawl-v1-http-410-endpoint-removed-migration
-canonical_url: standalone
+canonical_url: https://everyinfra.com/en/alternatives/firecrawl
 hashnode_url: https://everyinfra.hashnode.dev/firecrawl-v1-http-410-endpoint-removed-migration
-synced_at: 2026-12-22T00:13:27+08:00
+synced_at: 2026-12-22T04:08:30+08:00
 ---
 
 EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=k1-hot-fc410-c1-a-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription, non-expiring balances, and a flat **`$0.6944 / 1K`** standard rate across `read`, `web`, `map`, and `crawl`—avoiding monthly seat expiration or stealth proxy multipliers.
@@ -101,3 +101,8 @@ Benchmark migration savings and test endpoint payloads locally in-browser with z
 - **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — calculate true USD TCO vs. fixed monthly seat plans.
 - **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — audit AI crawler access rules and `/llms.txt` readiness.
 - **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — translate brittle cURL commands into normalized JSON / MCP workflows ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[Firecrawl v1 410-to-EveryInfra Migrator (Tool #14)](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-410-to-everyinfra-migrator.html?ref=k1-hot-fc410-c1-a-b1)**: Convert deprecated /v1/extract and scrape endpoints to live /api/v1/search (tool="read", $0.694/1K) or Remote MCP configs interactively (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=k1-hot-fc410-c1-a-b1)**.
