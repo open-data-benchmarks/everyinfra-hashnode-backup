@@ -3,7 +3,7 @@ title: "yt-dlp VK JSON Error & YouTube 429 Fix (2026) — Architecture & Cost"
 slug: yt-dlp-vk-json-error-youtube-429-fix
 canonical_url: https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/yt-dlp-vk-json-error-youtube-429-fix
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:19+08:00
 ---
 
 > **Key benchmarks (measured):**
@@ -249,9 +249,15 @@ Verification note: Drafted with AI assistance and verified by an engineer. All E
 1. EveryInfra, "OpenAPI 3.1 Specification", verified `2026-12-20`, [https://api.everyinfra.com/openapi.json](https://api.everyinfra.com/openapi.json)
 1. IETF RFC 9110 & RFC 9457, "HTTP Semantics & Problem Details for HTTP APIs", [https://www.rfc-editor.org/rfc/rfc9457.html](https://www.rfc-editor.org/rfc/rfc9457.html)
 
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
+
 ---
 
 *Originally published on the EveryInfra blog: [yt-dlp VK JSON Error & YouTube 429 Fix (2026)](https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=bottom).
-
