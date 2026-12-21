@@ -3,7 +3,7 @@ title: "Xiaohongshu Sentiment & Pugongying Creator API Guide"
 slug: xiaohongshu-brand-sentiment-pgy-discovery
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-pugongying-influencer-creator-api
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-brand-sentiment-pgy-discovery
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:40+08:00
 ---
 
 **TL;DR:** Combine organic RedNote keyword monitoring (`search` + `comments_batch`), e-commerce store signals (`product_search` + `product_detail` + `reviews`) at **`$5.56 / 1K`**, and Pugongying creator square benchmarking (`pgy_content_square` at **`$16.00 / 1K`**) inside one stateless USD workflow.
@@ -77,5 +77,12 @@ def collect_category_intel(brand_keyword: str, sku_keyword: str) -> dict:
 Explore live fields, sample payloads, and transparent per-call rates on the [EveryInfra Xiaohongshu API page](https://everyinfra.com/en/xiaohongshu-api?ref=c1-xhs-hashnode-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-xhs-b1) (or use `?ref=c1-xhs-devto-b1` / `?ref=c1-xhs-substack-b1` when testing Dev.to & Substack cohorts).
 
 ---
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 **Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b2) · [Browse No-Login API Docs (`138` platforms /`1,142` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b2)
