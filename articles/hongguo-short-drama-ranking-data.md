@@ -3,7 +3,7 @@ title: "Pull All 7 Hongguo Short Drama Charts via REST API"
 slug: hongguo-short-drama-ranking-data
 canonical_url: https://everyinfra.com/en/blog/hongguo-short-drama-ranking-data
 hashnode_url: https://everyinfra.hashnode.dev/hongguo-short-drama-ranking-data
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:14:06+08:00
 ---
 
 Automating daily market tracking across all seven Hongguo Short Drama leaderboards (`Hot`, `Prestige`, `Upcoming`, `New`, `Trending Search`, `Must-Watch`, `Most Saved`) requires clean normalized rank JSON rather than brittle APK hooks. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Quickstart curl/Python setup is documented on [EveryInfra Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).
@@ -528,6 +528,13 @@ Verification note: we checked the policy facts against the original NRTA and Cyb
 1. China to step up regulation on micro-dramas, China Daily Asia, 2026-12-02, https://www.chinadailyasia.com/article/643600
 1. Investment watch: NRTA micro-drama campaign (in Chinese), Cailian Press, 2026-12-02, https://www.cls.cn/detail/2550236
 1. Hongguo AI drama contest names seven genres (in Chinese), Woshipm, 2026-12-03, https://www.woshipm.com/ai/6505030.html
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
