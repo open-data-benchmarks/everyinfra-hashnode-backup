@@ -3,7 +3,7 @@ title: "Fix youtube-transcript-api 429 on AWS, GCP & Azure"
 slug: youtube-transcript-api-cloud-ip-429-fix
 canonical_url: https://everyinfra.com/en/blog/youtube-transcript-api-cloud-ip-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/youtube-transcript-api-cloud-ip-429-fix
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:45+08:00
 ---
 
 ```text
@@ -124,6 +124,13 @@ In our `2026-12-19 02:58` SGT live probe, sending `params={"video_id": "jNQXAC9I
 If a YouTube URL lacks closed captions (`has_transcript: false`), caption lookup does not consume valid-transcript charges, and uncaptioned long-form video transcription runs transparently via audio-backed fallback at `$2.50` per `1,000` audio minutes (`$0.0025/min`). You can inspect the vertical [YouTube transcript API overview](https://everyinfra.com/en/youtube-api/transcript?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) and live [OpenAPI spec](https://api.everyinfra.com/openapi.json) directly before migrating workloads.
 
 *Verification note: `youtube-transcript-api` `v1.2.6` (`2026-12-03`) cloud-blocking notes are cited from public PyPI and GitHub documentation; production issues (`HoloGlish#51`, `Kuroyoutube-ai#45`) come from public GitHub threads (`2026-12-11`); EveryInfra response timings and `billing.charged_usd` receipts come from live gateway probes run at `2026-12-19 02:58:01 SGT`.*
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
