@@ -3,7 +3,7 @@ title: "Pull All 7 Hongguo Short Drama Charts via REST API"
 slug: hongguo-short-drama-ranking-data
 canonical_url: https://everyinfra.com/en/blog/hongguo-short-drama-ranking-data
 hashnode_url: https://everyinfra.hashnode.dev/hongguo-short-drama-ranking-data
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 Automating daily market tracking across all seven Hongguo Short Drama leaderboards (`Hot`, `Prestige`, `Upcoming`, `New`, `Trending Search`, `Must-Watch`, `Most Saved`) requires clean normalized rank JSON rather than brittle APK hooks. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Quickstart curl/Python setup is documented on [EveryInfra Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3#quickstart).

@@ -3,7 +3,7 @@ title: "Fix youtube-transcript-api 429 on AWS, GCP & Azure"
 slug: youtube-transcript-api-cloud-ip-429-fix
 canonical_url: https://everyinfra.com/en/blog/youtube-transcript-api-cloud-ip-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/youtube-transcript-api-cloud-ip-429-fix
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 ```text

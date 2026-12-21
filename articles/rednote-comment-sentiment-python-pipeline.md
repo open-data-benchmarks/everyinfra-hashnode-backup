@@ -3,7 +3,7 @@ title: "Mine RedNote Notes and Export Comments at Scale in Python"
 slug: rednote-comment-sentiment-python-pipeline
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-comments-batch-export-api-guide
 hashnode_url: https://everyinfra.hashnode.dev/rednote-comment-sentiment-python-pipeline
-synced_at: 2026-12-21T15:10:49+08:00
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 **TL;DR:** Build a stateless Python pipeline that searches RedNote (Xiaohongshu) posts, refreshes missing `xsec_token` URLs via `note`, paginates deterministic `comments` + nested `sub_comments`, and exports clean comment sentiment JSON—at **`$5.56 / 1K` calls** (`$0/mo` subscription, no cookies).
@@ -85,4 +85,4 @@ Want multi-note batching in a single call? Swap single-note `comments` loops for
 
 ---
 
-**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b3) · [Browse No-Login API Docs (`138` Platforms / `1,134` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b3)
+**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b3) · [Browse No-Login API Docs (`138` platforms /`1,142` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b3)

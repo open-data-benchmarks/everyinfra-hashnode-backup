@@ -3,7 +3,7 @@ title: "Firecrawl v1 HTTP 410 (ENDPOINT_REMOVED): v2 Silent Traps & Migration"
 slug: firecrawl-v1-http-410-endpoint-removed-migration
 canonical_url: standalone
 hashnode_url: https://everyinfra.hashnode.dev/firecrawl-v1-http-410-endpoint-removed-migration
-synced_at: 2026-12-21T15:10:41+08:00
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=k1-hot-fc410-c1-a-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription, non-expiring balances, and a flat **`$0.6944 / 1K`** standard rate across `read`, `web`, `map`, and `crawl`—avoiding monthly seat expiration or stealth proxy multipliers.
@@ -50,7 +50,7 @@ Verified directly against live [`GET https://api.everyinfra.com/api/v1/search/to
 | `POST /v1/search` | `HTTP 410 ENDPOINT_REMOVED` | Payload moved to `data.web`; default `limit` doubled `5 -> 10` | `web` (`deep` `$1.3889` / `crosscheck` `$2.7778`) | **`$0.6944 / 1K`** |
 | `POST /v1/map` | `HTTP 410 ENDPOINT_REMOVED` | String array changed to `{ url }` objects | `map` (`site structure URLs`) | **`$0.6944 / 1K`** |
 | `POST /v1/crawl` | `HTTP 410 ENDPOINT_REMOVED` | `maxDepth` deleted; poll endpoint renamed to `active` | `crawl` (`multi-page clean extraction`) | **`$0.6944 / 1K`** |
-| Structured Social / Marketplace | Timeouts & 5× proxy escalation | Manual prompt extraction per target | `138` platforms / `954` native JSON endpoints | **`$0.556–$5.556 / 1K`** |
+| Structured Social / Marketplace | Timeouts & 5× proxy escalation | Manual prompt extraction per target | `138` platforms /`1,142` native JSON endpoints | **`$0.556–$5.556 / 1K`** |
 
 For full pricing comparisons—including non-expiring PAYG balances versus monthly subscription resets—see our [Firecrawl Pricing Explained breakdown](https://everyinfra.com/en/blog/firecrawl-pricing-explained?ref=k1-hot-fc410-c1-a-b1) and [Firecrawl Alternative hub](https://everyinfra.com/en/alternatives/firecrawl?ref=k1-hot-fc410-c1-a-b1).
 
@@ -94,4 +94,5 @@ Or connect via Remote MCP (`https://api.everyinfra.com/mcp/all`) and CLI (`npx @
 - **Side-by-side comparison**: **[Firecrawl vs EveryInfra](https://everyinfra.com/en/alternatives/firecrawl?ref=k1-hot-fc410-c1-a-b1)** | **[Firecrawl Pricing Explained](https://everyinfra.com/en/blog/firecrawl-pricing-explained?ref=k1-hot-fc410-c1-a-b1)** | **[API Documentation](https://everyinfra.com/en/docs?ref=k1-hot-fc410-c1-a-b1)**
 
 ![Firecrawl v1 to EveryInfra 1:1 Migration Matrix](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/057fe088-b495-48fb-9215-0ac19e04f940.png)
+
 

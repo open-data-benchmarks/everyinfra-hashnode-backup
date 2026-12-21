@@ -3,7 +3,7 @@ title: "yt-dlp VK JSON Error & YouTube 429 Fix (2026) — Architecture & Cost"
 slug: yt-dlp-vk-json-error-youtube-429-fix
 canonical_url: https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix
 hashnode_url: https://everyinfra.hashnode.dev/yt-dlp-vk-json-error-youtube-429-fix
-synced_at: 2026-12-21T15:10:03+08:00
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 > **Key benchmarks (measured):**
@@ -254,3 +254,4 @@ Verification note: Drafted with AI assistance and verified by an engineer. All E
 *Originally published on the EveryInfra blog: [yt-dlp VK JSON Error & YouTube 429 Fix (2026)](https://everyinfra.com/en/blog/yt-dlp-vk-json-error-youtube-429-fix). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=bottom).
+

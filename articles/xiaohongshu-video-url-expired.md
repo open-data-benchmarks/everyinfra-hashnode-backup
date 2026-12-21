@@ -3,7 +3,7 @@ title: "Xiaohongshu Video URLs Expired: sign, t & HEAD Fixes"
 slug: xiaohongshu-video-url-expired
 canonical_url: https://everyinfra.com/en/blog/xiaohongshu-video-url-expired
 hashnode_url: https://everyinfra.hashnode.dev/xiaohongshu-video-url-expired
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 Three distinct root causes trigger expired-looking RedNote (`xiaohongshu`) MP4 failures: a rotated CDN host path, a CDN rejecting `HEAD` while streaming `GET`, or an expired `sign`/`t` query pair. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Every diagnostic probe below ran at `$0.005556` per valid resolution on [EveryInfra Xiaohongshu Video API](https://everyinfra.com/en/xiaohongshu-api/video?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) (zero charge on `$0` `422` parameter errors).
@@ -619,3 +619,4 @@ Next step: Explore live payloads and USD rates on [Xiaohongshu Video API](https:
 - [Competitor Tracking (`user_posts`) API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=c1-hashnode-b3) — cursor pagination & content delta diffs
 - [E-Commerce Product Search & Buyer Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=c1-hashnode-b3) — `product_search`, `product_detail`, and `reviews` (`rating`, `service_rating`, `logistics_rating`)
 - [10-Provider Cost Benchmark (100K/1M calls/mo)](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=c1-hashnode-b3) & [Qovia Xiaohongshu API Alternative](https://everyinfra.com/en/blog/qovia-xiaohongshu-api-alternative?ref=c1-hashnode-b3)
+

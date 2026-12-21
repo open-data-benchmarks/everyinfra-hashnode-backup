@@ -3,7 +3,7 @@ title: "Fallback proxy: route only the blocked calls through a residential exit 
 slug: route-only-blocked-calls-fallback-proxy-proxies-sx
 canonical_url: https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx
 hashnode_url: https://everyinfra.hashnode.dev/route-only-blocked-calls-fallback-proxy-proxies-sx
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 *Run this workflow against live data in seconds via [Amazon API](https://everyinfra.com/en/amazon-api/search?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-d-b2&utm_content=top).*
@@ -393,7 +393,7 @@ Fourth, security disclosures highlight why proxy buyers must audit IP sourcing. 
 
 When residential IPs still fail JavaScript or TLS checks, move that guarded domain to a structured data API. In our 30-URL benchmark, 11 of 18 protected sites blocked both datacenter and residential home exits completely. Even when a headless browser over residential proxies solves those challenges, bandwidth jumps and HTML parsers break whenever page markup changes.
 
-On December 16, 2026 at 20:23 SGT, the public [EveryInfra capability catalog](https://api.everyinfra.com/api/v1/social/catalog) listed 121 platforms and 871 available capabilities. Sixteen capabilities cover hard targets from our benchmark directly. On the same evening, we ran six live calls plus one deliberate parameter-error test against `POST /api/v1/social` across three Singapore time windows (20:25–20:27 SGT, 20:50–20:53 SGT, and 21:12 SGT).
+On December 16, 2026 at 20:23 SGT, the public [EveryInfra capability catalog](https://api.everyinfra.com/api/v1/social/catalog) listed 138 platforms and 1,142 available capabilities. Sixteen capabilities cover hard targets from our benchmark directly. On the same evening, we ran six live calls plus one deliberate parameter-error test against `POST /api/v1/social` across three Singapore time windows (20:25–20:27 SGT, 20:50–20:53 SGT, and 21:12 SGT).
 
 | Time (December 16, 2026 SGT) | Capability | Parameters | HTTP | Elapsed | Items | `charged_usd` |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -541,3 +541,4 @@ Verification note: We checked Proxies.sx gateway, cookbook, pricing, mobile, res
 *Originally published on the EveryInfra blog: [Fallback proxy: route only the blocked calls through a residential exit](https://everyinfra.com/en/blog/route-only-blocked-calls-fallback-proxy-proxies-sx). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 Pay-per-call pricing (no monthly lock-in): [everyinfra.com/en/pricing](https://everyinfra.com/app?ref=c1-hashnode-d-b2&utm_source=hashnode&utm_medium=syndication).
+

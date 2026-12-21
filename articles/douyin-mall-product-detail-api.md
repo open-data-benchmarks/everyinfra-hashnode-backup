@@ -3,7 +3,7 @@ title: "Douyin Mall Product Detail API: Live Schema & Pricing"
 slug: douyin-mall-product-detail-api
 canonical_url: https://everyinfra.com/en/blog/douyin-mall-product-detail-api
 hashnode_url: https://everyinfra.hashnode.dev/douyin-mall-product-detail-api
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 **Payload Anatomy & SKU Pricing Benchmark:** Pulling Douyin Mall SKU variants, prices, sales counters, and shop ratings takes one synchronous REST call rather than maintaining headless mobile emulators. EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. Full schema specs and rates are published in the [EveryInfra Douyin API docs](https://everyinfra.com/en/douyin-api?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3).

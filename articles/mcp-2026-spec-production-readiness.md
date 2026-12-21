@@ -3,7 +3,7 @@ title: "MCP 2026-07-28 Spec Audit: 30 Live Probing Checks"
 slug: mcp-2026-spec-production-readiness
 canonical_url: https://everyinfra.com/en/blog/mcp-2026-spec-production-readiness
 hashnode_url: https://everyinfra.hashnode.dev/mcp-2026-spec-production-readiness
-synced_at: 2026-12-20 18:36 SGT
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 **Protocol Readiness TL;DR:** EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with $0/mo subscription. When validating MCP servers built for the `2026-07-28` specification (`server/discover`, `-32020` header/body parity checks, and stateless `job_id` polling), 38 protocol/error checks cost **`$0`** while live data `tools/call` probes totaled `$0.011805` (`0.11s` 4xx median vs `0.73s` paid calls). Review the [EveryInfra MCP Server Integration Guide](https://everyinfra.com/en/mcp-server?ref=c1-hashnode-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b3) before shipping production agent connectors.

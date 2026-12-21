@@ -3,7 +3,7 @@ title: "How to Jina Reader API Pricing & Alternatives (2026 Live Tests)"
 slug: jina-reader-ai-api-pricing-alternatives
 canonical_url: https://everyinfra.com/en/blog/jina-reader-ai-api-pricing-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/jina-reader-ai-api-pricing-alternatives
-synced_at: 2026-12-21T15:10:38+08:00
+synced_at: 2026-12-21T22:19:15+08:00
 ---
 
 **TL;DR:** Compare Jina Reader API token billing, 10K search minimums, and 40x OCR multipliers against flat $0.694/1K page read and map benchmarks.
@@ -227,3 +227,4 @@ Verification note: Drafted with AI assistance and verified by engineering agains
 *Originally published on the EveryInfra blog: [Jina Reader API Pricing & Alternatives (2026 Live Tests)](https://everyinfra.com/en/blog/jina-reader-ai-api-pricing-alternatives). This article was written with AI assistance; the numbers come from the API calls and sources linked above, and were checked before publishing.*
 
 **Compare live schemas & per-call costs:** [Open Web API](https://everyinfra.com/en/web-api?ref=c1-hashnode-c-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b2&utm_content=bottom) · [Pay-per-call Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b2&utm_content=bottom)
+
