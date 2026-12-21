@@ -1,15 +1,14 @@
 ---
-canonical_url: https://everyinfra.com/en/blog/chatgpt-for-marketing-48-connectors-live-data-gap
 title: "Build a Live ChatGPT for Marketing VoC Pipeline in Python"
 slug: chatgpt-for-marketing-live-voc-pipeline-python
-canonical_url: https://everyinfra.hashnode.dev/chatgpt-for-marketing-live-voc-pipeline-python
+canonical_url: https://everyinfra.com/en/blog/chatgpt-for-marketing-48-connectors-live-data-gap
 hashnode_url: https://everyinfra.hashnode.dev/chatgpt-for-marketing-live-voc-pipeline-python
-synced_at: 2026-12-20T23:45:02+08:00
+synced_at: 2026-12-21T15:10:47+08:00
 ---
 
 **TL;DR:** OpenAI launched **ChatGPT for Marketing** on December 18, 2026 with three core layers—a persistent `Marketing Space`, `11` built-in `@Marketing` skills, and `48–50` partner connectors—yet **zero built-in connectors** extract structured Voice-of-Customer (VoC) evidence from Trustpilot, G2, App Store reviews, Reddit complaints, and TikTok videos alongside live competitor landing pages. Below is the exact zero-dependency Python CLI and hosted MCP workflow from EveryInfra's open-source [`marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research) plugin that plugs that data gap.
 
-> **Start Live (`$0/mo` USD Pay-As-You-Go · `126` Platforms / `954` Endpoints):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1) · [Open-Source Plugin on GitHub](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
+> **Start Live (`$0/mo` USD Pay-As-You-Go · `138` Platforms / `1,134` Endpoints):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1) · [Browse No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1) · [Open-Source Plugin on GitHub](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
 
 ![VoC Data Layer Architecture: Marketing Space to Trustpilot, G2, App Store, Reddit, and TikTok JSON Brief](https://social.everyinfra.com/uploads/2026/12/20/c175095910ed8b2bbbd435987107c169c10.jpg)
 
@@ -156,15 +155,17 @@ python3 marketing-voc-research/voc_brief.py \
 If your marketing or growth team prefers interactive prompts instead of running a Python CLI, connect EveryInfra's hosted Remote MCP server directly using OAuth 2.0 + CIMD:
 
 - **Hosted Remote MCP URL**: `https://api.everyinfra.com/mcp/all`
-- **Catalog Coverage**: `126` platforms / `954` structured JSON endpoints under one unified gateway
+- **Catalog Coverage**: `138` platforms / `954` structured JSON endpoints under one unified gateway
 - **Per-Key Guardrails for Team Agents**: Scope each API key with hard **USD spend caps**, per-key **RPM limits**, optional IP allowlists, endpoint scopes, and instant revocation before sharing with autonomous skills
 
 Once connected alongside `plugins/everyinfra/skills/marketing-voc-research/SKILL.md`, one natural-language prompt feeds verified Trustpilot, G2, App Store, Reddit, and TikTok quotes straight into your `Marketing Space` brief without copy-pasting screenshots.
 
 ---
 
+> **Deep Dive Benchmark:** Also see the full 48-connector gap breakdown in [ChatGPT for Marketing: The 48-Connector Live Data Gap](https://everyinfra.com/en/blog/chatgpt-for-marketing-48-connectors-live-data-gap?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1).
+
 ## Next Steps
 
 1. **Generate a scoped USD PAYG key (`$0/mo`, non-expiring balance)**: [Open EveryInfra Console](https://everyinfra.com/app?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1)
-2. **Inspect schemas across all `126` platforms (`954` endpoints, zero login wall)**: [Browse EveryInfra API Docs](https://everyinfra.com/en/docs?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1)
+2. **Inspect schemas across all `138` platforms (`1,134` capabilities, zero login wall)**: [Browse EveryInfra API Docs](https://everyinfra.com/en/docs?ref=c1-cgptmkt-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cgptmkt-b1)
 3. **Fork or run the zero-dependency VoC skill**: [`everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research`](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/marketing-voc-research)
