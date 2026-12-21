@@ -3,7 +3,7 @@ title: "Pinduoduo Data API in Python: 16 Sync Endpoints & 50-SKU Check"
 slug: pinduoduo-15-endpoint-data-api
 canonical_url: https://everyinfra.com/en/pinduoduo-api
 hashnode_url: https://everyinfra.hashnode.dev/pinduoduo-15-endpoint-data-api
-synced_at: 2026-12-21T15:10:08+08:00
+synced_at: 2026-12-21T15:10:45+08:00
 ---
 
 **TL;DR:** Pull live Pinduoduo keyword search results, category and shop catalogs (`category_products` / `shop_products`), `50`-SKU Ten Billion Subsidy (`百亿补贴`) batch checks, verified buyer reviews, flash sales, and shop metadata over stateless HTTPS calls—starting at **`$3.00 / 1K`** (`$0.003`) for taxonomy discovery and **`$5.56 / 1K`** (`$0.005556`) for `search`, `category_products`, and `shop_products`, with **`$0/mo`** subscription and zero login cookies.
@@ -25,7 +25,7 @@ Every endpoint executes synchronously at `POST https://api.everyinfra.com/api/v1
 | **Verified Buyer Reviews (`$16.67 / 1K`)** | `$0.016667` | `reviews` | `product_id` (`filter` = `all`/`picture`/`sku`), `10` reviews/page via `page_token` with `rating`, `desc_score`, `logistics_score`, `service_score`, `seller_reply`, `followup_text`, `is_verified_purchase` |
 | **Live Promos & Channel Feeds (`$30.00 / 1K`)** | `$0.03` | `subsidy_products`, `flash_sales`, `live_ranking`, `channel_feed` | Ten Billion Subsidy list (~20/call), timed flash-sale stock/windows (~15–20/call), live rooms (~16/call), and section feeds (`channel` from `channels`; ~20/page) |
 
-Launch a live API key with zero monthly subscription at the [EveryInfra Console](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1) or inspect all `126` platforms (`954` endpoints) without signing in via [EveryInfra No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1).
+Launch a live API key with zero monthly subscription at the [EveryInfra Console](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1) or inspect all `138` platforms (`1,134` capabilities) without signing in via [EveryInfra No-Login API Docs](https://everyinfra.com/en/docs?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1).
 
 ## Four Engineering Guardrails From the Live Pinduoduo Catalog
 
@@ -100,5 +100,5 @@ def track_subsidy_and_reviews(keyword: str, max_review_calls: int = 3) -> dict:
 ## Example Cost Math & Next Steps
 
 - **Scanning `20–50` keyword results for Ten Billion Subsidy items + fetching buyer reviews on top `3` finalists**: `1` `search` (`$0.005556`) + `1` batched `subsidy_check` (`$0.006`) + `3` `reviews` calls (`$0.0500`) = **`$0.0616` total USD** (`category_products` / `shop_products` sweeps cost just **`$0.005556` per page**).
-- **MCP Integration**: All `16` verified Pinduoduo sync actions (`126` platforms / `954` endpoints total) are immediately callable from Claude Code, Cursor, Codex, or ChatGPT via `https://api.everyinfra.com/mcp/all`.
-- **Start in 30 Seconds (`$0/mo` USD PAYG)**: [Generate Your API Key in EveryInfra Console](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1) · [Browse Pinduoduo & All 126-Platform No-Login Docs](https://everyinfra.com/en/docs?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1)
+- **MCP Integration**: All `16` verified Pinduoduo sync actions (`138` platforms / `1,134` capabilities total) are immediately callable from Claude Code, Cursor, Codex, or ChatGPT via `https://api.everyinfra.com/mcp/all`.
+- **Start in 30 Seconds (`$0/mo` USD PAYG)**: [Generate Your API Key in EveryInfra Console](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1) · [Browse Pinduoduo & All 138-Platform No-Login Docs](https://everyinfra.com/en/docs?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1)
