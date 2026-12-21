@@ -3,12 +3,12 @@ title: "@everyinfra/cli: Cloud CLI for Claude Code (Zero Chrome)"
 slug: everyinfra-cloud-cli-opencli-without-chrome-claude-code
 canonical_url: standalone
 hashnode_url: https://everyinfra.hashnode.dev/everyinfra-cloud-cli-opencli-without-chrome-claude-code
-synced_at: 2026-12-21T15:10:12+08:00
+synced_at: 2026-12-21T15:10:43+08:00
 ---
 
-EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with `$0/mo` subscription, non-expiring balances, and `126` platforms (`954` cloud endpoints) accessible over REST, MCP, and now a zero-dependency open-source CLI (`@everyinfra/cli` for Node.js `>=18` and `everyinfra-cli` on PyPI).
+EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD with `$0/mo` subscription, non-expiring balances, and `138` platforms (`954` cloud endpoints) accessible over REST, MCP, and now a zero-dependency open-source CLI (`@everyinfra/cli` for Node.js `>=18` and `everyinfra-cli` on PyPI).
 
-> **Try Live in 30 Seconds (`$0/mo` USD PAYG · `126` Platforms / `954` APIs):** [Mint an API Key in Console (`/app`)](https://everyinfra.com/app?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1) · [Browse Zero-Login Docs](https://everyinfra.com/en/docs?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1) · [GitHub Repo (`MIT`)](https://github.com/everyinfra/everyinfra-cli)
+> **Try Live in 30 Seconds (`$0/mo` USD PAYG · `138` Platforms / `954` APIs):** [Mint an API Key in Console (`/app`)](https://everyinfra.com/app?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1) · [Browse Zero-Login Docs](https://everyinfra.com/en/docs?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1) · [GitHub Repo (`MIT`)](https://github.com/everyinfra/everyinfra-cli)
 
 ![EveryInfra Cloud CLI architecture diagram: Input Validation (Command Format, Parameters, Schema Check) routing through a cloud gateway mesh to clean structured JSON output.](https://social.everyinfra.com/uploads/2026/12/20/83106bec8bcab7b30e940798b551f6f6e.jpg)
 
@@ -33,7 +33,7 @@ We built and open-sourced **`@everyinfra/cli`** ([`everyinfra/everyinfra-cli`](h
 | **Local Chrome & Extension** | Requires Chrome + Browser Bridge extension + localhost daemon (`127.0.0.1:19825`) | **None** — pure `fetch` / stdlib HTTP, zero runtime npm deps (`Node >=18` or Python `uvx`) |
 | **Personal Cookies & Accounts** | Executes through your logged-in Chrome session | **None** — stateless cloud execution never touches your personal logins or cookies |
 | **Linux Docker / CI / Cron** | Desktop-coupled browser management | **Native** — pass `EVERYINFRA_API_KEY` env var in any container or CI workflow |
-| **Platform Surface** | Site adapters over browser DOM/endpoints | **`126` platforms / `954` structured APIs**, `9` per-platform video transcripts, `17` web search tools |
+| **Platform Surface** | Site adapters over browser DOM/endpoints | **`138` platforms / `954` structured APIs**, `9` per-platform video transcripts, `17` web search tools |
 | **Agent Token Efficiency** | Adapter-dependent output | Native **`--fields a,b --jsonl`** projection drops unused keys before LLM context ingestion |
 | **Retries & Long Jobs** | Browser session state | Automatic `Idempotency-Key`, backoff on `429`/`502`/`503`/`504` (`maxRetries=3`), automatic `202` polling |
 | **Cost & Scope Governance** | Uncapped local automation | **Pay-as-you-go USD from `$0.56/1K`** (long-video ASR `$2.50/1K min`), per-key USD spend caps, RPM caps & product-line scopes |
@@ -159,5 +159,5 @@ Similarly, transient upstream `HTTP 503` responses return `"fault": "service"`, 
 ## Next Steps
 
 1. **Create a scoped PAYG API key (`$0/mo`, non-expiring USD balance)**: [Open EveryInfra Console](https://everyinfra.com/app?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1)
-2. **Explore live parameters across all `126` platforms (`954` endpoints)**: [Browse No-Login Docs](https://everyinfra.com/en/docs?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1)
+2. **Explore live parameters across all `138` platforms (`1,134` capabilities)**: [Browse No-Login Docs](https://everyinfra.com/en/docs?ref=c1-cli-hn-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-cli-hn-b1)
 3. **Star or install the MIT CLI + `SKILL.md`**: [`github.com/everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) · [`pypi.org/project/everyinfra-cli`](https://pypi.org/project/everyinfra-cli/)
