@@ -3,7 +3,7 @@ title: "DeepSeek V4.1 Flash Computer Use & Remote MCP Tutorial"
 slug: deepseek-v4-1-flash-computer-use-mcp-live-data-api
 canonical_url: https://everyinfra.com/en/blog/deepseek-v4-1-flash-computer-use-mcp-live-data-api
 hashnode_url: https://everyinfra.hashnode.dev/deepseek-v4-1-flash-computer-use-mcp-live-data-api
-synced_at: 2026-12-21T23:35:25+08:00
+synced_at: 2026-12-22T00:13:12+08:00
 ---
 
 > **Skip boilerplate:** Test live endpoints, inspect JSON schemas, and run this workflow in the [Youtube API Explorer](https://everyinfra.com/en/youtube-api?ref=c1-hashnode-b-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-b-b2&utm_content=top) (pay-per-call, no monthly subscription).
@@ -262,6 +262,13 @@ Verification note: This tutorial was drafted with AI assistance and verified by 
 1. IETF RFC 9457, "Problem Details for HTTP APIs", verified `2026-12-21`, [https://www.rfc-editor.org/rfc/rfc9457.html](https://www.rfc-editor.org/rfc/rfc9457.html)
 1. MDN Web Docs, "`HTTP 429 Too Many Requests` & `Retry-After`", verified `2026-12-21`, [https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/429)
 1. n8n Docs, "HTTP Request Core Node Documentation", verified `2026-12-21`, [https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)
+
+### Free Zero-Login Engineering Utilities (MIT Open-Source)
+
+Verify agent configurations and test payload conversions locally in your browser without creating an account:
+- **[MCP Config (`mcp.json`) Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html)** — lint and export `mcp.json` across Claude Desktop, Cursor, and Windsurf.
+- **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert HTTP cURL commands into Remote MCP calls and REST client code.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model per-1K PAYG USD spend vs. monthly recurring subscriptions ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
 
