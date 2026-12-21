@@ -3,7 +3,7 @@ title: "Firecrawl /extract 410 Gone, Scraping Fish Dead, Crawl4AI +60%: 2026 Web
 slug: firecrawl-extract-scrapingfish-crawl4ai-2026-migration
 canonical_url: https://everyinfra.com/en/blog/firecrawl-v1-http-410-migration-alternative
 hashnode_url: https://everyinfra.hashnode.dev/firecrawl-extract-scrapingfish-crawl4ai-2026-migration
-synced_at: 2026-12-22T01:15:56+08:00
+synced_at: 2026-12-22T04:08:35+08:00
 ---
 
 If your scraper woke up to **`HTTP 410 Gone`** on Firecrawl `/extract` (`POST /v1/extract` or `/v2/extract`), dead DNS timeouts on **Scraping Fish** (permanently closed December 5, 2026), or sudden `+50%`–`+60%` credit burn jumps on **Crawl4AI Cloud** (effective December 8, 2026), blind endpoint hotfixes will not protect next quarter's budget.
@@ -103,5 +103,10 @@ def fetch_typed_platform(platform: str, action: str, params: dict, force_async: 
 - **[cURL to API & Remote MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html)** — convert retired `/extract` or HTML `cURL` commands directly into REST/MCP snippets ([Full 6-Tool MIT Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[Firecrawl v1 410-to-EveryInfra Migrator (Tool #14)](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-410-to-everyinfra-migrator.html?ref=c1-sfish-mig-b)**: Convert deprecated /v1/extract and scrape endpoints to live /api/v1/search (tool="read", $0.694/1K) or Remote MCP configs interactively (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-sfish-mig-b)**.
 
 *Originally published on the EveryInfra blog: [Firecrawl v1 410 ENDPOINT_REMOVED Migration & Alternatives](https://everyinfra.com/en/blog/firecrawl-v1-http-410-migration-alternative?ref=c1-sfish-mig-b). This guide was written with AI assistance; shutdown dates and credit weights reflect primary docs (`docs.firecrawl.dev/migrating-from-extract`, `crawl4ai.com/pricing`, `crawlfolio.com/data/vendor-changes/`) checked on December 22, 2026.*
