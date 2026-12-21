@@ -1,9 +1,9 @@
 ---
 title: "Google Cloud Pulled Its llms.txt Advice (404): What 337 Real AI Crawler Hits in 9.5h Reveal"
 slug: google-cloud-llms-txt-404-ai-crawler-logs-2026
-canonical_url: https://everyinfra.com/llms.txt
+canonical_url: https://everyinfra.com/en/docs
 hashnode_url: https://everyinfra.hashnode.dev/google-cloud-llms-txt-404-ai-crawler-logs-2026
-synced_at: 2026-12-22T03:01:52+08:00
+synced_at: 2026-12-22T04:08:55+08:00
 ---
 
 On December 15, 2026, a Google Cloud Networking post (*"Is your website AI-crawler ready?"*) urged engineering teams to ship clean Markdown twins and an `llms.txt` manifest. Five days later it returned a `404` error page—even as live probes confirm **`docs.cloud.google.com/llms.txt` returns `HTTP 404`**, **`cloud.google.com/llms.txt` serves an HTML Soft 404**, and an independent public benchmark logged **`337` official AI crawler hits in 9.5 hours** (`ClaudeBot`: **`203`**, `ShapBot`: **`110`**, `GPTBot`: **`24`**).
@@ -101,5 +101,10 @@ Before maintaining two copies of docs manually, run your domain through the open
 Explore live search/read specs and `$0/mo` transparent rates on [EveryInfra Docs](https://everyinfra.com/en/docs?ref=c1-llmstxt-404-a), [EveryInfra Pricing](https://everyinfra.com/en/pricing?ref=c1-llmstxt-404-a), and [Open Console](https://everyinfra.com/app?ref=c1-llmstxt-404-a).
 
 ---
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[SERP Schema & JSON-LD Validator (Tool #12)](https://everyinfra.github.io/everyinfra-browser-extension/serp-schema-jsonld-validator.html?ref=c1-llmstxt-404-a)**: Validate Organization, SoftwareApplication, FAQPage, Product, and TechArticle JSON-LD alongside robots.txt/llms.txt checks (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-llmstxt-404-a)**.
 
 *This article was written with AI assistance. All Google host status checks and `search/read` timings were verified live on December 22, 2026 (`02:58–03:00 SGT`); Google Cloud blog takedown context and the `147`-file count cite Metehan Yesilyurt's December 21 HTTP scan (`metehanai.substack.com`), and the `337` T+9.5h crawler log count comes from live Caddy access telemetry recorded on independent benchmark `bestdataapi.com`.*
