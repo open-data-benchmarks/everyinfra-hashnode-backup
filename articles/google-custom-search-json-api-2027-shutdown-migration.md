@@ -1,9 +1,9 @@
 ---
-title: "Google Custom Search JSON API Shuts Down Jan 1, 2027 (10 Days Left): Drop-In Migration Guide + Live Latency & Cost Benchmark"
+title: "Google Custom Search JSON API Shuts Down Jan 1, 2027 (10 Days Left): Drop-In Migration + Live Benchmark"
 slug: google-custom-search-json-api-2027-shutdown-migration
 canonical_url: https://everyinfra.com/en/blog/google-custom-search-api-alternative
 hashnode_url: https://everyinfra.hashnode.dev/google-custom-search-json-api-2027-shutdown-migration
-synced_at: 2026-12-22T03:01:49+08:00
+synced_at: 2026-12-22T04:08:59+08:00
 ---
 
 Existing keys on **Google Custom Search JSON API (`customsearch.googleapis.com/customsearch/v1`)** shut down permanently on **January 1, 2027**—leaving **10 days** for teams still pulling open-web JSON results or using legacy `cx` identifiers (`developers.google.com/custom-search/v1/overview`). Google Vertex AI / Agent Search caps configured site search at **`50` domains** and offers no self-serve open-web replacement.
@@ -99,5 +99,10 @@ Test queries, calculate your post-CSE savings, and verify bot policies in-browse
 - **[AI Crawler `robots.txt` & `llms.txt` Checker](https://everyinfra.github.io/everyinfra-browser-extension/robots-and-llms-txt-checker.html)** — inspect crawlability and `/llms.txt` exposure across target domains ([Full 10-Tool MIT Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 ---
+
+### Interactive Browser Utility (MIT, Zero Login)
+
+- **[SerpApi-to-EveryInfra Drop-In Migrator (Tool #13)](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-cse-sunset-a)**: Map search parameters and estimate flat USD savings ($0.694/1K) across Google Search & SERP endpoints in your browser (zero signup).
+- Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-cse-sunset-a)**.
 
 *Originally published on the EveryInfra blog: [Google Custom Search API Alternative: 2027 Migration](https://everyinfra.com/en/blog/google-custom-search-api-alternative?ref=c1-cse-sunset-a). This article was written with AI assistance; shutdown dates come from `developers.google.com/custom-search/v1/overview`, and EveryInfra latencies and USD prices were verified live on December 22, 2026 (`01:08–01:12 SGT`).*
