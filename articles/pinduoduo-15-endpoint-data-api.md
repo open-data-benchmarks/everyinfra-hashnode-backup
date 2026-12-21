@@ -3,7 +3,7 @@ title: "Pinduoduo Data API in Python: 16 Sync Endpoints & 50-SKU Check"
 slug: pinduoduo-15-endpoint-data-api
 canonical_url: https://everyinfra.com/en/pinduoduo-api
 hashnode_url: https://everyinfra.hashnode.dev/pinduoduo-15-endpoint-data-api
-synced_at: 2026-12-21T22:19:15+08:00
+synced_at: 2026-12-22T00:13:32+08:00
 ---
 
 **TL;DR:** Pull live Pinduoduo keyword search results, category and shop catalogs (`category_products` / `shop_products`), `50`-SKU Ten Billion Subsidy (`百亿补贴`) batch checks, verified buyer reviews, flash sales, and shop metadata over stateless HTTPS calls—starting at **`$3.00 / 1K`** (`$0.003`) for taxonomy discovery and **`$5.56 / 1K`** (`$0.005556`) for `search`, `category_products`, and `shop_products`, with **`$0/mo`** subscription and zero login cookies.
@@ -102,3 +102,10 @@ def track_subsidy_and_reviews(keyword: str, max_review_calls: int = 3) -> dict:
 - **Scanning `20–50` keyword results for Ten Billion Subsidy items + fetching buyer reviews on top `3` finalists**: `1` `search` (`$0.005556`) + `1` batched `subsidy_check` (`$0.006`) + `3` `reviews` calls (`$0.0500`) = **`$0.0616` total USD** (`category_products` / `shop_products` sweeps cost just **`$0.005556` per page**).
 - **MCP Integration**: All `16` verified Pinduoduo sync actions (`138` platforms /`1,142` capabilities total) are immediately callable from Claude Code, Cursor, Codex, or ChatGPT via `https://api.everyinfra.com/mcp/all`.
 - **Start in 30 Seconds (`$0/mo` USD PAYG)**: [Generate Your API Key in EveryInfra Console](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1) · [Browse Pinduoduo & All 138-Platform No-Login Docs](https://everyinfra.com/en/docs?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1)
+
+### Free Zero-Login JSON & Cost Utilities (MIT Open-Source)
+
+Inspect social/transcript responses and calculate unit API economics in-browser with zero signup:
+- **[Social JSON Instant Viewer & Converter](https://everyinfra.github.io/everyinfra-browser-extension/social-json-instant-viewer.html)** — format raw transcript and social payloads directly into clean CSV or Markdown.
+- **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
+- **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
