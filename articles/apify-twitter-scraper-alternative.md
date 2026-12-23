@@ -1,9 +1,9 @@
 ---
 title: "Apify kaitoeasyapi Twitter Scraper Discontinued (410 Gone): Migration Guide for 52K+ Developers"
-slug: apify-twitter-scraper-alternative
 canonical_url: https://everyinfra.com/en/blog/apify-twitter-scraper-alternative
 hashnode_url: https://everyinfra.hashnode.dev/apify-twitter-scraper-alternative
-synced_at: 2026-12-22T02:28:18+08:00
+tags: ["apify", "twitter", "web-scraping", "python", "api"]
+updated_at: "2026-12-24"
 ---
 
 Apify Store's most widely used X/Twitter Actor—**`kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`** (**`52,981` cumulative users**, **`7,432` monthly active users**, **`59,713,156` total runs**)—now shows the title **`Discontinued Service (410 Gone)`** and has recorded **`608,805` failed runs** over the trailing 30-day window (`api.apify.com/v2/acts/kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest`, checked December 22, 2026 `02:26 SGT`). Because this Actor routed traffic to `twitterapi.io` (permanently discontinued December 19, 2026 with `HTTP 410 service_discontinued`), pipelines calling `apify-client` are still actively crashing right now (`lastRunStartedAt: 2026-12-21T18:26:06.946Z`).
@@ -137,6 +137,9 @@ Test payloads, estimate costs in USD (`$0/mo` PAYG), and convert legacy calls cl
 - **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — model variable scrape runs at `$0.556–$0.792/1K` vs fixed monthly tiers ([GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
 See full X/Twitter pricing tiers and Apify comparison tests at [EveryInfra Pricing](https://everyinfra.com/en/pricing?ref=c1-kaito-410-a) and [Apify Twitter Scraper Alternative](https://everyinfra.com/en/blog/apify-twitter-scraper-alternative?ref=c1-kaito-410-a).
+
+### Live PTDB Benchmark (`156` Platforms / `1,595` Endpoints + `/auth.md`)
+- [Apify vs EveryInfra PTDB Side-by-Side Matrix](https://everyinfra.com/en/partners/apify?ref=g1-w2-arm23-1224) (`$0.56/1K+` flat USD, warm sync JSON, `$0` empty `HTTP 200`)
 
 ---
 
