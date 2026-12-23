@@ -1,9 +1,9 @@
 ---
 title: "Decodo Proxy & Scraping API Alternatives — Schema, Cost (USD/1K) & HTTP 200 Audit | EveryInfra"
-slug: decodo-proxy-scraping-api-alternatives
 canonical_url: https://everyinfra.com/en/blog/decodo-proxy-scraping-api-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/decodo-proxy-scraping-api-alternatives
-synced_at: 2026-12-24T00:44:03+08:00
+tags: ["proxies", "web-scraping", "api", "python"]
+updated_at: "2026-12-24"
 ---
 
 Every job logged `200 OK`, zero retries triggered, and our downstream partition still arrived near-empty—once target sites hide bot gates inside `HTTP 200` shells and proxy APIs enforce hidden `10 req/s` caps or `27x` `/map` fetch billing, per-GB proxy pricing stops telling the true story.
@@ -48,3 +48,6 @@ When auditing existing Decodo/Bright Data exports or computing real proxy vs RES
 - **Open-Source Format & Benchmark Tool**: [`open-data-benchmarks/brightdata-format-converter`](https://github.com/open-data-benchmarks/brightdata-format-converter) & [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli)
 - **Zero-Login Proxy vs API TCO Calculator**: [`brightdata-to-everyinfra-tco-migrator.html`](https://everyinfra.github.io/everyinfra-browser-extension/brightdata-to-everyinfra-tco-migrator.html)
 - **Full Teardown & Python Client**: [Decodo Alternatives Study](https://everyinfra.com/en/blog/decodo-proxy-scraping-api-alternatives?ref=c1-w2-arm23-1224) · [English API Console](https://everyinfra.com/app?ref=c1-w2-arm23-1224&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-w2-arm23-1224&ui_locales=en)
+
+### Side-by-Side Proxy & Scraper PTDB Comparisons (`156` / `1,595` + `/auth.md`)
+- [Oxylabs vs EveryInfra PTDB](https://everyinfra.com/en/partners/oxylabs?ref=g1-w2-arm23-1224) · [Bright Data vs EveryInfra PTDB](https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224)
