@@ -1,0 +1,182 @@
+{
+  "captured_at_sgt": "2026-12-24 11:29:11 SGT",
+  "catalog_verified_live": {
+    "platforms": 157,
+    "capabilities": 1606,
+    "categories": 11,
+    "search_tools": 17
+  },
+  "everyinfra": [
+    {
+      "label": "ei_search_read",
+      "status": 200,
+      "ms": 3121.9,
+      "bytes": 2164,
+      "req_id": "req_2c2250b3ecf04f0e",
+      "charged_usd": 0.000694,
+      "usd_per_1k": 0.694444,
+      "keys": [
+        "id",
+        "tool",
+        "results",
+        "billing",
+        "quota"
+      ]
+    },
+    {
+      "label": "ei_search_web",
+      "status": 200,
+      "ms": 3274.2,
+      "bytes": 2222,
+      "req_id": "req_9220c630564c4f1f",
+      "charged_usd": 0.000694,
+      "usd_per_1k": 0.694444,
+      "keys": [
+        "id",
+        "tool",
+        "results",
+        "billing",
+        "quota"
+      ]
+    },
+    {
+      "label": "ei_search_map",
+      "status": 200,
+      "ms": 443.3,
+      "bytes": 1522,
+      "req_id": "req_f20c0acaaf6e45fd",
+      "charged_usd": 0.000694,
+      "usd_per_1k": 0.694444,
+      "keys": [
+        "id",
+        "tool",
+        "results",
+        "billing",
+        "quota"
+      ]
+    },
+    {
+      "label": "ei_social_reddit",
+      "status": 200,
+      "ms": 2138.4,
+      "bytes": 1940,
+      "req_id": "req_9cce7596f9f94b10",
+      "charged_usd": 0.000792,
+      "usd_per_1k": 0.791667,
+      "keys": [
+        "id",
+        "platform",
+        "action",
+        "results",
+        "next_page_token",
+        "pagination",
+        "count",
+        "billing",
+        "quota",
+        "async_hint"
+      ]
+    },
+    {
+      "label": "ei_social_yt",
+      "status": 200,
+      "ms": 5449.5,
+      "bytes": 129005,
+      "req_id": "req_d207e04212c9441c",
+      "charged_usd": 0.000556,
+      "usd_per_1k": 0.555556,
+      "keys": [
+        "id",
+        "platform",
+        "action",
+        "results",
+        "billing",
+        "quota",
+        "async_hint"
+      ]
+    },
+    {
+      "label": "ei_social_linkedin",
+      "status": 200,
+      "ms": 4886.6,
+      "bytes": 4959,
+      "req_id": "req_db44af479c0f400b",
+      "charged_usd": 0.000556,
+      "usd_per_1k": 0.555556,
+      "keys": [
+        "id",
+        "platform",
+        "action",
+        "results",
+        "billing",
+        "quota",
+        "async_hint"
+      ]
+    },
+    {
+      "label": "ei_guard_422",
+      "status": 422,
+      "ms": 176.3,
+      "bytes": 686,
+      "req_id": "req_6d67e75251c24adf",
+      "charged_usd": 0.0,
+      "usd_per_1k": 0.0,
+      "keys": [
+        "error"
+      ]
+    }
+  ],
+  "jina_and_raw": [
+    {
+      "label": "jina_read_skills",
+      "url": "https://r.jina.ai/https://everyinfra.com/skills.md",
+      "status": 200,
+      "ms": 798.9,
+      "bytes": 1609
+    },
+    {
+      "label": "jina_read_firecrawl_pricing",
+      "url": "https://r.jina.ai/https://www.firecrawl.dev/pricing",
+      "status": 200,
+      "ms": 700.9,
+      "bytes": 12107
+    },
+    {
+      "label": "raw_html_stripe",
+      "url": "https://stripe.com/",
+      "status": 200,
+      "ms": 348.5,
+      "bytes": 515415
+    },
+    {
+      "label": "raw_html_skills",
+      "url": "https://everyinfra.com/skills.md",
+      "status": 200,
+      "ms": 43.2,
+      "bytes": 1506
+    },
+    {
+      "label": "jina_linkedin_stripe",
+      "url": "https://r.jina.ai/https://www.linkedin.com/company/stripe",
+      "status": 200,
+      "ms": 4860.4,
+      "bytes": 53187,
+      "note": "Agree & Join LinkedIn silent auth wall"
+    },
+    {
+      "label": "jina_yt_video",
+      "url": "https://r.jina.ai/https://www.youtube.com/watch?v=2TL3DgIMY1g",
+      "status": 200,
+      "ms": 8512.9,
+      "bytes": 31829,
+      "note": "Page chrome markdown, no timestamped transcript"
+    },
+    {
+      "label": "jina_reddit_search",
+      "url": "https://r.jina.ai/https://www.reddit.com/search/?q=web+scraping+api",
+      "status": 200,
+      "ms": 6233.6,
+      "bytes": 484,
+      "note": "Target URL returned error 403 wrapped in HTTP 200"
+    }
+  ]
+}
