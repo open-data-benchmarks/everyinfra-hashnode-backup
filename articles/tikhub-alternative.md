@@ -42,7 +42,7 @@ Compare [TikHub (`16` social platforms from `$0.001/request` / `$1/1K`)](https:/
 | Entry Pricing (`USD / 1K`) | From **`$0.001/req` (`$1.00 / 1K`)** | From **`$0.556 / 1K`** (`tiktok.search`, `instagram.post`) | Live `tiktok.search`: `$0.000556` (`3,121.3 ms`) |
 | MCP Integration Surface | Separate MCP URL per platform (~990 split tools) | **Single stateless `/mcp` (`12` compact tools)** | `-94.8%` LLM context savings (`26,322 → 1,380` tokens) |
 | Empty `200 OK` & Param Guard | Per-platform endpoint responses | **Empty `200` unbilled + `HTTP 422` `184.3 ms` (`$0.00`)** | Automatic multi-route failover (`91.02%` recovery) |
-| Onboarding & Minimum | API token setup | **`$10` USD non-expiring** (`$0/mo` via `/auth.md`) | `10%–30%` 30-day automatic volume tier (`$500+`) |
+| Onboarding & Minimum | API token setup | **`$10` USD non-expiring** (`$0/mo` via `/auth.md`) | Non-expiring single top-up bonus (`$100->+$10` up to `$5,000->+$1,500`; list price calls) |
 
 ## 3. USD Pricing Parity & Hidden Cost Audit
 
