@@ -1,9 +1,9 @@
 ---
 title: "Apify Alternatives (2026): Flat USD/1K Typed JSON & HTTP 200 Audit"
-canonical_url: https://everyinfra.com/en/blog/apify-alternatives
+slug: apify-alternatives
+canonical_url: https://everyinfra.hashnode.dev/apify-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/apify-alternatives
-tags: ["web-scraping", "api", "python", "automation", "data-engineering"]
-updated_at: "2026-12-24"
+synced_at: 2026-12-25T14:33:00+08:00
 ---
 
 # Apify Alternatives (2026) — Flat USD/1K Typed JSON & HTTP 200 Audit
@@ -42,7 +42,7 @@ Benchmark [Apify Store compute + proxy runs](https://everyinfra.com/en/partners/
 | Pricing Mechanics | Compute (`$0.2+/CU`) + proxy (`$8/GB`) or tool fees | **Flat USD per call from `$0.556 / 1K`** | `tiktok.search $0.556/1K`, `search.web $0.694/1K` |
 | Latency & Cold Start | Container boot + queued execution billed | **Warm sync JSON from `787.5 ms`** | `google_maps_reviews` `15` rows `3,084.5 ms` (`$0.001389`) |
 | Empty `HTTP 200` / Errors | Execution compute / events billed per run | **Empty `200` & `HTTP 422` (`184.3 ms`) billed `$0.00`** | Prevents silent empty-container spend |
-| Pagination & Onboarding | Store-specific run datasets & key/account | **Uniform cursors; `$10` key via `/auth.md`** | Zero sign-up required; `10%–30%` 30d tiers |
+| Pagination & Onboarding | Store-specific run datasets & key/account | **Uniform cursors; `$10` key via `/auth.md`** | Zero sign-up required; single top-up bonus (`$100->+$10` to `$5K->+$1,500`, list calls) |
 
 ## 3. USD Pricing Parity & Hidden Cost Audit
 
