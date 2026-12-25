@@ -77,13 +77,15 @@ Real-world `billing` JSON returned on the live `404` probe at `09:30 SGT`:
 
 > **Schema pitfall to watch during migration:** On `POST /api/v1/search`, **`tool="read"`** expects `params={"url": ...}`, **`tool="crawl"`** takes `params={"url": ..., "num": 5, "instructions": "..."}`, **`tool="map"`** takes `params={"url": ..., "num": 50}`, and **`tool="web"`** takes `params={"q": ..., "num": 10}` (`site` optional)—passing Firecrawl's `"query"` triggers a clean `$0.000` `HTTP 422 unknown_param` with exact supported fields in `next_steps`.
 
-### Automatic Rolling 30-Day Volume Discounts (`$0/mo` Base)
+### Evergreen Single Top-Up Bonuses (`$0/mo` Base)
 
-Because balances from a **`$10` minimum top-up never expire**, high-volume jobs get automatic rolling 30-day cumulative discounts (`GET /api/v1/stats.json`) with **zero annual lock-in**:
+Because balances from a **`$10` minimum top-up never expire**, API calls bill cleanly at catalog list rates (`$0.6944 / 1K` search, `$0.556 / 1K` platform data floor) while single top-ups add permanent non-expiring bonus credit with **zero monthly resets or annual lock-in**:
 
-- **`$500+` topped up in rolling 30 days (`10% off`)**: Search drops to **`$0.625 / 1K`**, platform data floors to **`$0.500 / 1K`**.
-- **`$1,000+` topped up in rolling 30 days (`20% off`)**: Search drops to **`$0.556 / 1K`**, platform data floors to **`$0.444 / 1K`**.
-- **`$2,000+` topped up in rolling 30 days (`30% off`)**: Search drops to **`$0.486 / 1K`**, platform data floors to **`$0.389 / 1K`**.
+- **`$100` single top-up**: receives **`+$10`** bonus credit (`$110` total balance).
+- **`$500` single top-up**: receives **`+$75`** bonus credit (`$575` total balance).
+- **`$1,000` single top-up**: receives **`+$200`** bonus credit (`$1,200` total balance).
+- **`$3,000` single top-up**: receives **`+$750`** bonus credit (`$3,750` total balance).
+- **`$5,000` single top-up**: receives **`+$1,500`** bonus credit (`$6,500` total balance).
 
 Plus, every API key supports a hard lifetime USD spend limit (`spend_limit_usd`) returning `HTTP 403 key_spend_limit_reached` before any billable execution—preventing runaway agent prompt loops from draining your budget.
 
@@ -200,4 +202,4 @@ Skip heavyweight `Interact` browser minutes when pulling live web pages or struc
 
 1. **Estimate savings & convert existing Firecrawl scripts live:** **[Tool #22: Firecrawl Dec 21 +250% & v1 SDK Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)** | **[Tool #14: v1 410 Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-410-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)** | **[Full 22-Tool Browser Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-firecrawl-hike-b1)**
 2. **Start with `$0/mo` subscription:** **[Open EveryInfra Console (`$10` never-expiring start, per-key USD hard cap)](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-firecrawl-hike-b1)**
-3. **Full spec & side-by-side comparison:** **[Firecrawl vs EveryInfra Comparison](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-firecrawl-hike-b1)** · **[API & MCP Documentation](https://everyinfra.com/en/docs?ref=c1-firecrawl-hike-b1)** · **[USD Pricing & Volume Tiers](https://everyinfra.com/en/pricing?ref=c1-firecrawl-hike-b1)**
+3. **Full spec & side-by-side comparison:** **[Firecrawl vs EveryInfra Comparison](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-firecrawl-hike-b1)** · **[API & MCP Documentation](https://everyinfra.com/en/docs?ref=c1-firecrawl-hike-b1)** · **[USD Pricing & Top-Up Bonuses](https://everyinfra.com/en/pricing?ref=c1-firecrawl-hike-b1)**
