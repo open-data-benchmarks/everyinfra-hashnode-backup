@@ -42,7 +42,7 @@ Compare [Bright Data (`$1.50/1K` after `5K` free records/mo)](https://everyinfra
 | Commerce & Maps Reviews | Custom dataset / scraper billing | **`$1.389 / 1K`** Maps Reviews · **`$2.778 / 1K`** 1688 | `15` Maps rows in `3,084.5 ms` (`req_6a1d8c5ca6ed40f2`) |
 | Schema Parameter Guard | Upstream / dataset runtime validation | **`HTTP 422` in `184.3 ms` (`$0.00`)** | Rejects missing `"params"` cleanly before billing |
 | Empty `HTTP 200` Protection | Billed on page / record delivery | **Server-side JSON check (`$0.00` unbilled)** | Prevents silent bot-challenge billing spikes |
-| Onboarding & Access | Enterprise contract / account dashboard | **`$10` USD non-expiring** (`$0/mo` via `/auth.md`) | Instant Bearer token + `10%–30%` volume tier |
+| Onboarding & Access | Enterprise contract / account dashboard | **`$10` USD non-expiring** (`$0/mo` via `/auth.md`) | Instant Bearer token + single top-up bonus (`$100->+$10` to `$5,000->+$1,500`, list pricing) |
 
 ## 3. USD Pricing Parity & Hidden Cost Audit
 
