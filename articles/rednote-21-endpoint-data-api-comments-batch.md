@@ -9,7 +9,7 @@ synced_at: 2026-12-22T00:13:43+08:00
 **TL;DR:** Collect public Xiaohongshu (RedNote) notes, `xsec_token` share links, batch comments across up to `20` notes per call (`comments_batch`), and e-commerce product reviews via stateless HTTPS calls—`20` sync endpoints at **`$5.56 / 1K`** (`$0.005556`) and creator-square discovery (`pgy_content_square`) at **`$16.00 / 1K`** (`$0.016`), with `$0/mo` subscription and zero login cookies.
 
 
-EveryInfra ([everyinfra.com](https://everyinfra.com/en/xiaohongshu-api?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-xhs-b1)) operates strictly on pure USD pay-as-you-go billing (`$0/mo` subscription, minimum `$10` prepaid USD with non-expiring balance and automatic `10%–30%` monthly volume tiers at `$500` / `$1,000` / `$2,000` USD monthly spend). All endpoint capabilities, required fields, and unit rates below were verified directly against `GET https://api.everyinfra.com/api/v1/social/catalog?platform=xiaohongshu` on December 20, 2026 (Singapore Time, SGT).
+EveryInfra ([everyinfra.com](https://everyinfra.com/en/xiaohongshu-api?ref=c1-xhs-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-xhs-b1)) operates strictly on pure USD pay-as-you-go billing (`$0/mo` subscription, minimum `$10` prepaid USD with non-expiring balance list-price API billing, and non-expiring single top-up bonuses from `$100 -> +$10` up to `$5,000 -> +$1,500`). All endpoint capabilities, required fields, and unit rates below were verified directly against `GET https://api.everyinfra.com/api/v1/social/catalog?platform=xiaohongshu` on December 20, 2026 (Singapore Time, SGT).
 
 ## Complete 21-Endpoint Xiaohongshu Sync Matrix
 
