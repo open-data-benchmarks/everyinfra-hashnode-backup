@@ -88,13 +88,13 @@ The mistake most bootstrapped teams make is cold-applying to 30 portals independ
 - **Oracle Always Free**: Halved to `2 OCPU / 12GB` in 2026 and routinely auto-rejects virtual debit cards.
 - **Claude API via GCP / Azure grants**: Google and Microsoft startup allowances exclude Anthropic Claude; route free Claude usage through **AWS Activate (Bedrock)** or **OpenRouter**.
 
-## 6. Outbound Isolation & Unified Agent Infra (`156` Platforms / `1,595` Endpoints)
+## 6. Outbound Isolation & Unified Agent Infra (`176` platforms / `1,784` Endpoints)
 
 Two final infrastructure guardrails once your LLC and domain go live:
 - **Never burn your primary domain**: First, claim Google Workspace via Google for Startups *before* spending `$14` manually (buying retail voids the 12-month free Business Plus perk). Second, run all cold outbound strictly from isolated secondary domains via dedicated sending infrastructure like [Smartlead (`15%–35%` partner referral, 14-day trial)](https://smartlead.ai/?via=everyinfra).
-- **Consolidate public web & social data feeds**: While scaling [EveryInfra](https://everyinfra.com?ref=u1-llc-c1-b1), our gateway grew to **`156` live platforms, `1,595` capabilities across `11` categories, and `17` AI search tools** (`$0.56 / 1K`+ USD Pay-As-You-Go, `$0/mo`, non-expiring from `$10` USD, with zero-key `HTTP 401` self-discovery documented at [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md)).
+- **Consolidate public web & social data feeds**: While scaling [EveryInfra](https://everyinfra.com?ref=u1-llc-c1-b1), our gateway grew to **`176` platforms, `1,784` capabilities across `11` categories, and `17` AI search tools** (`$0.56 / 1K`+ USD Pay-As-You-Go, `$0/mo`, non-expiring from `$10` USD, with zero-key `HTTP 401` self-discovery documented at [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md)).
 
-![EveryInfra Dec 24 2026 live catalog milestone: 156 platforms, 1,595 endpoints across 11 categories, and 17 AI search tools](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/92fe8542-c548-4e64-8f1f-15c85d60b1ff.jpg)
+![EveryInfra Dec 24 2026 live catalog milestone: 176 platforms, 1,784 endpoints across 11 categories, and 17 AI search tools](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/92fe8542-c548-4e64-8f1f-15c85d60b1ff.jpg)
 
 ```bash
 # Runnable stateless check (no API key yet? Returns structured HTTP 401 + auth.md setup link)
@@ -106,7 +106,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/search \
 
 Start testing in the [English API Console](https://everyinfra.com/app?ref=u1-llc-c1-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=u1-llc-c1-b1&ui_locales=en) or inspect all 11 live categories:
 
-![All 1,595 EveryInfra live capabilities across 11 categories sorted descending](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
+![All 1,784 EveryInfra live capabilities across 11 categories sorted descending](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
 
 ## 7. Do Not Miss the `$25,000` Form 5472 Red Line
 

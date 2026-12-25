@@ -6,7 +6,7 @@ hashnode_url: https://everyinfra.hashnode.dev/wildberries-api-paid-paywall-alter
 synced_at: 2026-12-25T03:17:27+08:00
 ---
 
-![Now at 171 Platforms and 1,753 APIs including Wildberries and Coupang](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/3bca5c84-cb5b-417c-a72c-723e2984c8ed.jpg)
+![Now at 176 platforms and 1,784 APIs including Wildberries and Coupang](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/3bca5c84-cb5b-417c-a72c-723e2984c8ed.jpg)
 
 Collecting catalog metadata, legal merchant records, buyer sentiment, and pre-purchase questions from **Wildberries** used to look trivial compared to Western marketplaces. Two policy changes in **2026** closed the unofficial free-for-all:
 
@@ -15,9 +15,9 @@ Collecting catalog metadata, legal merchant records, buyer sentiment, and pre-pu
 
 If you are building cross-border catalog monitoring, seller due diligence, or review analytics from outside Russia without an EDO-registered legal entity or per-merchant OAuth token, direct partner onboarding stalls before testing a single SKU.
 
-On **December 25, 2026 (`03:15 SGT`)**, EveryInfra expanded its catalog to **`171` platforms / `1,753` structured JSON APIs across `11` categories** (`E-commerce: 29` platforms, `293` APIs, plus `17` separate AI Search tools; [`everyinfra.com/en/wildberries-api`](https://everyinfra.com/en/wildberries-api?ref=c1-wb171-v31-b1)). We probed all four `wildberries` endpoints directly against SKU `243251091` to inspect exact response times, fields, pagination behavior, and honest schema boundaries.
+On **December 25, 2026 (`03:15 SGT`)**, EveryInfra expanded its catalog to **`176` platforms / `1,784` structured JSON APIs across `11` categories** (`E-commerce: 29` platforms, `293` APIs, plus `17` separate AI Search tools; [`everyinfra.com/en/wildberries-api`](https://everyinfra.com/en/wildberries-api?ref=c1-wb171-v31-b1)). We probed all four `wildberries` endpoints directly against SKU `243251091` to inspect exact response times, fields, pagination behavior, and honest schema boundaries.
 
-![171 Platforms Across 11 Categories Category Breakdown](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/18676e47-a7c3-4797-998b-21edf572ece8.jpg)
+![176 platforms Across 11 Categories Category Breakdown](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/18676e47-a7c3-4797-998b-21edf572ece8.jpg)
 
 ---
 
@@ -129,4 +129,4 @@ if __name__ == "__main__":
     print(summary)
 ```
 
-For multi-marketplace VoC and product pipelines covering `171` platforms (`29` e-commerce sources including `wildberries`, `coupang`, `amazon`, `shopee`, `tokopedia`, and `weidian`), browse the [E-commerce API Category Hub](https://everyinfra.com/en/market/ecommerce?ref=c1-wb171-v31-b1), check bearer auth instructions in [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md), inspect [API Docs](https://everyinfra.com/en/docs?ref=c1-wb171-v31-b1), or view transparent per-1K USD rates on [Pricing](https://everyinfra.com/en/pricing?ref=c1-wb171-v31-b1).
+For multi-marketplace VoC and product pipelines covering `176` platforms (`29` e-commerce sources including `wildberries`, `coupang`, `amazon`, `shopee`, `tokopedia`, and `weidian`), browse the [E-commerce API Category Hub](https://everyinfra.com/en/market/ecommerce?ref=c1-wb171-v31-b1), check bearer auth instructions in [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md), inspect [API Docs](https://everyinfra.com/en/docs?ref=c1-wb171-v31-b1), or view transparent per-1K USD rates on [Pricing](https://everyinfra.com/en/pricing?ref=c1-wb171-v31-b1).

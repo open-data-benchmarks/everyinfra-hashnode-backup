@@ -6,12 +6,12 @@ hashnode_url: https://everyinfra.hashnode.dev/serpapi-ebay-503-ai-overview-400-f
 synced_at: 2026-12-23T01:24:16+08:00
 ---
 
-> **Verified Live Benchmark & Multi-Language Editions (`2026-12-23` · `145` Platforms / `1,269` Capabilities / `17` AI Search Tools · `/market/search-seo`: `94` Search & SEO Capabilities):**
+> **Verified Live Benchmark & Multi-Language Editions (`2026-12-23` · `176` platforms / `1,784` Capabilities / `17` AI Search Tools · `/market/search-seo`: `69` SEO / GEO Capabilities):**
 > - **English Original (Canonical):** [SerpAPI Alternative: eBay Search 503 & AI Overview 400 Failover Benchmark (2026)](https://everyinfra.com/en/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
 > - **中文完整版:** [everyinfra.com/blog/serpapi-ebay-503-ai-overview-400-failover-api](https://everyinfra.com/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
 > - **Edición en Español:** [everyinfra.com/es/blog/serpapi-ebay-503-ai-overview-400-failover-api](https://everyinfra.com/es/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
 > - **日本語完全版:** [everyinfra.com/ja/blog/serpapi-ebay-503-ai-overview-400-failover-api](https://everyinfra.com/ja/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
-> - **Free Zero-Login Utility:** [SerpApi-to-EveryInfra Drop-In Migrator](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-hashnode-a-b3) · [Generate PAYG API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) · [Search & SEO Hub (`94` Capabilities)](https://everyinfra.com/en/market/search-seo?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
+> - **Free Zero-Login Utility:** [SerpApi-to-EveryInfra Drop-In Migrator](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-hashnode-a-b3) · [Generate PAYG API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) · [SEO / GEO Hub (`94` Capabilities)](https://everyinfra.com/en/market/search-seo?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
 
 ```text
 {
@@ -460,7 +460,7 @@ Verification note: SerpAPI issue telemetry, competitor official pricing referenc
 
 ### Multi-Language Links & Live Tooling (`EveryInfra · $0/mo Pay-As-You-Go USD`)
 
-Read the complete interactive charts and test live endpoints across **`145` platforms (`1,269` capabilities, including `94` Search & SEO capabilities, plus `17` standalone AI search tools)**:
+Read the complete interactive charts and test live endpoints across **`176` platforms (`1,784` capabilities, including `69` SEO / GEO capabilities, plus `17` standalone AI search tools)**:
 - [English Edition](https://everyinfra.com/en/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) | [中文版](https://everyinfra.com/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) | [Español](https://everyinfra.com/es/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) | [日本語](https://everyinfra.com/ja/blog/serpapi-ebay-503-ai-overview-400-failover-api?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)
 - [Free Companion Tool: SerpApi-to-EveryInfra Drop-In Migrator](https://everyinfra.github.io/everyinfra-browser-extension/serpapi-to-everyinfra-migrator.html?ref=c1-hashnode-a-b3)
 - [Hosted Remote MCP (`/mcp/all`) & Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3) | [Get API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b3)

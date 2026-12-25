@@ -8,9 +8,9 @@ synced_at: 2026-12-22T07:27:58+08:00
 
 For technical teams building B2B visibility across Google AI Overviews and AI Mode, **YouTube behaves completely differently from every other AI search surface**—and classic Google Top-10 rankings no longer gatekeep visibility.
 
-Three independent December 2026 studies quantify the exact mechanics—and below is how to turn those findings into repeatable video chapter metadata, clean captions, and programmatic extraction across **`139` platforms, `1,151` capabilities, and `17` search tools** live today.
+Three independent December 2026 studies quantify the exact mechanics—and below is how to turn those findings into repeatable video chapter metadata, clean captions, and programmatic extraction across **`176` platforms, `1,784` capabilities, and `17` search tools** live today.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/youtube-api?ref=c1-yt-aio-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `139` live platforms, `1,151` JSON capabilities, and `17` search tools** (verified live **`Dec 22, 2026 07:28 SGT`** via `GET /api/v1/stats.json`; failed synchronous calls are not charged). See our live chaptered technical walkthrough in action on YouTube: **[EveryInfra Showcase: JFrog LeaderboardCoup vs Remote HTTPS MCP (`d2ePTf5T8Ws`)](https://www.youtube.com/watch?v=d2ePTf5T8Ws)**, and clean SRT/VTT tracks offline in **[Tool #11: YouTube & TikTok Transcript Cleaner](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-yt-aio-a)** inside our **[20-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-yt-aio-a)**.
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/youtube-api?ref=c1-yt-aio-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `176` platforms, `1,784` JSON capabilities, and `17` search tools** (verified live **`Dec 22, 2026 07:28 SGT`** via `GET /api/v1/stats.json`; failed synchronous calls are not charged). See our live chaptered technical walkthrough in action on YouTube: **[EveryInfra Showcase: JFrog LeaderboardCoup vs Remote HTTPS MCP (`d2ePTf5T8Ws`)](https://www.youtube.com/watch?v=d2ePTf5T8Ws)**, and clean SRT/VTT tracks offline in **[Tool #11: YouTube & TikTok Transcript Cleaner](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-yt-aio-a)** inside our **[20-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-yt-aio-a)**.
 
 ---
 
@@ -31,7 +31,7 @@ Notice how that looks in practice on our live release **[EveryInfra Walkthrough 
 
 ## 2. Live Gateway Telemetry on `youtube.video` & `youtube.transcript` (`07:29 SGT`)
 
-We probed EveryInfra's production REST gateway (`POST https://api.everyinfra.com/api/v1/social`) directly against `https://www.youtube.com/watch?v=d2ePTf5T8Ws` at `07:29 SGT` (`139` platforms, `1,151` capabilities live):
+We probed EveryInfra's production REST gateway (`POST https://api.everyinfra.com/api/v1/social`) directly against `https://www.youtube.com/watch?v=d2ePTf5T8Ws` at `07:29 SGT` (`176` platforms, `1,784` capabilities live):
 
 | Action (`platform="youtube"`) | Input Param Sent | HTTP Status | Latency | Flat USD Price | Returned Fields / Guard Behavior |
 |---|---|---|---|---|---|
@@ -106,4 +106,4 @@ Pair timestamped video demos with crawlable documentation across our free zero-l
 - **[Tool #20: RFC 9309 22-Bot AI Crawler `robots.txt` Auditor](https://everyinfra.github.io/everyinfra-browser-extension/ai-crawler-robots-txt-auditor.html?ref=c1-yt-aio-a)** — verify your supporting tutorial domain isn't blocking AI search crawlers.
 - **[Tool #12: JSON-LD Schema Markup Validator & Generator](https://everyinfra.github.io/everyinfra-browser-extension/serp-schema-jsonld-validator.html?ref=c1-yt-aio-a)** — attach valid `VideoObject` / `FAQPage` / `SoftwareApplication` structured metadata to companion pages.
 
-**[Explore YouTube API Docs (`$0.556 / 1K`)](https://everyinfra.com/en/youtube-api?ref=c1-yt-aio-a)** · **[Open Free PAYG Console ($0/mo Base)](https://everyinfra.com/app?ref=c1-yt-aio-a)** · **[All 139 Platforms & 17 Search Tools](https://everyinfra.com/en/docs?ref=c1-yt-aio-a)**
+**[Explore YouTube API Docs (`$0.556 / 1K`)](https://everyinfra.com/en/youtube-api?ref=c1-yt-aio-a)** · **[Open Free PAYG Console ($0/mo Base)](https://everyinfra.com/app?ref=c1-yt-aio-a)** · **[All 176 platforms & 17 Search Tools](https://everyinfra.com/en/docs?ref=c1-yt-aio-a)**

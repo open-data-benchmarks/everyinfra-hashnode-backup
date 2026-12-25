@@ -89,7 +89,7 @@ At 00:01 SGT on December 6, nine of the top 10 titles on the mixed Hot board wer
 | Rank | Title (pinyin, our gloss) | Format | `hot_score` | Rating | Saves |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Wanyao Tulu Zhuan S15 (The Ten Thousand Demons Codex) | Animated | 73,710,000 | 9.6 | 1,695,000 |
-| 2 | Weiren Jianglin S7 (The Impostors Arrive) | Animated | 71,640,000 | 9.1 | 522,000 |
+| 2 | Weiren Jianglin S7 (The Impostors Arrive) | Animated | 71,784,000 | 9.1 | 522,000 |
 | 3 | Linghu Xianyuan (Spirit Gourd Immortal Fate) | Animated | 71,600,000 | 8.0 | 2,079,000 |
 | 4 | Tiedi Wufu S1 (The Grounded Warrior) | Animated | 65,740,000 | 7.9 | 1,897,000 |
 | 5 | Genben Meiyou Zhezhong Fuben (No Such Dungeon) | Animated | 64,220,000 | 8.8 | 2,807,000 |

@@ -16,7 +16,7 @@ When monthly SERP buckets reset unused and an empty Google page still deducts on
 - Canonical: https://everyinfra.com/en/blog/serpapi-alternatives
 - Side-by-Side Comparison: https://everyinfra.com/en/partners/serpapi?ref=g1-w2-arm23-1224
 
-**Direct Answer (4 Production Metrics):** Switching synchronous SERP and reader workloads to [`POST /api/v1/search`](https://everyinfra.com/en/blog/serpapi-alternatives?ref=c1-w2-arm23-1224) replaces monthly quota tiers (`250` free/mo + monthly resets on SerpApi, where `100` results and an empty SERP both count as `1` billed search) with **`$0.694 / 1K`** live web search (`2,847.1 ms`, `req_dc63c797a24e4b4d`) and **`$0.556 / 1K`** Bing/DuckDuckGo, blocks empty HTTP `200` shells and `HTTP 422` syntax errors (`195.5 ms`) at **`$0.00`**, and shares one **`$10` USD non-expiring key** across **`156` platforms (`1,595` capabilities + `17` search tools)**. Inspect the live [SerpApi vs EveryInfra PTDB sheet](https://everyinfra.com/en/partners/serpapi?ref=g1-w2-arm23-1224).
+**Direct Answer (4 Production Metrics):** Switching synchronous SERP and reader workloads to [`POST /api/v1/search`](https://everyinfra.com/en/blog/serpapi-alternatives?ref=c1-w2-arm23-1224) replaces monthly quota tiers (`250` free/mo + monthly resets on SerpApi, where `100` results and an empty SERP both count as `1` billed search) with **`$0.694 / 1K`** live web search (`2,847.1 ms`, `req_dc63c797a24e4b4d`) and **`$0.556 / 1K`** Bing/DuckDuckGo, blocks empty HTTP `200` shells and `HTTP 422` syntax errors (`195.5 ms`) at **`$0.00`**, and shares one **`$10` USD non-expiring key** across **`176` platforms (`1,784` capabilities + `17` search tools)**. Inspect the live [SerpApi vs EveryInfra PTDB sheet](https://everyinfra.com/en/partners/serpapi?ref=g1-w2-arm23-1224).
 
 ```bash
 # Always keep /api prefix; tool="web" uses parameter "q" (No key? https://everyinfra.com/auth.md from $10 USD, no sign-up)
@@ -34,15 +34,15 @@ For side-by-side audits across search and proxy providers, compare [SerpApi mont
 
 ## 2. Schema Validation & Live Search Endpoints (`17` AI Search Tools)
 
-![All 156 EveryInfra platforms and 1,595 live endpoints across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
+![All 156 EveryInfra platforms and 1,784 live endpoints across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
 
-| Benchmark Check (`2026-12-24` SGT) | SerpApi Public Specs | EveryInfra (`156` / `1,595` + `17`) | Verified Probe / Source |
+| Benchmark Check (`2026-12-24` SGT) | SerpApi Public Specs | EveryInfra (`156` / `1,784` + `17`) | Verified Probe / Source |
 |---|---|---|---|
 | Entry Billing Model | Monthly tiers (`1K–30K+` searches/mo, `250` free) | **`$0/mo` Base**, **`$10` USD non-expiring start** | Public pricing & `stats.json` |
 | Web Search / Reader (`USD / 1K`) | Tiered (`$15–$25/1K` lower tiers) | **`$0.694 / 1K`** `web`/`read` · **`$0.556 / 1K`** Bing | `search.web` `2,847.1 ms` (`req_dc63c797a24e4b4d`) |
 | Empty SERP `HTTP 200` Rule | Both `100` results & empty SERP count as `1` search | **Empty shells unbilled (`$0.00`)** | Server-side schema verification |
 | Wrong Key Name Check (`"query"`) | Upstream / request rejection | **`HTTP 422` in `195.5 ms` (`$0.00`)** | Guided hint `"did you mean q?"` (`req_115375f7c99c4b5b`) |
-| Social & Video Follow-Up | Separate social/video tools needed | **TikTok `$0.556/1K` · YouTube `$0.778/1K`** | One Bearer token across `156` platforms |
+| Social & Video Follow-Up | Separate social/video tools needed | **TikTok `$0.556/1K` · YouTube `$0.778/1K`** | One Bearer token across `176` platforms |
 
 ## 3. USD Pricing Parity & Hidden Cost Audit
 

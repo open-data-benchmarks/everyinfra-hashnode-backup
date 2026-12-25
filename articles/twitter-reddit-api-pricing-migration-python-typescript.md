@@ -10,7 +10,7 @@ synced_at: 2026-12-25T05:03:47+08:00
 
 December 2026 closed two low-friction paths for social monitoring pipelines at the same time. **TwitterAPI.io permanently discontinued service effective December 19, 2026**, leaving `api.twitterapi.io` returning `HTTP 410 Gone` (`service_discontinued`), while unauthenticated datacenter scrapes face stricter edge gates and **Reddit Data API** commercial access remains gated behind written licensing contracts and 48-hour deletion rules.
 
-**Last verified (`2026-12-25 04:58–05:01 SGT`)**: live `HTTP/2 410` probe against `api.twitterapi.io`, primary official docs on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing.md) and [Reddit Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki), live infrastructure telemetry on [403 Goblin Platform Radar](https://403goblin.com/radar), [Zenodo Dataset DOI `10.5281/zenodo.25613790`](https://doi.org/10.5281/zenodo.25613790), and `7` live probes against `POST https://api.everyinfra.com/api/v1/social`. EveryInfra ([everyinfra.com](https://everyinfra.com/en/market/social?ref=c1-xreddit-1225)) operates strictly on flat USD pay-as-you-go billing with `$0/mo` recurring fees and a non-expiring `$10` starter balance across **`171` platforms (`1,753` APIs in `11` categories plus `17` search tools)**.
+**Last verified (`2026-12-25 04:58–05:01 SGT`)**: live `HTTP/2 410` probe against `api.twitterapi.io`, primary official docs on [docs.x.com](https://docs.x.com/x-api/getting-started/pricing.md) and [Reddit Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki), live infrastructure telemetry on [403 Goblin Platform Radar](https://403goblin.com/radar), [Zenodo Dataset DOI `10.5281/zenodo.25613790`](https://doi.org/10.5281/zenodo.25613790), and `7` live probes against `POST https://api.everyinfra.com/api/v1/social`. EveryInfra ([everyinfra.com](https://everyinfra.com/en/market/social?ref=c1-xreddit-1225)) operates strictly on flat USD pay-as-you-go billing with `$0/mo` recurring fees and a non-expiring `$10` starter balance across **`176` platforms (`1,784` APIs in `11` categories plus `17` search tools)**.
 
 ---
 
@@ -291,7 +291,7 @@ In our live probe (`{"keyword": "twitter api alternative"}`) at `2026-12-25 04:5
 
 ### Verified References & Documentation Links
 
-- Live social marketplace & schemas (`171` platforms / `1,753` APIs): [EveryInfra Social Data Hub](https://everyinfra.com/en/market/social?ref=c1-xreddit-1225)
+- Live social marketplace & schemas (`176` platforms / `1,784` APIs): [EveryInfra Social Data Hub](https://everyinfra.com/en/market/social?ref=c1-xreddit-1225)
 - Platform specs: [EveryInfra X (Twitter) API](https://everyinfra.com/en/twitter-api?ref=c1-xreddit-1225) · [EveryInfra Reddit API](https://everyinfra.com/en/reddit-api?ref=c1-xreddit-1225)
 - Quickstart & Bearer provisioning (`auth.md`): [API Documentation](https://everyinfra.com/en/docs?ref=c1-xreddit-1225) · [`everyinfra.com/auth.md`](https://everyinfra.com/auth.md)
 - Primary external evidence: [docs.x.com Pay-Per-Usage Pricing](https://docs.x.com/x-api/getting-started/pricing.md) · [Reddit Data API Wiki](https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki) · [Reddit Data API Terms](https://www.redditinc.com/policies/data-api-terms) · [403 Goblin Radar](https://403goblin.com/radar) · [Zenodo DOI `10.5281/zenodo.25613790`](https://doi.org/10.5281/zenodo.25613790)

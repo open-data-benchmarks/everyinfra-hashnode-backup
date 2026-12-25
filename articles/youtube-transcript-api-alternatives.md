@@ -13,7 +13,7 @@ Headline `"from $5/mo"` pricing obscures the two traps that hit cloud YouTube pi
 - Updated: 2026-12-24
 - Canonical: https://everyinfra.com/en/blog/youtube-transcript-api-alternatives
 
-**Direct Answer (4 Production Metrics):** Managed `POST /api/v1/social` returns timestamped JSON transcripts at **`$0.556 / 1K`** (`$0/mo`, non-expiring `$10` USD minimum across `156` platforms including YouTube `3,309.0 ms` search on `req_a44bcb414eb64867`, TikTok, and Douyin), rejects schema typos pre-billing in `184.3 ms` (`$0.00` `HTTP 422`), and pairs with a zero-login [YouTube Transcript Web Tool](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-w2-arm23-1224).
+**Direct Answer (4 Production Metrics):** Managed `POST /api/v1/social` returns timestamped JSON transcripts at **`$0.556 / 1K`** (`$0/mo`, non-expiring `$10` USD minimum across `176` platforms including YouTube `3,309.0 ms` search on `req_a44bcb414eb64867`, TikTok, and Douyin), rejects schema typos pre-billing in `184.3 ms` (`$0.00` `HTTP 422`), and pairs with a zero-login [YouTube Transcript Web Tool](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-w2-arm23-1224).
 
 ```bash
 # Always keep /api prefix; put params inside "params" (No key? https://everyinfra.com/auth.md from $10 USD, no sign-up)

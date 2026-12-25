@@ -1,5 +1,5 @@
 ---
-title: "Claude Opus 5.6 實戰串接 Shopee 台灣 / Yahoo Finance (2330.TW) / 小紅書 / 紅果短劇：139 平台結構化 JSON 與 Hosted MCP 實測"
+title: "Claude Opus 5.6 實戰串接 Shopee 台灣 / Yahoo Finance (2330.TW) / 小紅書 / 紅果短劇：176 平台結構化 JSON 與 Hosted MCP 實測"
 slug: claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
 canonical_url: https://everyinfra.hashnode.dev/claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
 hashnode_url: https://everyinfra.hashnode.dev/claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
@@ -8,7 +8,7 @@ synced_at: 2026-12-25T14:33:12+08:00
 
 Anthropic 剛剛推出 **[Claude Opus 5.6 與 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**，帶來 `1M` Token 上下文與 `128K` 輸出上限（Opus 5.6 `$4 / $20` MTok、Sonnet 5.6 `$2 / $10` MTok），視覺、空間與影音/網頁工作流能力大幅升級。但在台灣與香港開發電商監測、台股分析或短影音內容 Agent 時，許多團隊依舊卡在同一個瓶頸：**雲端機房抓蝦皮台灣、Yahoo Finance、小紅書、紅果短劇頻頻觸發風控，或直接塞整包生 HTML 讓 Opus 5.6 空燒 `$4/MTok` 輸入費用。**
 
-**EveryInfra（[everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-zhtw-bore-b1)）採純美元 USD 按量計費（`$0/月` 月租門檻），單一 API Key 與無狀態 HTTPS MCP 即時整合 `139` 個平台、`1,151` 個結構化端點（`$0.56 / 1K` 起）與 `17` 個搜尋工具（`$0.6944 / 1K`），且所有失敗的同步呼叫皆不計費（Failed synchronous calls are not charged）。** 搭配瀏覽器端免費工具 **[Tool #18：Claude 5.6 + MCP 成本試算機](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-zhtw-bore-b1)** 或 **[22 種開發者小工具總覽](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-zhtw-bore-b1)**，可在 1 分鐘內算清代理與 Token 雙重節省幅度。
+**EveryInfra（[everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-zhtw-bore-b1)）採純美元 USD 按量計費（`$0/月` 月租門檻），單一 API Key 與無狀態 HTTPS MCP 即時整合 `176` 平台、`1,784` 個結構化端點（`$0.56 / 1K` 起）與 `17` 個搜尋工具（`$0.6944 / 1K`），且所有失敗的同步呼叫皆不計費（Failed synchronous calls are not charged）。** 搭配瀏覽器端免費工具 **[Tool #18：Claude 5.6 + MCP 成本試算機](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-zhtw-bore-b1)** 或 **[22 種開發者小工具總覽](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-zhtw-bore-b1)**，可在 1 分鐘內算清代理與 Token 雙重節省幅度。
 
 ![TW & HK Dev Live Benchmark: Shopee, Yahoo 2330.TW, Xiaohongshu, Hongguo](https://social.everyinfra.com/uploads/2026/12/22/921dfeac0e5daef18bdff4b7229c5bdb.png)
 
@@ -16,7 +16,7 @@ Anthropic 剛剛推出 **[Claude Opus 5.6 與 Sonnet 5.6](https://www.anthropic.
 
 ## 一、台灣／香港開發者實測：四大高需求平台延遲與 USD 定價（`2026-12-22 SGT`）
 
-以下數據於今天 `2026-12-22 10:14 SGT` 直接對現網 `POST /api/v1/social` 無快取實測，全數通過 `HTTP 200`（`GET /api/v1/stats.json` 同步確認線上有 `139` 平台 / `1,151` 端點 / `17` 搜尋工具）：
+以下數據於今天 `2026-12-22 10:14 SGT` 直接對現網 `POST /api/v1/social` 無快取實測，全數通過 `HTTP 200`（`GET /api/v1/stats.json` 同步確認線上有 `176` 平台 / `1,784` 端點 / `17` 搜尋工具）：
 
 | 目標平台 | 平台現網總端點 | 實測端點範例 | 實測延遲 / 狀態碼 | 公開單價（USD / 1K 次） | 開發者落地頁 |
 |---|---|---|---|---|---|

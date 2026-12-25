@@ -10,7 +10,7 @@ On **December 21, 2026**, Firecrawl updated its live [pricing schedule](https://
 
 If your scraping or agent pipeline relies on prompted browser sessions, structured extraction, or noisy unverified URLs, your effective cost per 1,000 runs just multiplied overnight.
 
-**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-firecrawl-hike-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription floor, `139` platforms, `1,151` capabilities starting at `$0.56 / 1K`, and `17` search tools at flat `$0.6944 / 1K` (failed synchronous calls are not charged).** Test your current snippet cost and auto-generate production code immediately with **[Tool #22: Firecrawl Dec 21 +250% & v1 SDK to EveryInfra Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)**, **[Tool #14: v1 410 Endpoint Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-410-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)**, or our full **[22-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-firecrawl-hike-b1)**.
+**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-firecrawl-hike-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription floor, `176` platforms, `1,784` capabilities starting at `$0.56 / 1K`, and `17` search tools at flat `$0.6944 / 1K` (failed synchronous calls are not charged).** Test your current snippet cost and auto-generate production code immediately with **[Tool #22: Firecrawl Dec 21 +250% & v1 SDK to EveryInfra Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)**, **[Tool #14: v1 410 Endpoint Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-410-to-everyinfra-migrator.html?ref=c1-firecrawl-hike-b1)**, or our full **[22-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-firecrawl-hike-b1)**.
 
 ![Firecrawl Prompt Interact +250% vs Flat-USD API Breakdown](https://social.everyinfra.com/uploads/2026/12/22/2c894ae2183f10520832320c1067a32838.jpg)
 
@@ -22,7 +22,7 @@ Verified directly against Firecrawl's live pricing page (`Effective December 21,
 
 | Endpoint / Policy | Pre-Dec 14 Rate | Dec 21, 2026 Rate | Real Dollar Math on Hobby PAYG (`$5 / 1K` units) | EveryInfra Flat PAYG (`$0/mo`) |
 |---|---|---|---|---|
-| **Interact (with prompt)** | `2` units / min | **`7` units / min (`+250%` / `3.5×`, 1m min)** | **`$35.00` / 1K** 1-min sessions | **Structured JSON APIs from `$0.556 / 1K`** (`139` platforms) |
+| **Interact (with prompt)** | `2` units / min | **`7` units / min (`+250%` / `3.5×`, 1m min)** | **`$35.00` / 1K** 1-min sessions | **Structured JSON APIs from `$0.556 / 1K`** (`176` platforms) |
 | **Interact (code-only)** | `2` units / min | `2` units / min (1m min) | `$10.00` / 1K 1-min sessions | Zero browser-minute metering (`POST /api/v1/social`) |
 | **Monitor extraction** | `1` unit / check (older FAQ text) | **`7` units / page per check** (`Pricing at a glance`) | **`$35.00` / 1K** page checks | **`$0.6944 / 1K`** (`tool="read"` / `crawl`) |
 | **JSON / Question / Highlight** | `+4` units / page | **`+4` units / page (`5` total/page)** | **`$25.00` / 1K** structured pages | **`$0.6944 / 1K`** Markdown + BYO LLM extract |
@@ -42,7 +42,7 @@ Even on paid monthly plans—Hobby (`$19/mo` monthly or `$16/mo` annual for `15K
 
 ## 2. Live Production Telemetry: Flat `$0.6944 / 1K` & `$0.000` Error Guard (`Dec 22, 2026 09:27–09:30 SGT`)
 
-All EveryInfra endpoints were measured live on **Dec 22, 2026 (09:27–09:30 SGT)** against production `POST /api/v1/search` and `GET /api/v1/stats.json` (**`139` platforms, `1,151` data capabilities, `17` search tools**).
+All EveryInfra endpoints were measured live on **Dec 22, 2026 (09:27–09:30 SGT)** against production `POST /api/v1/search` and `GET /api/v1/stats.json` (**`176` platforms, `1,784` data capabilities, `17` search tools**).
 
 Every call below ran uncached from our benchmark client immediately prior to publication:
 

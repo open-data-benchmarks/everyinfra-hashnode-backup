@@ -8,7 +8,7 @@ synced_at: 2026-12-22T04:03:53+08:00
 
 At **03:56 SGT on December 22, 2026**, `https://status.serpapi.com/api/v2/incidents/unresolved.json` listed **9 concurrent unresolved incidents** (**5 major**, **4 minor**) breaking `site:` operator queries, `page > 3` Light Search pagination, Google AI Overview follow-ups, advanced operators, and `ebay.com` searches—while **Google Custom Search JSON API shuts down permanently on January 1, 2027** (`10` days away).
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/alternatives/serpapi?ref=c1-serpapi-9inc-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `138` platforms, and `1,142` live JSON endpoints** whose account balance never expires.
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/alternatives/serpapi?ref=c1-serpapi-9inc-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `176` platforms, and `1,784` live JSON endpoints** whose account balance never expires.
 
 **Last verified:** December 22, 2026 (`03:56–03:59 SGT`) via live Statuspage polling and live API calls against `POST https://api.everyinfra.com/api/v1/search` (`site:`: `8,063.4 ms`, `page=4`: `7,165.6 ms`, `read`: `4,069.6 ms` at **`$0.694 / 1K` USD**) and `POST /api/v1/social` (`ebay.search`: `9,420.5 ms` at **`$1.389 / 1K` USD**). Estimate your Google CSE replacement savings with our free browser utility: **[Google CSE Migration Calculator (Tool #7)](https://everyinfra.github.io/everyinfra-browser-extension/google-cse-migration-calculator.html?ref=c1-serpapi-9inc-a)**.
 
@@ -113,7 +113,7 @@ Need multi-engine AI citation telemetry too? `POST /api/v1/social` supports `pla
 
 ---
 
-## 4. Connect Search + `138` Data Platforms Directly via Hosted Remote MCP
+## 4. Connect Search + `176` platforms Directly via Hosted Remote MCP
 
 If Claude Code, Cursor, or Windsurf is managing migration scripts for your team, point one `.mcp.json` entry at `https://api.everyinfra.com/mcp`:
 

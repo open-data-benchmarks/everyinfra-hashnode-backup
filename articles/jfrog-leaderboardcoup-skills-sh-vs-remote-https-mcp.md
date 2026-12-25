@@ -10,7 +10,7 @@ On **December 21, 2026**, JFrog Security Research published **[`LeaderboardCoup`
 
 This is not a fear piece—it is an engineering breakdown of **why local Markdown + executable script skills break directory trust**, the exact hunting signatures for local `.claude` / `.agents` / `.cursor` folders, and why moving external data/search integrations onto a **stateless Remote HTTPS MCP server with scoped `Authorization: Bearer` keys and atomic per-key USD hard caps** eliminates workstation blast radius.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/mcp-server?ref=c1-skill-sec-a)) operates a stateless Streamable HTTP remote MCP endpoint at `https://api.everyinfra.com/mcp` covering `138` platforms and `1,142` capabilities (`$0/mo` pay-as-you-go USD starting at `$0.56 / 1K`, failed synchronous calls are not charged).** Scan any untrusted `SKILL.md`, `.mjs`, or `.zip` locally with zero uploads using **[Tool #17: SKILL.md & Agent Skill Security Scanner](https://everyinfra.github.io/everyinfra-browser-extension/skills-md-security-scanner.html?ref=c1-skill-sec-a)**.
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/mcp-server?ref=c1-skill-sec-a)) operates a stateless Streamable HTTP remote MCP endpoint at `https://api.everyinfra.com/mcp` covering `176` platforms and `1,784` capabilities (`$0/mo` pay-as-you-go USD starting at `$0.56 / 1K`, failed synchronous calls are not charged).** Scan any untrusted `SKILL.md`, `.mjs`, or `.zip` locally with zero uploads using **[Tool #17: SKILL.md & Agent Skill Security Scanner](https://everyinfra.github.io/everyinfra-browser-extension/skills-md-security-scanner.html?ref=c1-skill-sec-a)**.
 
 ---
 

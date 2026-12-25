@@ -8,7 +8,7 @@ synced_at: 2026-12-23T10:44:50+08:00
 
 *Official Xiaohongshu endpoint specification: [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=c1-hashnode-a-b5) | [3-Minute Quickstart](https://everyinfra.com/en/guides/xiaohongshu-api-3-minute-quickstart?ref=c1-hashnode-a-b5).*
 
-**Summary (Verified `2026-12-23 SGT`):** Checking `dataxapi.com/pricing/` firsthand on December 23, 2026 confirms that **DataXAPI** prices Xiaohongshu (`RedNote`) search, note detail, note comments (`~10 comments/page`), and user notes at **`$0.0200 / call or page` (`$20.00 / 1K` calls)**, and PGY creator analytics endpoints at **`$0.0400 / call` (`$40.00 / 1K` calls)**. On **EveryInfra** (`145` platforms / `1,274` capabilities / `17` AI search tools), **21 core `xiaohongshu/*` synchronous endpoints run at flat `$5.556 / 1K` (`$0.005556 / call` — `3.60x` cheaper)**, while `pgy_content_square` bills **`$16.00 / 1K`** (`2.50x` cheaper) and video `transcript` bills **`$16.67 / 1K`**, all under `$0/mo` pay-as-you-go USD with an official verified **`n8n`** integration.
+**Summary (Verified `2026-12-23 SGT`):** Checking `dataxapi.com/pricing/` firsthand on December 23, 2026 confirms that **DataXAPI** prices Xiaohongshu (`RedNote`) search, note detail, note comments (`~10 comments/page`), and user notes at **`$0.0200 / call or page` (`$20.00 / 1K` calls)**, and PGY creator analytics endpoints at **`$0.0400 / call` (`$40.00 / 1K` calls)**. On **EveryInfra** (`176` platforms / `1,784` capabilities / `17` AI search tools), **21 core `xiaohongshu/*` synchronous endpoints run at flat `$5.556 / 1K` (`$0.005556 / call` — `3.60x` cheaper)**, while `pgy_content_square` bills **`$16.00 / 1K`** (`2.50x` cheaper) and video `transcript` bills **`$16.67 / 1K`**, all under `$0/mo` pay-as-you-go USD with an official verified **`n8n`** integration.
 
 ## 1. Published Rate Comparison (`dataxapi.com/pricing/` vs Live EveryInfra Catalog)
 
@@ -54,7 +54,7 @@ print(resp.json().get("billing"))
 
 - **Xiaohongshu Docs & 3-Min Quickstart**: [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=c1-hashnode-a-b5) · [3-Minute Guide](https://everyinfra.com/en/guides/xiaohongshu-api-3-minute-quickstart?ref=c1-hashnode-a-b5)
 - **Official n8n Walkthrough Video**: [Watch on YouTube (`cTf6dlsvXG0`)](https://www.youtube.com/watch?v=cTf6dlsvXG0) · [n8n Integration](https://n8n.io/integrations/everyinfra/)
-- **145 Platforms (`1,274` Capabilities)**: [Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b5) · [USD Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-a-b5) · [Create API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b5&ui_locales=en)
+- **176 platforms (`1,784` Capabilities)**: [Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b5) · [USD Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-a-b5) · [Create API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b5&ui_locales=en)
 
 ---
 

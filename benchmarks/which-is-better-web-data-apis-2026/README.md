@@ -1,6 +1,6 @@
 # Web & Social Data APIs for AI Agents: Reproducible Cross-Evaluation (Dec 2026)
 
-Minimal zero-dependency Python 3.9+ benchmark suite comparing **Firecrawl v2**, **Jina Reader (`r.jina.ai`)**, **Tavily**, **Bright Data**, and **EveryInfra** (`157` platforms, `1,606` structured endpoints across `11` categories + `17` AI search tools) on **latency, byte payload compression, silent HTTP 200 auth walls, and effective USD per 1,000 schema-valid calls**.
+Minimal zero-dependency Python 3.9+ benchmark suite comparing **Firecrawl v2**, **Jina Reader (`r.jina.ai`)**, **Tavily**, **Bright Data**, and **EveryInfra** (`176` platforms, `1,784` structured endpoints across `11` categories + `17` AI search tools) on **latency, byte payload compression, silent HTTP 200 auth walls, and effective USD per 1,000 schema-valid calls**.
 
 ## Visual Summary (Dec 24, 2026 Live Audit)
 

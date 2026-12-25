@@ -16,7 +16,7 @@ Teams replace per-domain proxy pipelines not over sticker price, but when generi
 - Canonical: https://everyinfra.com/en/blog/bright-data-alternatives
 - Side-by-Side Comparison: https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224
 
-**Direct Answer (4 Production Metrics):** Routing fixed-target social, search, commerce, and map workflows through [`POST /api/v1/social`](https://everyinfra.com/en/blog/bright-data-alternatives?ref=c1-w2-arm23-1224) and [`POST /api/v1/search`](https://everyinfra.com/en/docs?ref=c1-w2-arm23-1224) cuts entry cost to **`$0.556–$2.778 / 1K`** (`$0.694 / 1K` synchronous web search vs `$1.50 / 1K` Web Scraper tiers), recovers **`91.02%` (`4,896 of 5,379`)** of flaky upstream fetches across `9.47M` production calls, charges **`$0.00`** on empty shells or `HTTP 422` validation errors (`184.3 ms`), and covers **`156` platforms (`1,595` endpoints across `11` categories + `17` AI search tools)**. See the full [Bright Data vs EveryInfra PTDB benchmark](https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224).
+**Direct Answer (4 Production Metrics):** Routing fixed-target social, search, commerce, and map workflows through [`POST /api/v1/social`](https://everyinfra.com/en/blog/bright-data-alternatives?ref=c1-w2-arm23-1224) and [`POST /api/v1/search`](https://everyinfra.com/en/docs?ref=c1-w2-arm23-1224) cuts entry cost to **`$0.556–$2.778 / 1K`** (`$0.694 / 1K` synchronous web search vs `$1.50 / 1K` Web Scraper tiers), recovers **`91.02%` (`4,896 of 5,379`)** of flaky upstream fetches across `9.47M` production calls, charges **`$0.00`** on empty shells or `HTTP 422` validation errors (`184.3 ms`), and covers **`176` platforms (`1,784` endpoints across `11` categories + `17` AI search tools)**. See the full [Bright Data vs EveryInfra PTDB benchmark](https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224).
 
 ```bash
 # Live synchronous call (No key? Get $10 non-expiring USD key via https://everyinfra.com/auth.md — zero sign-up)
@@ -30,13 +30,13 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 
 Bright Data shines when you genuinely need `400M+` residential proxy IPs or an unblocker for bespoke local-retailer HTML that no catalog API wraps. Yet across major social, search, commerce, and local-review platforms, teams compare three criteria: standardized JSON output vs per-product NDJSON scrapers, true USD per `1,000` records vs per-GB proxy overhead, and whether failed `HTTP 200` shells get blocked before billing.
 
-Compare [Bright Data (`$1.50/1K` after `5K` free records/mo)](https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224), [Oxylabs Web API & Proxies](https://everyinfra.com/en/partners/oxylabs?ref=g1-w2-arm23-1224), and [Apify Store custom runs](https://everyinfra.com/en/partners/apify?ref=g1-w2-arm23-1224) directly against a typed unified endpoint whenever your targets live inside a fixed `156`-platform catalog.
+Compare [Bright Data (`$1.50/1K` after `5K` free records/mo)](https://everyinfra.com/en/partners/bright-data?ref=g1-w2-arm23-1224), [Oxylabs Web API & Proxies](https://everyinfra.com/en/partners/oxylabs?ref=g1-w2-arm23-1224), and [Apify Store custom runs](https://everyinfra.com/en/partners/apify?ref=g1-w2-arm23-1224) directly against a typed unified endpoint whenever your targets live inside a fixed `176`-platform catalog.
 
-## 2. Schema Validation & Endpoint Coverage (`156` / `1,595` + `17` Search Tools)
+## 2. Schema Validation & Endpoint Coverage (`156` / `1,784` + `17` Search Tools)
 
-![All 156 EveryInfra platforms and 1,595 live endpoints across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
+![All 156 EveryInfra platforms and 1,784 live endpoints across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
 
-| Audit Dimension (Live `2026-12-24` SGT) | Bright Data Public Specs | EveryInfra (`156` / `1,595` + `17`) | Verified Impact / Proof |
+| Audit Dimension (Live `2026-12-24` SGT) | Bright Data Public Specs | EveryInfra (`156` / `1,784` + `17`) | Verified Impact / Proof |
 |---|---|---|---|
 | Entry Rate (`USD / 1K`) | Web Scraper **`$1.50 / 1K`** (after 5K free/mo) | **`$0.556 / 1K`** TikTok/IG · **`$0.694 / 1K`** Search | Live `tiktok.search` `3,121.3 ms` (`req_da58a3b4e7e947f3`) |
 | Commerce & Maps Reviews | Custom dataset / scraper billing | **`$1.389 / 1K`** Maps Reviews · **`$2.778 / 1K`** 1688 | `15` Maps rows in `3,084.5 ms` (`req_6a1d8c5ca6ed40f2`) |

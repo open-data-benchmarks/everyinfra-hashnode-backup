@@ -6,7 +6,7 @@ hashnode_url: https://everyinfra.hashnode.dev/google-play-reviews-toutiao-stepst
 synced_at: 2026-12-23T03:09:50+08:00
 ---
 
-> **Verified Production Telemetry & Multi-Language Editions (`2026-12-23` · `145` Platforms / `1,274` Capabilities / `17` AI Search Tools · `/market/search-seo`: `94` Search & SEO Capabilities):**
+> **Verified Production Telemetry & Multi-Language Editions (`2026-12-23` · `176` platforms / `1,784` Capabilities / `17` AI Search Tools · `/market/search-seo`: `69` SEO / GEO Capabilities):**
 > - **English Original (Canonical):** [Google Play Reviews API Benchmark: 30 Endpoints, Toutiao 422 Fixes & StepStone Export](https://everyinfra.com/en/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4)
 > - **中文完整版:** [everyinfra.com/blog/google-play-reviews-toutiao-stepstone-api](https://everyinfra.com/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4)
 > - **Edición en Español:** [everyinfra.com/es/blog/google-play-reviews-toutiao-stepstone-api](https://everyinfra.com/es/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4)
@@ -390,7 +390,7 @@ Verification note: This BL-402 / Google Play, Toutiao & StepStone benchmark was 
 
 ### Multi-Language Links & Live Tooling (`EveryInfra · $0/mo Pay-As-You-Go USD`)
 
-Explore full schema notes and interactive pricing across **`145` platforms (`1,274` capabilities, including `94` Search & SEO capabilities, plus `17` standalone AI search tools)**:
+Explore full schema notes and interactive pricing across **`176` platforms (`1,784` capabilities, including `69` SEO / GEO capabilities, plus `17` standalone AI search tools)**:
 - [English Edition](https://everyinfra.com/en/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4) | [中文版](https://everyinfra.com/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4) | [Español](https://everyinfra.com/es/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4) | [日本語](https://everyinfra.com/ja/blog/google-play-reviews-toutiao-stepstone-api?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4)
 - [Free Companion Tool: Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html?ref=c1-hashnode-a-b4)
 - [Hosted Remote MCP (`/mcp/all`) & Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4) | [Get PAYG API Key (`/app`, EN UI)](https://everyinfra.com/app?ref=c1-hashnode-a-b4&ui_locales=en&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-a-b4)

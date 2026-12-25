@@ -8,7 +8,7 @@ synced_at: 2026-12-23T13:52:49+08:00
 
 *Official migration matrix & zero-login converter: [Firecrawl v1 Alternatives](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-hashnode-a-b6) · [Firecrawl v1-to-EveryInfra Migrator](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-hashnode-a-b6) · [Agent Key Protocol (`/auth.md`)](https://everyinfra.com/auth.md).*
 
-**Summary (`2026-12-23 SGT`):** Two separate production failures hit web-data and AI agent stacks on December 23, 2026: **Firecrawl `/v1`** endpoints (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`, `/extract`) now fail permanently with **`HTTP 410 ENDPOINT_REMOVED`** across **49 tracked open-source repositories** (including `onyx-dot-app/onyx#20219`, `ClixsyDAI/Clixsy_Onboarding#42`, and Korean adapter breakage `smalljiny/yoshi-saddle#132`), while **`status.jina.ai`** logged **two `s.jina.ai` incidents inside 6 hours** (`03:25–03:35 SGT` `j68417jzjz39` Degraded performance + `08:25–09:25 SGT` `617q3jn58pmn` 60-min Partial outage closing around `17.85%` errors). Adding a flat **`$0.694 / 1K` USD** route at `POST https://api.everyinfra.com/api/v1/search` (`17` search tools alongside **`145` platforms and `1,274` structured capabilities** on `POST https://api.everyinfra.com/api/v1/social`) keeps pipelines online with **`$0/mo` base spend**.
+**Summary (`2026-12-23 SGT`):** Two separate production failures hit web-data and AI agent stacks on December 23, 2026: **Firecrawl `/v1`** endpoints (`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`, `/extract`) now fail permanently with **`HTTP 410 ENDPOINT_REMOVED`** across **49 tracked open-source repositories** (including `onyx-dot-app/onyx#20219`, `ClixsyDAI/Clixsy_Onboarding#42`, and Korean adapter breakage `smalljiny/yoshi-saddle#132`), while **`status.jina.ai`** logged **two `s.jina.ai` incidents inside 6 hours** (`03:25–03:35 SGT` `j68417jzjz39` Degraded performance + `08:25–09:25 SGT` `617q3jn58pmn` 60-min Partial outage closing around `17.85%` errors). Adding a flat **`$0.694 / 1K` USD** route at `POST https://api.everyinfra.com/api/v1/search` (`17` search tools alongside **`176` platforms and `1,784` structured capabilities** on `POST https://api.everyinfra.com/api/v1/social`) keeps pipelines online with **`$0/mo` base spend**.
 
 ## 1. Live Failure Evidence & Gateway Benchmarks (`Dec 23, 2026 SGT`)
 
@@ -32,7 +32,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/search \
   -H "Content-Type: application/json" \
   -d '{"tool":"web","q":"firecrawl v1 410 migration","num":5}'
 
-# 2) Structured ecommerce/social call across 145 platforms & 1,274 capabilities
+# 2) Structured ecommerce/social call across 176 platforms & 1,784 capabilities
 # Note: 1688 uses platform="alibaba1688" with search arguments nested under "params"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
@@ -74,7 +74,7 @@ def web_search_or_read(tool: str, payload: dict) -> dict:
 
 - **Firecrawl Alternatives & Schema Migrator**: [everyinfra.com/en/alternatives/firecrawl](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-hashnode-a-b6) · [Browser Migrator Tool](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-hashnode-a-b6)
 - **Agent Key Onboarding Spec**: [everyinfra.com/auth.md](https://everyinfra.com/auth.md) · **1688 (`alibaba1688`) Reference**: [everyinfra.com/en/alibaba1688-api](https://everyinfra.com/en/alibaba1688-api?ref=c1-hashnode-a-b6)
-- **Full 145-Platform / 1,274-Capability Catalog**: [Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b6) · [Pricing (USD)](https://everyinfra.com/en/pricing?ref=c1-hashnode-a-b6) · [Create Scoped Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b6&ui_locales=en)
+- **Full 176 platforms / 1,784-Capability Catalog**: [Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b6) · [Pricing (USD)](https://everyinfra.com/en/pricing?ref=c1-hashnode-a-b6) · [Create Scoped Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-a-b6&ui_locales=en)
 
 ---
 

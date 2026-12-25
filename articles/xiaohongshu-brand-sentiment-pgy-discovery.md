@@ -85,4 +85,4 @@ Inspect social/transcript responses and calculate unit API economics in-browser 
 - **[Social JSONPath & Field Explorer](https://everyinfra.github.io/everyinfra-browser-extension/social-json-path-explorer.html)** — inspect nested JSON keys across YouTube, TikTok, Instagram, Threads, and Shopee outputs.
 - **[Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html)** — estimate exact per-1K USD run costs before scaling ([MIT Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/) · [GitHub Source](https://github.com/everyinfra/everyinfra-browser-extension)).
 
-**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b2) · [Browse No-Login API Docs (`138` platforms /`1,142` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b2)
+**Start Live (`$0/mo` USD PAYG):** [Get Your API Key in Console](https://everyinfra.com/app?ref=c1-xhs-hashnode-b2) · [Browse No-Login API Docs (`176` platforms /`1,784` Endpoints)](https://everyinfra.com/en/docs?ref=c1-xhs-hashnode-b2)

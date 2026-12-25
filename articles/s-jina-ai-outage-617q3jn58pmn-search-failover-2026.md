@@ -8,7 +8,7 @@ synced_at: 2026-12-23T10:44:16+08:00
 
 *Full pricing comparison and endpoint benchmark: [Jina Reader API Pricing & Alternatives](https://everyinfra.com/en/blog/jina-reader-ai-api-pricing-alternatives?ref=c1-hashnode-a-b5).*
 
-**Summary (Verified Dec 23, 2026 SGT):** Between December 18 and December 23, 2026, `status.jina.ai` logged four resolved reliability incidents on `s.jina.ai`, culminating in a 60-minute partial outage (`617q3jn58pmn`) on December 23 (`00:25:37` to `01:25:34` UTC / `08:25` to `09:25` SGT) that closed around `17.85%` errors and `6,173 ms` P99 latency before recovering to `0.00%`. Adding a stateless `POST https://api.everyinfra.com/api/v1/search` secondary route (`tool="web"` and `tool="read"`, **`$0.6944 / 1K` calls**, **`$0/mo` minimum**, 17 standalone search tools alongside **145 platforms and 1,274 data capabilities**) eliminates single-provider stalls for less than `$0.0007` per call.
+**Summary (Verified Dec 23, 2026 SGT):** Between December 18 and December 23, 2026, `status.jina.ai` logged four resolved reliability incidents on `s.jina.ai`, culminating in a 60-minute partial outage (`617q3jn58pmn`) on December 23 (`00:25:37` to `01:25:34` UTC / `08:25` to `09:25` SGT) that closed around `17.85%` errors and `6,173 ms` P99 latency before recovering to `0.00%`. Adding a stateless `POST https://api.everyinfra.com/api/v1/search` secondary route (`tool="web"` and `tool="read"`, **`$0.6944 / 1K` calls**, **`$0/mo` minimum**, 17 standalone search tools alongside **176 platforms and 1,784 data capabilities**) eliminates single-provider stalls for less than `$0.0007` per call.
 
 ![s.jina.ai Outage Failover Architecture & Pricing Matrix](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/2e291712-2608-4013-b7e1-97b43120e9fd.jpg)
 
@@ -27,7 +27,7 @@ When an AI agent orchestrator or RAG retriever blocks on `5xx` errors or `6s+` P
 
 ## 2. Live Gateway Receipts & Parameter Guard (`q` vs `query`)
 
-EveryInfra exposes **17 AI search tools** (`web`, `read`, `crawl`, `map`, `news`, `suggest`, and vertical engines) via `POST https://api.everyinfra.com/api/v1/search` at flat USD rates (`$0.6944 / 1K` calls for standard `web`/`read`/`crawl`, starting as low as **`$0.56 / 1K`** across the broader **145-platform / 1,274-capability** gateway).
+EveryInfra exposes **17 AI search tools** (`web`, `read`, `crawl`, `map`, `news`, `suggest`, and vertical engines) via `POST https://api.everyinfra.com/api/v1/search` at flat USD rates (`$0.6944 / 1K` calls for standard `web`/`read`/`crawl`, starting as low as **`$0.56 / 1K`** across the broader **176 platforms / 1,784-capability** gateway).
 
 Live non-cached probes captured against `api.everyinfra.com` (`2026-12-23 10:40 SGT`):
 
@@ -95,7 +95,7 @@ def read_markdown(url: str) -> str:
 
 - **Zero Monthly Minimum**: Top up once from `$10` USD (`Card / USDT`, never expiring) with per-API-key USD spend caps, RPM limits, IP allowlists, and instant key revocation.
 - **Stateless Remote MCP**: Connect `https://api.everyinfra.com/mcp/all` (`Authorization: Bearer <scoped_key>`) to Claude Code, Cursor, or custom agents—no local browser binary required.
-- **Explore Live Routes**: [Search web spec](https://everyinfra.com/en/search/web?ref=c1-hashnode-a-b5) · [Search read spec](https://everyinfra.com/en/search/read?ref=c1-hashnode-a-b5) · [Firecrawl alternatives](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-hashnode-a-b5) · [Full 145-platform docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b5) · [Create scoped API key](https://everyinfra.com/app?ref=c1-hashnode-a-b5&ui_locales=en).
+- **Explore Live Routes**: [Search web spec](https://everyinfra.com/en/search/web?ref=c1-hashnode-a-b5) · [Search read spec](https://everyinfra.com/en/search/read?ref=c1-hashnode-a-b5) · [Firecrawl alternatives](https://everyinfra.com/en/alternatives/firecrawl?ref=c1-hashnode-a-b5) · [Full 176-platform docs](https://everyinfra.com/en/docs?ref=c1-hashnode-a-b5) · [Create scoped API key](https://everyinfra.com/app?ref=c1-hashnode-a-b5&ui_locales=en).
 
 ---
 

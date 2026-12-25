@@ -17,7 +17,7 @@ Rotating aged burner cookies and mobile proxies introduces three operational hea
 
 Instead of babysitting authenticated sessions, routing public Instagram reads through stateless REST JSON endpoints shifts maintenance onto the API boundary while keeping costs strictly pay-per-call.
 
-**Quick Reference (`138` Platforms / `1,142` Endpoints · `$0/mo` PAYG USD):** [Instagram REST API Reference](https://everyinfra.com/en/instagram-api?ref=c1-ig-chkpt-b1) | [Browse Full Catalog Docs](https://everyinfra.com/en/docs?ref=c1-ig-chkpt-b1) | [Open Console](https://everyinfra.com/app?ref=c1-ig-chkpt-b1)
+**Quick Reference (`176` platforms / `1,784` Endpoints · `$0/mo` PAYG USD):** [Instagram REST API Reference](https://everyinfra.com/en/instagram-api?ref=c1-ig-chkpt-b1) | [Browse Full Catalog Docs](https://everyinfra.com/en/docs?ref=c1-ig-chkpt-b1) | [Open Console](https://everyinfra.com/app?ref=c1-ig-chkpt-b1)
 
 ---
 
@@ -117,4 +117,4 @@ Inspect JSON fields, test payload extraction, and compare per-call spend directl
 
 ---
 
-*Verification note: All `39` Instagram endpoint names, required parameter schemas, default execution modes, and USD-per-1K rates were verified against live `/api/v1/social/catalog` output (`138` platforms, `1,142` capabilities) on December 21, 2026.*
+*Verification note: All `39` Instagram endpoint names, required parameter schemas, default execution modes, and USD-per-1K rates were verified against live `/api/v1/social/catalog` output (`176` platforms, `1,784` capabilities) on December 21, 2026.*

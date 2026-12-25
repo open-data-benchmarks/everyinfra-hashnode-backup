@@ -16,7 +16,7 @@ Existing keys on **Google Custom Search JSON API (`customsearch.googleapis.com/c
 - **Live Drop-in Price (`7.2×` lower)**: `POST https://api.everyinfra.com/api/v1/search` (`{"tool": "web", "params": {"q": "...", "num": 10}}`) costs **`$0.694 / 1K` USD**—cutting `10,000 queries/day` (`300K/mo`) from **`$1,485/mo`** down to **`$208.20/mo`** with zero daily query cap and `$0/mo` minimum commitment.
 - **Prevent silent 422 migration bugs**: Do not send legacy Google keys like `cx`, `start`, or `query`—the gateway expects `"q"` and short-circuits invalid keys at `HTTP 422` in `139 ms` for **`$0.00` USD**.
 
-**Quick Migration Links (`138` Platforms · `$0/mo` USD PAYG):** [Google CSE Migration Guide](https://everyinfra.com/en/blog/google-custom-search-api-alternative?ref=c1-cse-sunset-a) | [API Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-cse-sunset-a) | [Open Console](https://everyinfra.com/app?ref=c1-cse-sunset-a)
+**Quick Migration Links (`176` platforms · `$0/mo` USD PAYG):** [Google CSE Migration Guide](https://everyinfra.com/en/blog/google-custom-search-api-alternative?ref=c1-cse-sunset-a) | [API Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-cse-sunset-a) | [Open Console](https://everyinfra.com/app?ref=c1-cse-sunset-a)
 
 ---
 

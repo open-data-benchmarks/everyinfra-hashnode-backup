@@ -10,15 +10,15 @@ Con la llegada de **[Claude Opus 5.6 y Sonnet 5.6](https://www.anthropic.com/cla
 
 Sin embargo, la mayoria de los tutoriales te obligan a mantener servidores locales pesados con navegadores headless o pagar suscripciones fijas de `$49–$499 USD/mes` por proxies residenciales que vencen aunque no las uses.
 
-**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-mx-mcp-a)) ofrece un servidor MCP remoto por HTTPS sin estado y API REST en pago por uso estricto en USD (`$0/mes` de renta fija) con `139` plataformas, `1,151` endpoints desde `$0.56 / 1K` y `17` herramientas de busqueda web a `$0.6944 / 1K` — las llamadas sincronas fallidas no se cobran (`Failed synchronous calls are not charged`).** Calcula tus costos en vivo con **[Tool #18: Calculadora Claude 5.6 + MCP](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-mx-mcp-a)**, **[Validador de `mcp.json`](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html?ref=c1-mx-mcp-a)** o el **[Hub de 22 Utilidades Gratuitas](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-mx-mcp-a)**.
+**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-mx-mcp-a)) ofrece un servidor MCP remoto por HTTPS sin estado y API REST en pago por uso estricto en USD (`$0/mes` de renta fija) con `139` plataformas, `1,784` endpoints desde `$0.56 / 1K` y `17` herramientas de busqueda web a `$0.6944 / 1K` — las llamadas sincronas fallidas no se cobran (`Failed synchronous calls are not charged`).** Calcula tus costos en vivo con **[Tool #18: Calculadora Claude 5.6 + MCP](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-mx-mcp-a)**, **[Validador de `mcp.json`](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html?ref=c1-mx-mcp-a)** o el **[Hub de 22 Utilidades Gratuitas](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-mx-mcp-a)**.
 
-![LATAM & Mexico MCP Benchmark: Connect 139 Platforms Without Proxies](https://social.everyinfra.com/uploads/2026/12/22/a107b410b7f6cd36f2f295b2b47d259ec.png)
+![LATAM & Mexico MCP Benchmark: Connect 176 platforms Without Proxies](https://social.everyinfra.com/uploads/2026/12/22/a107b410b7f6cd36f2f295b2b47d259ec.png)
 
 ---
 
 ## 1. Benchmarks Medidos Hoy en Produccion (`22 Dic 2026 · 10:07–10:14 SGT`)
 
-Todas las pruebas corrieron sin cache directo contra `https://api.everyinfra.com` (`GET /api/v1/stats.json` confirma **`139` plataformas / `1,151` capacidades / `17` herramientas de busqueda** activas):
+Todas las pruebas corrieron sin cache directo contra `https://api.everyinfra.com` (`GET /api/v1/stats.json` confirma **`139` plataformas / `1,784` capacidades / `17` herramientas de busqueda** activas):
 
 | Capacidad / Ruta | Accion Probada | Latencia Real | Tamano Limpio | Tarifa USD / 1K | Comparacion vs HTML Bruto |
 |---|---|---|---|---|---|

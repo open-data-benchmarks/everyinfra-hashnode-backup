@@ -17,7 +17,7 @@ Running headless browsers across Threads adds three operational drags:
 
 Shifting ingestion onto stateless structured JSON removes DOM parsing from your stack completely while billing strictly per request.
 
-**Quick Reference (`138` Platforms / `1,142` Endpoints · `$0/mo` PAYG USD):** [Threads REST API Explorer](https://everyinfra.com/en/threads-api?ref=c1-threads-25-b1) | [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-threads-25-b1) | [Open Console](https://everyinfra.com/app?ref=c1-threads-25-b1)
+**Quick Reference (`176` platforms / `1,784` Endpoints · `$0/mo` PAYG USD):** [Threads REST API Explorer](https://everyinfra.com/en/threads-api?ref=c1-threads-25-b1) | [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-threads-25-b1) | [Open Console](https://everyinfra.com/app?ref=c1-threads-25-b1)
 
 ---
 
@@ -120,4 +120,4 @@ Inspect JSON fields, test payload extraction, and compare per-call spend directl
 
 ---
 
-*Verification note: Endpoint actions, required parameters, default sync/async modes, and USD-per-1K rates across all `25` Threads capabilities (`138` platforms / `1,142` total catalog endpoints) were checked against `https://api.everyinfra.com/api/v1/social/catalog` on December 21, 2026.*
+*Verification note: Endpoint actions, required parameters, default sync/async modes, and USD-per-1K rates across all `25` Threads capabilities (`176` platforms / `1,784` total catalog endpoints) were checked against `https://api.everyinfra.com/api/v1/social/catalog` on December 21, 2026.*

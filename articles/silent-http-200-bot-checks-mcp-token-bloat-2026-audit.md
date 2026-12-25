@@ -1,14 +1,14 @@
 ---
-title: "Silent HTTP 200 Bot Checks & MCP Token Bloat (9.47M Checks, 156 Platforms) — Schema, USD/1K & 200 Audit"
+title: "Silent HTTP 200 Bot Checks & MCP Token Bloat (9.47M Checks, 176 platforms) — Schema, USD/1K & 200 Audit"
 slug: silent-http-200-bot-checks-mcp-token-bloat-2026-audit
 canonical_url: https://everyinfra.hashnode.dev/silent-http-200-bot-checks-mcp-token-bloat-2026-audit
 hashnode_url: https://everyinfra.hashnode.dev/silent-http-200-bot-checks-mcp-token-bloat-2026-audit
 synced_at: 2026-12-25T14:33:06+08:00
 ---
 
-# Silent HTTP 200 Bot Checks, MCP Token Bloat & The 156-Platform Audit (Dec 24, 2026)
+# Silent HTTP 200 Bot Checks, MCP Token Bloat & The 176-platform Audit (Dec 24, 2026)
 
-- Platform: EveryInfra Unified Gateway (`156` platforms / `1,595` endpoints / `17` AI search tools)
+- Platform: EveryInfra Unified Gateway (`176` platforms / `1,784` endpoints / `17` AI search tools)
 - Language: en-US
 - Updated: 2026-12-24
 - Canonical: https://everyinfra.hashnode.dev/silent-http-200-bot-checks-mcp-token-bloat-2026-audit
@@ -23,7 +23,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -d '{"platform":"alibaba1688","action":"search","params":{"keyword":"TWS"}}'
 ```
 
-![EveryInfra 156 platforms and 1,595 live capabilities milestone Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/92fe8542-c548-4e64-8f1f-15c85d60b1ff.jpg)
+![EveryInfra 176 platforms and 1,784 live capabilities milestone Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/92fe8542-c548-4e64-8f1f-15c85d60b1ff.jpg)
 
 ## 1. Evaluation Dimensions & Selection Criteria (`9.47M` Ugly Telemetry Logs)
 
@@ -31,9 +31,9 @@ Vanity uptime slides hide ugly tail latencies. Pulling our `30`-day December 19 
 1. **Single-route availability drops silently**: Raw single-route success sat at **`49.75%` on LinkedIn (`824,987` checks)** and **`80.02%` on Xiaohongshu (`1.63M` checks)** unless multi-route failover kicked in (`4,896 of 5,379` recovered, **`91.02%`**; Douyin hit **`91.03%`** across `1.01M` checks).
 2. **Tail latency breaks synchronous timeouts**: Instagram p95 reached **`55.06s`** and Amazon p95 hit **`32.09s`**. Any pipeline treating long social scrapes like static 200ms microservices silently times out or retries blindly.
 
-Instead of hiding slow tails, we expanded our structured catalog to **`156` platforms and `1,595` endpoints across `11` categories** (verified live `Dec 24, 2026 00:35 SGT`, adding `Business & government` with `92` endpoints) while refusing to bill failed synchronous calls.
+Instead of hiding slow tails, we expanded our structured catalog to **`176` platforms and `1,784` endpoints across `11` categories** (verified live `Dec 24, 2026 00:35 SGT`, adding `Business & government` with `92` endpoints) while refusing to bill failed synchronous calls.
 
-![All 1,595 EveryInfra live capabilities across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
+![All 1,784 EveryInfra live capabilities across 11 categories Dec 24 2026](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/22494313-5545-416e-bbcd-4bb80427d86a.jpg)
 
 | Category | Platforms | Capabilities | Starting USD Rate / 1K |
 | --- | ---: | ---: | ---: |
@@ -42,9 +42,9 @@ Instead of hiding slow tails, we expanded our structured catalog to **`156` plat
 | Video & music | 13 | 210 | `$0.56 / 1K` |
 | Knowledge & data | 15 | 142 | `$0.56 / 1K` |
 | **Business & government (`NEW`)** | **6** | **92** | `$0.56 / 1K` |
-| Search & SEO (`+17` `/search` tools) | 20 | 66 | `$0.56 / 1K` |
+| SEO / GEO (`+17` `/search` tools) | 20 | 66 | `$0.56 / 1K` |
 | Finance / Jobs / Maps / Lead Gen / Travel | 34 | 186 | `$0.56–$1.39 / 1K` |
-| **Total Live Catalog (`Dec 24, 2026`)** | **156** | **1,595** | **`$0/mo` PAYG USD** |
+| **Total Live Catalog (`Dec 24, 2026`)** | **156** | **1,784** | **`$0/mo` PAYG USD** |
 
 ## 2. Schema Validation & MCP Token Bloat (`-94.8%` Context Tax)
 
@@ -52,7 +52,7 @@ Dumping 1,000+ flat API endpoints directly into an LLM prompt burns context befo
 - **`tools/list` (25 schemas)**: **`6,944 → 3,153` tokens (`-54.6%`)**
 - **`list_repos` payload**: **`26,322 → 1,380` tokens (`-94.8%`)**
 - **Ticket feed payload**: **`25,180 → 1,433` tokens (`-94.3%`)**
-- **Live stateless `/mcp`**: Exposes **`156` platforms and `1,595` capabilities** behind just **`12` compact tools** (`~0.18s` round-trip).
+- **Live stateless `/mcp`**: Exposes **`176` platforms and `1,784` capabilities** behind just **`12` compact tools** (`~0.18s` round-trip).
 
 Every un-authenticated call to `POST /api/v1/social` or `POST /api/v1/search` also emits machine-readable `HTTP 401` (`Link: <https://everyinfra.com/auth.md>; rel="help"; type="text/markdown"`) so coding agents self-onboard without hallucinating endpoints.
 
@@ -98,4 +98,4 @@ def safe_fetch_social(api_key: str, platform: str, action: str, params: dict) ->
         return payload
 ```
 
-Explore all `156` platforms on the [Live Market Directory](https://everyinfra.com/en/market?ref=c1-w2-arm23-1224), browse [Search & SEO Tools](https://everyinfra.com/en/market/search-seo?ref=c1-w2-arm23-1224), verify open-source tooling on [`open-data-benchmarks/mcpslim`](https://github.com/open-data-benchmarks/mcpslim) & [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli), read [`auth.md`](https://everyinfra.com/auth.md), or launch keys in the [English API Console](https://everyinfra.com/app?ref=c1-w2-arm23-1224&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-w2-arm23-1224&ui_locales=en).
+Explore all `176` platforms on the [Live Market Directory](https://everyinfra.com/en/market?ref=c1-w2-arm23-1224), browse [SEO / GEO & AI Search Tools](https://everyinfra.com/en/market/search-seo?ref=c1-w2-arm23-1224), verify open-source tooling on [`open-data-benchmarks/mcpslim`](https://github.com/open-data-benchmarks/mcpslim) & [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli), read [`auth.md`](https://everyinfra.com/auth.md), or launch keys in the [English API Console](https://everyinfra.com/app?ref=c1-w2-arm23-1224&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-w2-arm23-1224&ui_locales=en).

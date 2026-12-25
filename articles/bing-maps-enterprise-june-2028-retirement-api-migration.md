@@ -12,7 +12,7 @@ Microsoft's [official Bing Maps for Enterprise migration documentation](https://
 
 Moving directly to Azure Maps Gen2 works for vector tile rendering inside an existing Azure tenant, yet teams using Bing Maps purely for **POI search, store verification, holiday opening hours, and third-party ratings** often hit friction around Azure billing hierarchies, Location Insights Search pricing, and extra cross-provider reconciliation.
 
-On **December 25, 2026 (`01:44–01:46 SGT`)**, we ran live HTTP probes across EveryInfra's `160`-platform REST gateway ([`everyinfra.com/en/bing-maps-api`](https://everyinfra.com/en/bing-maps-api?ref=c1-bing2028-v31-b1)) covering `bing_maps / search`, `bing_maps / place_detail`, and `duckduckgo_maps / search`, verifying real latency, returned item yields, holiday hour payloads, and exact USD billing.
+On **December 25, 2026 (`01:44–01:46 SGT`)**, we ran live HTTP probes across EveryInfra's `176`-platform REST gateway ([`everyinfra.com/en/bing-maps-api`](https://everyinfra.com/en/bing-maps-api?ref=c1-bing2028-v31-b1)) covering `bing_maps / search`, `bing_maps / place_detail`, and `duckduckgo_maps / search`, verifying real latency, returned item yields, holiday hour payloads, and exact USD billing.
 
 ![Maps Search Cost per 1,000 Requests Benchmark](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/74a7d382-529b-4e63-8f4f-dfad2a034569.jpg)
 
@@ -20,7 +20,7 @@ On **December 25, 2026 (`01:44–01:46 SGT`)**, we ran live HTTP probes across E
 
 ## Live Probe Comparison (`2026-12-25 01:44–01:46 SGT`)
 
-Every measurement below comes from calling `POST https://api.everyinfra.com/api/v1/social` against the live gateway (`160` platforms / `1,713` endpoints / `11` categories + `17` search tools, `$0/mo` base subscription, `$10` non-expiring starter balance):
+Every measurement below comes from calling `POST https://api.everyinfra.com/api/v1/social` against the live gateway (`176` platforms / `1,784` endpoints / `11` categories + `17` search tools, `$0/mo` base subscription, `$10` non-expiring starter balance):
 
 | Route | Request ID | Latency | Yield | Billed Cost | Unit Cost / 1K Places | Key Fields Observed |
 |---|---|---|---|---|---|---|

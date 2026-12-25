@@ -14,9 +14,9 @@ On **December 21, 2026**, OpenAI launched **Voyager** and its first unreleased f
 
 - **GPT-Ada stays gated**: OpenAI's benchmarked 64-bit RISC-V (`5.0x` reference throughput vs. `2.1x` for `GPT-6.3 Astra`), SemiAnalysis `GDPx` (`37.1` vs. `15.6` for `Claude Fable 5.2`), and GPU kernel gains (`$100M -> $28M` claimed fleet reduction) are restricted to bespoke enterprise partnerships running via Codex/API preview.
 - **Public models already win on live context**: You do not need Voyager access to give **`Claude`**, **`GPT-6.3 Astra` (`Codex`)**, **`Cursor`**, or open agents structured real-time web access today—you need bounded JSON/MCP tools instead of raw HTML scrapes.
-- **Drop-in Remote MCP**: One streamable HTTP endpoint exposes **138 platforms and 1,142 structured actions** (`$0.556–$0.694 / 1K` calls, `$0/mo` PAYG USD, `$0.00` charge on `HTTP 422` parameter typos).
+- **Drop-in Remote MCP**: One streamable HTTP endpoint exposes **176 platforms and 1,784 structured actions** (`$0.556–$0.694 / 1K` calls, `$0/mo` PAYG USD, `$0.00` charge on `HTTP 422` parameter typos).
 
-**Quick Start (`138` Platforms · `$0/mo` USD PAYG):** [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-gpt-ada-a) | [Open Console](https://everyinfra.com/app?ref=c1-gpt-ada-a) | [Browse Live Docs](https://everyinfra.com/en/docs?ref=c1-gpt-ada-a)
+**Quick Start (`176` platforms · `$0/mo` USD PAYG):** [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-gpt-ada-a) | [Open Console](https://everyinfra.com/app?ref=c1-gpt-ada-a) | [Browse Live Docs](https://everyinfra.com/en/docs?ref=c1-gpt-ada-a)
 
 ---
 
@@ -124,7 +124,7 @@ Validate agent `mcp.json` schemas, convert cURL probes into MCP tools, and model
 
 ## Next Steps
 
-- Connect hosted Remote MCP across `138` platforms: [EveryInfra MCP Server](https://everyinfra.com/en/mcp-server?ref=c1-gpt-ada-a)
+- Connect hosted Remote MCP across `176` platforms: [EveryInfra MCP Server](https://everyinfra.com/en/mcp-server?ref=c1-gpt-ada-a)
 - Inspect endpoints and JSON envelopes without login: [EveryInfra API Docs](https://everyinfra.com/en/docs?ref=c1-gpt-ada-a)
 - Review `$0/mo` PAYG USD pricing: [Pricing](https://everyinfra.com/en/pricing?ref=c1-gpt-ada-a) | [Console](https://everyinfra.com/app?ref=c1-gpt-ada-a)
 

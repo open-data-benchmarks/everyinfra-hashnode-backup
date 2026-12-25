@@ -15,7 +15,7 @@ If you run `yt-dlp` or `youtube-transcript-api` inside AWS EC2, GCP Cloud Run, o
 
 Teams typically try exporting personal browser cookies into containers or renting rotating residential proxies (`$5–$12/GB`). Cookie jars expire without warning and risk flagging personal Google accounts, while proxy debugging burns engineering hours every time a client extraction format shifts.
 
-**Quick Reference (`138` Platforms / `1,142` Endpoints · `$0/mo` PAYG USD):** [Test Free YouTube Transcript Tool](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-ytdlp-hot-b1) | [YouTube REST API Docs](https://everyinfra.com/en/youtube-api?ref=c1-ytdlp-hot-b1) | [Open Console](https://everyinfra.com/app?ref=c1-ytdlp-hot-b1)
+**Quick Reference (`176` platforms / `1,784` Endpoints · `$0/mo` PAYG USD):** [Test Free YouTube Transcript Tool](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-ytdlp-hot-b1) | [YouTube REST API Docs](https://everyinfra.com/en/youtube-api?ref=c1-ytdlp-hot-b1) | [Open Console](https://everyinfra.com/app?ref=c1-ytdlp-hot-b1)
 
 ---
 
@@ -139,4 +139,4 @@ Inspect JSON fields, test payload extraction, and compare per-call spend directl
 - **[YouTube / TikTok SRT & WebVTT Batch Cleaner & Converter (Tool #11)](https://everyinfra.github.io/everyinfra-browser-extension/youtube-tiktok-srt-vtt-batch-converter.html?ref=c1-ytdlp-hot-b1)**: Clean timestamps, strip duplicate rolling captions, export RAG Markdown/JSON, and calculate flat USD video transcript cost in browser (zero signup).
 - Explore all **14 zero-login utilities** in the **[EveryInfra Open Browser Tools Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-ytdlp-hot-b1)**.
 
-*Verification note: Endpoint actions, required parameter keys, and USD-per-1K rates across all `138` supported platforms and `1,142` capabilities were checked against `https://api.everyinfra.com/api/v1/social/catalog` on December 21, 2026.*
+*Verification note: Endpoint actions, required parameter keys, and USD-per-1K rates across all `138` supported platforms and `1,784` capabilities were checked against `https://api.everyinfra.com/api/v1/social/catalog` on December 21, 2026.*

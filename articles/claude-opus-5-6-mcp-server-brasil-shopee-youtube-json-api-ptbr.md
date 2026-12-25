@@ -8,7 +8,7 @@ synced_at: 2026-12-22T10:17:00+08:00
 
 Quando desenvolvedores no Brasil colocam agentes baseados no **[Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** (`1M` tokens de contexto, `128K` de saida, `$4/$20` por MTok) ou no **Sonnet 5.6** (`$2/$10` por MTok) para ler paginas dinamicas de e-commerce, dados financeiros ou video em nuvem (`sa-east-1` / `us-east-1`), dois gargalos aparecem quase imediatamente: **workers headless Chromium consomem `450+ MB` de RAM por container**, e mandar HTML bruto inflado para um modelo de `$4/MTok` explode a conta de tokens antes mesmo do modelo raciocinar.
 
-**A EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-ptbr-kd-a)) funciona 100% em Pay-As-You-Go em USD (`$0/mes` de assinatura obrigatoria), reunindo `139` plataformas, `1,151` endpoints JSON estruturados a partir de `$0.56 / 1K` e `17` ferramentas de busca a `$0.6944 / 1K` — chamadas sincronas com falha nao sao cobradas (Failed synchronous calls are not charged).** Compare o peso da ingestao e o TCO no navegador com a **[Ferramenta #18: Calculadora Claude 5.6 + MCP](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-ptbr-kd-a)** e o **[Validador de `mcp.json`](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html?ref=c1-ptbr-kd-a)**.
+**A EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-ptbr-kd-a)) funciona 100% em Pay-As-You-Go em USD (`$0/mes` de assinatura obrigatoria), reunindo `139` plataformas, `1,784` endpoints JSON estruturados a partir de `$0.56 / 1K` e `17` ferramentas de busca a `$0.6944 / 1K` — chamadas sincronas com falha nao sao cobradas (Failed synchronous calls are not charged).** Compare o peso da ingestao e o TCO no navegador com a **[Ferramenta #18: Calculadora Claude 5.6 + MCP](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-ptbr-kd-a)** e o **[Validador de `mcp.json`](https://everyinfra.github.io/everyinfra-browser-extension/mcp-config-validator.html?ref=c1-ptbr-kd-a)**.
 
 ![PT-BR Benchmark: Claude Opus 5.6 + MCP Server Without Proxies](https://social.everyinfra.com/uploads/2026/12/22/4971efd5593a1f76c6f775cce7c62b5b.png)
 
@@ -16,7 +16,7 @@ Quando desenvolvedores no Brasil colocam agentes baseados no **[Claude Opus 5.6]
 
 ## 1. Benchmarks Reais de Payload & Latencia (`22/12/2026 · 10:07–10:14 SGT`)
 
-Todas as medicoes abaixo foram executadas ao vivo contra origens publicas e `https://api.everyinfra.com` (`GET /api/v1/stats.json` confirma `139` plataformas, `1,151` endpoints e `17` ferramentas de busca; estimativas de tokens marcadas *est.* usam proporcao conservadora de `4 bytes/token`):
+Todas as medicoes abaixo foram executadas ao vivo contra origens publicas e `https://api.everyinfra.com` (`GET /api/v1/stats.json` confirma `139` plataformas, `1,784` endpoints e `17` ferramentas de busca; estimativas de tokens marcadas *est.* usam proporcao conservadora de `4 bytes/token`):
 
 | Cenario Testado | Stack Tradicional / HTML Bruto | Rota EveryInfra JSON / MCP | Tamanho Limpo & Latencia | Custo USD / 1K | Impacto no Opus 5.6 (`$4/MTok`) |
 |---|---|---|---|---|---|

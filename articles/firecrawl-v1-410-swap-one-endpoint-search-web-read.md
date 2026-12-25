@@ -53,4 +53,4 @@ page_md = search_gateway({"tool": "read", "url": "https://everyinfra.com/en/docs
 serp = search_gateway({"tool": "web", "q": "firecrawl v1 410 migration", "num": 5})
 ```
 
-Behind the same Bearer key you also unlock **`156` structured platforms / `1,595` capabilities across `11` categories** starting from **`$0.56 / 1K`**, plus autonomous key creation (`POST /api/v1/prepaid-keys` documented in [everyinfra.com/auth.md](https://everyinfra.com/auth.md)). Check live demos on [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-fc410-hn-b1) or top up non-expiring USD balance at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-fc410-hn-b1).
+Behind the same Bearer key you also unlock **`156` structured platforms / `1,784` capabilities across `11` categories** starting from **`$0.56 / 1K`**, plus autonomous key creation (`POST /api/v1/prepaid-keys` documented in [everyinfra.com/auth.md](https://everyinfra.com/auth.md)). Check live demos on [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-fc410-hn-b1) or top up non-expiring USD balance at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-fc410-hn-b1).

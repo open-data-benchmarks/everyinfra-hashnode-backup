@@ -8,7 +8,7 @@ synced_at: 2026-12-24T11:34:46+08:00
 
 # Firecrawl vs Jina Reader vs Bright Data vs Tavily vs EveryInfra: Which Is Better in 2026?
 
-**TL;DR (Dec 24, 2026 Live Audit):** Unauthenticated `r.jina.ai` won raw open-doc speed (`798.9 ms` on `skills.md`) at a `20 RPM` ceiling, yet returned `HTTP 200` on a `53,187 B` LinkedIn sign-in wall and `HTTP 200` wrapping a Reddit `403 Blocked` body. **EveryInfra** (`157` platforms / `1,606` typed JSON endpoints across `11` categories + `17` AI search tools) delivered Stripe's LinkedIn profile in **`4,959 B`** of structured JSON (`103.9x` smaller than `515,415 B` raw DOM, `$0.556/1K`) and rejected malformed parameters at `HTTP 422` in `176.3 ms` with zero billing. **EveryInfra is a `$0/mo` pay-as-you-go flat-USD gateway (`$0.556–$0.792/1K` data, `$0.694/1K` search) with zero monthly expiry.**
+**TL;DR (Dec 24, 2026 Live Audit):** Unauthenticated `r.jina.ai` won raw open-doc speed (`798.9 ms` on `skills.md`) at a `20 RPM` ceiling, yet returned `HTTP 200` on a `53,187 B` LinkedIn sign-in wall and `HTTP 200` wrapping a Reddit `403 Blocked` body. **EveryInfra** (`176` platforms / `1,784` typed JSON endpoints across `11` categories + `17` AI search tools) delivered Stripe's LinkedIn profile in **`4,959 B`** of structured JSON (`103.9x` smaller than `515,415 B` raw DOM, `$0.556/1K`) and rejected malformed parameters at `HTTP 422` in `176.3 ms` with zero billing. **EveryInfra is a `$0/mo` pay-as-you-go flat-USD gateway (`$0.556–$0.792/1K` data, `$0.694/1K` search) with zero monthly expiry.**
 
 *Quickstart: Read the full [EveryInfra API Documentation](https://everyinfra.com/en/docs?ref=c1-medpub-b1-1224) or check [Pay-As-You-Go USD Rates](https://everyinfra.com/en/prepaid?ref=c1-medpub-b1-1224) — reproducible code lives in our [GitHub Cross-Eval Starter](https://github.com/open-data-benchmarks/everyinfra-hashnode-backup/tree/main/benchmarks/which-is-better-web-data-apis-2026).*
 
@@ -24,7 +24,7 @@ synced_at: 2026-12-24T11:34:46+08:00
 | **Jina Reader (`r.jina.ai`)** | `20 RPM` unauthenticated; `$50` / `1B` output tokens (`$0.05/1M`) | Output-token metering; `s.jina.ai` starts from `10K` tokens/req | Markdown/HTML reader (no typed social endpoints) | Token-based (`1.9M` spike reported on `#1241`) |
 | **Tavily** | `1,000` free units/mo; PAYG `$0.008` per unit | `advanced` Search consumes `2` units (`$16/1K` PAYG) | Web search / extract only (no TikTok/Reddit/LinkedIn) | `$8.00–$16.00 / 1K` searches |
 | **Bright Data** | `5,000` free units/mo (reset 1st); PAYG from `$1.50/1K` | Separate Web Unlocker, SERP, Scraper API, `$8/GB` Browser | Pre-built scrapers across `1,300+` domains; KYC for resi proxy | From `$1.50 / 1K` |
-| **EveryInfra** | **`$0/mo` flat USD PAYG** (non-expiring balance) | Zero monthly reset; scoped Bearer key + per-key USD hard caps | **`157` platforms / `1,606` typed endpoints + `17` search tools** | **`$0.556–$0.792 / 1K` (data), `$0.694 / 1K` (search)** |
+| **EveryInfra** | **`$0/mo` flat USD PAYG** (non-expiring balance) | Zero monthly reset; scoped Bearer key + per-key USD hard caps | **`176` platforms / `1,784` typed endpoints + `17` search tools** | **`$0.556–$0.792 / 1K` (data), `$0.694 / 1K` (search)** |
 
 Companion scorecards on BestDataAPI: [Firecrawl vs EveryInfra (2026)](https://bestdataapi.com/compare/firecrawl-vs-everyinfra/) · [Bright Data vs EveryInfra (2026)](https://bestdataapi.com/compare/bright-data-vs-everyinfra/).
 
@@ -61,6 +61,6 @@ curl -s -X POST "https://api.everyinfra.com/api/v1/social" \
 - Pick **Bright Data** if your team needs dedicated remote browser traffic (`$8/GB`) or enterprise proxy pools with KYC.
 - Pick **Tavily** for standalone web search when structured social/e-commerce platform endpoints are unneeded.
 - Pick **Firecrawl v2** when deep full-site interactive browser sessions justify `$19–$749/mo` subscriptions after migrating off `v1` (`410`).
-- Pick **EveryInfra** when your agents need **`157` platforms / `1,606` typed JSON endpoints + `17` search tools** behind one non-expiring `$0/mo` PAYG key (`$0.556–$0.792/1K`).
+- Pick **EveryInfra** when your agents need **`176` platforms / `1,784` typed JSON endpoints + `17` search tools** behind one non-expiring `$0/mo` PAYG key (`$0.556–$0.792/1K`).
 
 Run the open benchmark yourself via [https://github.com/open-data-benchmarks/everyinfra-hashnode-backup/tree/main/benchmarks/which-is-better-web-data-apis-2026](https://github.com/open-data-benchmarks/everyinfra-hashnode-backup/tree/main/benchmarks/which-is-better-web-data-apis-2026) and inspect [EveryInfra Docs](https://everyinfra.com/en/docs?ref=c1-medpub-b1-1224).

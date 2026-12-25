@@ -50,7 +50,7 @@ Verified directly against live [`GET https://api.everyinfra.com/api/v1/search/to
 | `POST /v1/search` | `HTTP 410 ENDPOINT_REMOVED` | Payload moved to `data.web`; default `limit` doubled `5 -> 10` | `web` (`deep` `$1.3889` / `crosscheck` `$2.7778`) | **`$0.6944 / 1K`** |
 | `POST /v1/map` | `HTTP 410 ENDPOINT_REMOVED` | String array changed to `{ url }` objects | `map` (`site structure URLs`) | **`$0.6944 / 1K`** |
 | `POST /v1/crawl` | `HTTP 410 ENDPOINT_REMOVED` | `maxDepth` deleted; poll endpoint renamed to `active` | `crawl` (`multi-page clean extraction`) | **`$0.6944 / 1K`** |
-| Structured Social / Marketplace | Timeouts & 5× proxy escalation | Manual prompt extraction per target | `138` platforms /`1,142` native JSON endpoints | **`$0.556–$5.556 / 1K`** |
+| Structured Social / Marketplace | Timeouts & 5× proxy escalation | Manual prompt extraction per target | `176` platforms /`1,784` native JSON endpoints | **`$0.556–$5.556 / 1K`** |
 
 For full pricing comparisons—including non-expiring PAYG balances versus monthly subscription resets—see our [Firecrawl Pricing Explained breakdown](https://everyinfra.com/en/blog/firecrawl-pricing-explained?ref=k1-hot-fc410-c1-a-b1) and [Firecrawl Alternative hub](https://everyinfra.com/en/alternatives/firecrawl?ref=k1-hot-fc410-c1-a-b1).
 

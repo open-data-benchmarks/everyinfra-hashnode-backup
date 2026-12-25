@@ -63,4 +63,4 @@ with urllib.request.urlopen(req, timeout=25) as r:
 print(list(payload.keys()), len(json.dumps(payload)))
 ```
 
-All `16` LinkedIn capabilities sit inside the **`156`-platform / `1,595`-capability catalog across `11` categories + `17` AI search tools** (`tool="read"` also converts general web pages into clean Markdown at `$0.694 / 1K`). Explore demos on [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-rawdiet-hn-b1) or grab a pay-as-you-go Bearer key from `$10 USD` at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-rawdiet-hn-b1).
+All `16` LinkedIn capabilities sit inside the **`176` platforms / `1,784`-capability catalog across `11` categories + `17` AI search tools** (`tool="read"` also converts general web pages into clean Markdown at `$0.694 / 1K`). Explore demos on [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-rawdiet-hn-b1) or grab a pay-as-you-go Bearer key from `$10 USD` at [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-rawdiet-hn-b1).

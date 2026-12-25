@@ -6,7 +6,7 @@ hashnode_url: https://everyinfra.hashnode.dev/yahoo-finance-api-pricing
 synced_at: 2026-12-23T03:09:34+08:00
 ---
 
-> **Verified Production Telemetry & Multi-Language Editions (`2026-12-23` · `145` Platforms / `1,274` Capabilities / `17` AI Search Tools · `/market/search-seo`: `94` Search & SEO Capabilities):**
+> **Verified Production Telemetry & Multi-Language Editions (`2026-12-23` · `176` platforms / `1,784` Capabilities / `17` AI Search Tools · `/market/search-seo`: `69` SEO / GEO Capabilities):**
 > - **English Original (Canonical):** [Yahoo Finance API Pricing: Per-1K Rates, TCO & 10-Endpoint Benchmark (2026)](https://everyinfra.com/en/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4)
 > - **中文完整版:** [everyinfra.com/blog/yahoo-finance-api-pricing](https://everyinfra.com/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4)
 > - **Edición en Español:** [everyinfra.com/es/blog/yahoo-finance-api-pricing](https://everyinfra.com/es/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4)
@@ -279,7 +279,7 @@ Verification note: Drafted with AI assistance and verified line by line against 
 
 ### Multi-Language Links & Live Tooling (`EveryInfra · $0/mo Pay-As-You-Go USD`)
 
-Explore full schema notes and interactive pricing across **`145` platforms (`1,274` capabilities, including `94` Search & SEO capabilities, plus `17` standalone AI search tools)**:
+Explore full schema notes and interactive pricing across **`176` platforms (`1,784` capabilities, including `69` SEO / GEO capabilities, plus `17` standalone AI search tools)**:
 - [English Edition](https://everyinfra.com/en/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4) | [中文版](https://everyinfra.com/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4) | [Español](https://everyinfra.com/es/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4) | [日本語](https://everyinfra.com/ja/blog/yahoo-finance-api-pricing?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4)
 - [Free Companion Tool: Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html?ref=c1-hashnode-c-b4)
 - [Hosted Remote MCP (`/mcp/all`) & Docs](https://everyinfra.com/en/docs?ref=c1-hashnode-c-b4&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4) | [Get PAYG API Key (`/app`, EN UI)](https://everyinfra.com/app?ref=c1-hashnode-c-b4&ui_locales=en&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-c-b4)

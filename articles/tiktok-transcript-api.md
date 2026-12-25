@@ -29,7 +29,7 @@ Across million-scale TikTok and Douyin ingestion pipelines (`1.01M` Douyin check
 1. Whether native captions cost flat USD (`$0.556/1K`) without forced per-minute ASR upgrades.
 2. Whether uncaptioned music-only clips waste paid units or skip cleanly.
 3. Whether unused monthly balances evaporate at month-end renewal.
-4. Whether one API covers both TikTok and Douyin (`156` platforms / `1,595` endpoints).
+4. Whether one API covers both TikTok and Douyin (`176` platforms / `1,784` endpoints).
 
 ## 2. Schema Validation & Field Completeness
 

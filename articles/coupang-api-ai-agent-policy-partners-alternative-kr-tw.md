@@ -6,7 +6,7 @@ hashnode_url: https://everyinfra.hashnode.dev/coupang-api-ai-agent-policy-partne
 synced_at: 2026-12-25T03:17:33+08:00
 ---
 
-![171 Platforms Across 11 Categories: E-commerce 293 APIs including Coupang KR and TW](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/18676e47-a7c3-4797-998b-21edf572ece8.jpg)
+![176 platforms Across 11 Categories: E-commerce 293 APIs including Coupang KR and TW](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/18676e47-a7c3-4797-998b-21edf572ece8.jpg)
 
 Engineers querying **Coupang** product data across Korea (`coupang.com`) and Taiwan (`tw.coupang.com`) face three distinct hurdles going into 2027:
 
@@ -14,9 +14,9 @@ Engineers querying **Coupang** product data across Korea (`coupang.com`) and Tai
 2. **Coupang Partners API & Open API gatekeeping**: Official Coupang Open APIs target registered marketplace sellers managing their own SKUs, while Coupang Partners API requires affiliate approval and enforces strict referral-link attribution rather than broad price-history research across Korea and Taiwan.
 3. **Seller fee pressure (`2027-02-01`)**: Independent seller fee breakdowns ([`marketfee.org/ko/coupang-fees/`](https://marketfee.org/ko/coupang-fees/), updated **December 15, 2026**) highlight Coupang Rocket Growth's move to a mandatory **1-year contract term starting February 1, 2027** alongside ending warehouse and fulfillment discounts, pushing merchants to track competitor margins closely.
 
-On **December 25, 2026 (`03:15 SGT`)**, EveryInfra reached **`171` live API platforms and `1,753` structured endpoints across `11` categories** (`E-commerce: 29` platforms / `293` endpoints + `17` separate AI Search tools; [`everyinfra.com/en/coupang-api`](https://everyinfra.com/en/coupang-api?ref=c1-coupang171-v31-b1)). Here are live probe timings, item counts, price-history fields, and required-parameter rules across **both Coupang Korea (`KRW`) and Coupang Taiwan (`TWD`)**.
+On **December 25, 2026 (`03:15 SGT`)**, EveryInfra reached **`176` platforms and `1,784` structured endpoints across `11` categories** (`E-commerce: 29` platforms / `293` endpoints + `17` separate AI Search tools; [`everyinfra.com/en/coupang-api`](https://everyinfra.com/en/coupang-api?ref=c1-coupang171-v31-b1)). Here are live probe timings, item counts, price-history fields, and required-parameter rules across **both Coupang Korea (`KRW`) and Coupang Taiwan (`TWD`)**.
 
-![Now at 171 Platforms and 1,753 APIs including Coupang and Wildberries](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/3bca5c84-cb5b-417c-a72c-723e2984c8ed.jpg)
+![Now at 176 platforms and 1,784 APIs including Coupang and Wildberries](https://cdn.hashnode.com/uploads/gql/6afa7d311607f5115798c2fc/3bca5c84-cb5b-417c-a72c-723e2984c8ed.jpg)
 
 ---
 

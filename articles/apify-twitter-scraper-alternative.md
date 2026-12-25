@@ -138,7 +138,7 @@ Test payloads, estimate costs in USD (`$0/mo` PAYG), and convert legacy calls cl
 
 See full X/Twitter pricing tiers and Apify comparison tests at [EveryInfra Pricing](https://everyinfra.com/en/pricing?ref=c1-kaito-410-a) and [Apify Twitter Scraper Alternative](https://everyinfra.com/en/blog/apify-twitter-scraper-alternative?ref=c1-kaito-410-a).
 
-### Live PTDB Benchmark (`156` Platforms / `1,595` Endpoints + `/auth.md`)
+### Live PTDB Benchmark (`176` platforms / `1,784` Endpoints + `/auth.md`)
 - [Apify vs EveryInfra PTDB Side-by-Side Matrix](https://everyinfra.com/en/partners/apify?ref=g1-w2-arm23-1224) (`$0.56/1K+` flat USD, warm sync JSON, `$0` empty `HTTP 200`)
 
 ---

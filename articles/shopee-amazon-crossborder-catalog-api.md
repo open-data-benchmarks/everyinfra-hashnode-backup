@@ -17,7 +17,7 @@ Maintaining two brittle parsers creates three costly failure points:
 
 Routing both marketplaces through a unified REST JSON interface eliminates dual selector maintenance under one non-expiring USD pay-as-you-go balance (`$10` minimum via Card or USDT).
 
-**Quick Reference (`138` Platforms / `1,142` Endpoints · `$0/mo` PAYG USD):** [Shopee API Catalog](https://everyinfra.com/en/shopee-api?ref=c1-shopee-amz-b1) | [Amazon API Catalog](https://everyinfra.com/en/amazon-api?ref=c1-shopee-amz-b1) | [Open Console](https://everyinfra.com/app?ref=c1-shopee-amz-b1)
+**Quick Reference (`176` platforms / `1,784` Endpoints · `$0/mo` PAYG USD):** [Shopee API Catalog](https://everyinfra.com/en/shopee-api?ref=c1-shopee-amz-b1) | [Amazon API Catalog](https://everyinfra.com/en/amazon-api?ref=c1-shopee-amz-b1) | [Open Console](https://everyinfra.com/app?ref=c1-shopee-amz-b1)
 
 ---
 
@@ -116,4 +116,4 @@ Model SKU crawl unit costs and extract nested product fields in-browser with no 
 
 ---
 
-*Verification note: All `11` Shopee and `19` Amazon endpoints, parameter schemas, and USD-per-1K rates were verified against live `https://api.everyinfra.com/api/v1/social/catalog` telemetry (`138` platforms, `1,142` capabilities) on December 21, 2026.*
+*Verification note: All `11` Shopee and `19` Amazon endpoints, parameter schemas, and USD-per-1K rates were verified against live `https://api.everyinfra.com/api/v1/social/catalog` telemetry (`176` platforms, `1,784` capabilities) on December 21, 2026.*

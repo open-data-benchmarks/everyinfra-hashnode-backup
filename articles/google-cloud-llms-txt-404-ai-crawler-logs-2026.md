@@ -16,7 +16,7 @@ On December 15, 2026, a Google Cloud Networking post (*"Is your website AI-crawl
 - **Soft-404 HTML traps break naive agent parsers**: Checking only `r.status == 200` fails silently on `cloud.google.com/llms.txt` and `cloud.google.com/blog/llms.txt`—both return HTTP `200` status wrapping `~51 KB` HTML error templates (`"404. Page Not Found"` / `"There's been an error loading the blog"`).
 - **AI coding bots consume `.md` aggressively when exposed**: In a 9.5-hour window after deploying clean Markdown twins, public web-data benchmark `bestdataapi.com` (`56,976 B` `/llms.txt`) recorded **`337` HTTP `200` hits on `index.md`** from `ClaudeBot` (`203`), `ShapBot` (`110`), and `GPTBot` (`24`).
 
-**Quick Links (`138` Platforms · `$0/mo` PAYG USD):** [Run Live `llms.txt` Audit (Free Tool #9)](https://everyinfra.github.io/everyinfra-browser-extension/llms-txt-ai-readiness-checker.html) | [EveryInfra `llms.txt`](https://everyinfra.com/llms.txt) | [Search/Read Docs](https://everyinfra.com/en/docs?ref=c1-llmstxt-404-a) | [Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-llmstxt-404-a)
+**Quick Links (`176` platforms · `$0/mo` PAYG USD):** [Run Live `llms.txt` Audit (Free Tool #9)](https://everyinfra.github.io/everyinfra-browser-extension/llms-txt-ai-readiness-checker.html) | [EveryInfra `llms.txt`](https://everyinfra.com/llms.txt) | [Search/Read Docs](https://everyinfra.com/en/docs?ref=c1-llmstxt-404-a) | [Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-llmstxt-404-a)
 
 ---
 
@@ -32,7 +32,7 @@ Every row below was checked live via HTTP requests at `02:58–03:00 SGT` on Dec
 | `https://mapsplatform.google.com/llms.txt` | **`200`** | **Plaintext Markdown** | Lists `Marketing pages (.md)` & pricing | Read cleanly via `search/read` (`1,634 ms`) |
 | `https://firebase.google.com/llms.txt` & `ai.google.dev/gemini-api/docs/llms.txt` | **`200`** | **Plaintext Markdown** | Part of `147` live Google `llms.txt` files | Ready for Cursor / Claude Code |
 | `https://bestdataapi.com/llms.txt` (+ `index.md`) | **`200`** | **Markdown Index (`56,976 B`)** | **`337` bot hits in 9.5h** (`ClaudeBot 203` / `ShapBot 110` / `GPTBot 24`) | High bot adoption on clean `.md` |
-| `https://everyinfra.com/llms.txt` | **`200`** | **Catalog Index (`48,982 B`)** | Indexes `138` platforms / `1,142` endpoints | Instant tool & schema discovery |
+| `https://everyinfra.com/llms.txt` | **`200`** | **Catalog Index (`48,982 B`)** | Indexes `176` platforms / `1,784` endpoints | Instant tool & schema discovery |
 
 Notice the engineering lesson: **`llms.txt` is NOT a Google Search ranking hack**—Googlebot uses HTML, and Google Search engineers consistently say it ignores `llms.txt`. Instead, **`llms.txt` + sibling `.md` routes serve AI coding agents (`ClaudeBot`, `Cursor`, `GPTBot`) that pull small, zero-bloat text** without parsing 500 KB React bundles.
 

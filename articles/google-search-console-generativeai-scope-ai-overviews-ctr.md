@@ -10,7 +10,7 @@ For months, Google Search Console let site owners view AI Overviews and AI Mode 
 
 And early telemetry explains why teams are wiring it immediately: across our sanitized multi-site benchmark analysis comparing `scope: "generativeAi"` against standard `type: "web"` traffic, **Generative AI search surfaces converted at `1.83×` the CTR of standard Web results**.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/docs?ref=c1-gsc-genai-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `138` platforms, and `1,142` live JSON endpoints.** Audit the upstream signals that get you into `generativeAi` answers using our free zero-login **[llms.txt & AI Readiness Checker (Tool #9)](https://everyinfra.github.io/everyinfra-browser-extension/llms-txt-ai-readiness-checker.html?ref=c1-gsc-genai-a)** and **[SERP Schema JSON-LD Validator (Tool #12)](https://everyinfra.github.io/everyinfra-browser-extension/serp-schema-jsonld-validator.html?ref=c1-gsc-genai-a)**.
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/docs?ref=c1-gsc-genai-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `176` platforms, and `1,784` live JSON endpoints.** Audit the upstream signals that get you into `generativeAi` answers using our free zero-login **[llms.txt & AI Readiness Checker (Tool #9)](https://everyinfra.github.io/everyinfra-browser-extension/llms-txt-ai-readiness-checker.html?ref=c1-gsc-genai-a)** and **[SERP Schema JSON-LD Validator (Tool #12)](https://everyinfra.github.io/everyinfra-browser-extension/serp-schema-jsonld-validator.html?ref=c1-gsc-genai-a)**.
 
 ## TL;DR: Three Rules From Google's December 9 Official Spec
 

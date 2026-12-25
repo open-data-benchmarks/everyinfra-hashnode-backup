@@ -10,7 +10,7 @@ synced_at: 2026-12-24T04:04:40+08:00
 
 Integrating government filings, corporate registries, procurement awards, and regulatory dockets usually means maintaining half a dozen bespoke HTML parsers, XML feeds, and pagination quirks across US, UK, and EU portals.
 
-EveryInfra's **Business & government** category bundles **`92` structured JSON endpoints across `6` platforms** (`company_data`, `company_registry`, `economic_data`, `gov_contracts`, `us_regulations`, and `vehicle_data`) inside a **`156`-platform / `1,595`-capability catalog across `11` categories + `17` AI search tools** — all behind one Bearer key starting at **`$0.56 / 1K` (`$0.000556` per call)** with a **`$0/mo` base**.
+EveryInfra's **Business & government** category bundles **`92` structured JSON endpoints across `6` platforms** (`company_data`, `company_registry`, `economic_data`, `gov_contracts`, `us_regulations`, and `vehicle_data`) inside a **`176` platforms / `1,784`-capability catalog across `11` categories + `17` AI search tools** — all behind one Bearer key starting at **`$0.56 / 1K` (`$0.000556` per call)** with a **`$0/mo` base**.
 
 - **Instant No-Signup Key (`$10 USD` min)**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-bizgov-hn-b1)
 - **Live Interactive Demos (3 free runs/day)**: [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-bizgov-hn-b1)

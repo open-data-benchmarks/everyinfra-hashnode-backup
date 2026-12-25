@@ -102,7 +102,7 @@ Third is **YouTube auto-dubbed language drift and active migration issues on Git
 
 *Live production receipts captured 2026-12-21 00:02–00:03 SGT verifying original_language metadata alongside $0.000000 empty-transcript and 422/503 error guards.* [EveryInfra 2026-12-21 live probes and USD catalog](https://everyinfra.com/en/pricing?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-a-b2)
 
-| Technical & Pricing Dimension (`2026-12-21`) | EveryInfra Unified Gateway (`138` Platforms) | Supadata (`Free / Basic / Pro / Mega / Giga`) | ScrapeCreators (`Freelance / Business`) |
+| Technical & Pricing Dimension (`2026-12-21`) | EveryInfra Unified Gateway (`176` platforms) | Supadata (`Free / Basic / Pro / Mega / Giga`) | ScrapeCreators (`Freelance / Business`) |
 | --- | --- | --- | --- |
 | **Entry Price & Billing Model** | **`$0/mo` pure PAYG in USD**; non-expiring balance; `youtube/transcript` & `tiktok/transcript` at **`$0.556/1K`** | Free `100/mo`; Basic `$5/mo` (**`$60/yr` annual-only**, `300/mo`); Pro `$17/mo` (`3K`); Mega `$47/mo` (`30K`); Giga `$297/mo` (`300K`) | Prepaid non-expiring packs: Freelance `$47 / 25K`; Business `$497 / 500K` |
 | **Effective Rate & Multiplier** | **`$0.556 / 1K`** (`1.0x` baseline) | Basic **`$16.67/1K` (`30.0x`)**; Pro **`$5.67/1K` (`10.2x`)**; Mega `$1.57/1K`; Giga `$0.99/1K` | Freelance **`$1.88/1K` (`3.4x`)**; Business `$0.99/1K` (`1.8x`) |
@@ -110,7 +110,7 @@ Third is **YouTube auto-dubbed language drift and active migration issues on Git
 | **Original Spoken Language Field** | Returns explicit **`original_language`** + `available_languages` | Returns `lang` + `availableLangs`; omitting `lang` risks dubbed track (`brief#136`) | Endpoint-specific schema |
 | **Sync Response vs. Job Polling** | Synchronous REST JSON with text + segments; zero `jobId` queue | Long videos return **`HTTP 202` + `jobId`**, requiring `/transcript/{jobId}` polling | Synchronous REST (`30s` server timeout returns `5xx`) |
 | **Empty Transcripts & Error Guards** | Silent video triggers `empty_result_refunded` (**`$0.000000`**); `422`/`503` **`$0.0`** | Empty `content: []` **still billed by duration**; AI mode `2x/min`, translate `30x/min` | Official FAQ confirms most endpoints bill on empty live checks |
-| **Cross-Platform Coverage** | Single Bearer key spans [138 platforms](https://everyinfra.com/en/tiktok-api?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-a-b2) (video, social, SERP) | Focused on YouTube / TikTok / IG / X / FB transcripts & web reader | `39+` overseas social media and ad library APIs |
+| **Cross-Platform Coverage** | Single Bearer key spans [176 platforms](https://everyinfra.com/en/tiktok-api?ref=c1-hashnode-a-b2&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-a-b2) (video, social, SERP) | Focused on YouTube / TikTok / IG / X / FB transcripts & web reader | `39+` overseas social media and ad library APIs |
 
 ![Bar chart comparing effective USD cost per 1,000 video transcript requests on Dec 21, 2026: EveryInfra youtube/transcript and tiktok/transcript at $0.556/1K (1.0x baseline) versus ScrapeCreators Business $0.99/1K (1.8x) and Freelance $1.88/1K (3.4x), and Supadata Mega $1.57/1K (2.8x), Pro $5.67/1K (10.2x), and Basic $16.67/1K (30.0x).](https://everyinfra.com/articles/supadata-429-rate-limit-youtube-transcript-pricing/fig-01-supadata-30x-gap.en.light.svg)
 
@@ -118,7 +118,7 @@ Third is **YouTube auto-dubbed language drift and active migration issues on Git
 
 ## What Do Live Gateway Probes and Monthly TCO Show From 300 to 300,000 Transcripts?
 
-To validate real-world response structures, latencies, and pre-billing safeguards rather than relying solely on brochure numbers, EveryInfra ran live probes across production on `2026-12-20` (`23:58 SGT`) and `2026-12-21` (`00:02–00:03 SGT`), aligned with [`/api/v1/social/catalog`](https://api.everyinfra.com/api/v1/social/catalog), [`openapi.json`](https://api.everyinfra.com/openapi.json), and [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json) (`138` platforms, `1,142` capabilities, `17` search tools):
+To validate real-world response structures, latencies, and pre-billing safeguards rather than relying solely on brochure numbers, EveryInfra ran live probes across production on `2026-12-20` (`23:58 SGT`) and `2026-12-21` (`00:02–00:03 SGT`), aligned with [`/api/v1/social/catalog`](https://api.everyinfra.com/api/v1/social/catalog), [`openapi.json`](https://api.everyinfra.com/openapi.json), and [`/api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json) (`176` platforms, `1,784` capabilities, `17` search tools):
 
 | Live Probe (`SGT`) | Endpoint | Test Scenario & Payload | HTTP & Latency | Request ID & Settled USD |
 | --- | --- | --- | --- | --- |

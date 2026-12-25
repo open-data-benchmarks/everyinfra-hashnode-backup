@@ -10,7 +10,7 @@ synced_at: 2026-12-24T04:05:07+08:00
 
 Voice-of-Customer (VoC) teams rarely suffer from lack of signal — the bottleneck is stitching three incompatible data silos (short-form social posts, marketplace product reviews, and creator video transcripts) without paying per-seat enterprise dashboards.
 
-Behind one stateless REST interface, EveryInfra exposes **`156` platforms (`1,595` capabilities across `11` categories) + `17` AI search tools** on pure pay-as-you-go USD billing starting from **`$0.56 / 1K`**, with **zero seat fees** and a **`$0/mo` base**.
+Behind one stateless REST interface, EveryInfra exposes **`176` platforms (`1,784` capabilities across `11` categories) + `17` AI search tools** on pure pay-as-you-go USD billing starting from **`$0.56 / 1K`**, with **zero seat fees** and a **`$0/mo` base**.
 
 - **Play With Live VoC Demo (`3` free runs/day, no sign-up)**: [everyinfra.com/en/built/reviews](https://everyinfra.com/en/built/reviews?ref=c1-voc11-hn-b1)
 - **Full Showcase Directory**: [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-voc11-hn-b1)
@@ -26,7 +26,7 @@ Verified from `GET https://api.everyinfra.com/api/v1/social/catalog?compact=1`:
 | **Social media** | `47` | `635` | `$0.556` | [Social Marketplace](https://everyinfra.com/en/market/social?ref=c1-voc11-hn-b1) |
 | **E-commerce** | `22` | `264` | `$0.556` | [E-commerce Marketplace](https://everyinfra.com/en/market/ecommerce?ref=c1-voc11-hn-b1) |
 | **Video & music** | `13` | `210` | `$0.556` | [Video Marketplace](https://everyinfra.com/en/market/video?ref=c1-voc11-hn-b1) |
-| **All 11 Categories** | **`156`** | **`1,595`** | **`$0.556`** | [Full Marketplace](https://everyinfra.com/en/market?ref=c1-voc11-hn-b1) |
+| **All 11 Categories** | **`156`** | **`1,784`** | **`$0.556`** | [Full Marketplace](https://everyinfra.com/en/market?ref=c1-voc11-hn-b1) |
 
 ## 2. Real Per-Run Transparency (`EP 06 Bad Reviews` on `/en/built/reviews`)
 

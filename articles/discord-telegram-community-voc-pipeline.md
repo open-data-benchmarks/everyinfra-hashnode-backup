@@ -16,7 +16,7 @@ Collecting public community Voice-of-Customer (VoC) data directly creates fricti
 
 Querying public Discord and Telegram indexes through stateless REST JSON gives research engineers and MCP agents clean signal ingestion without risking personal accounts or running stateful MTProto daemons.
 
-**Quick Reference (`138` Platforms / `1,142` Endpoints · `$0/mo` PAYG USD):** [Discord REST API Docs](https://everyinfra.com/en/discord-api?ref=c1-dc-tg-voc-b1) | [Telegram REST API Docs](https://everyinfra.com/en/telegram-api?ref=c1-dc-tg-voc-b1) | [Open Console](https://everyinfra.com/app?ref=c1-dc-tg-voc-b1)
+**Quick Reference (`176` platforms / `1,784` Endpoints · `$0/mo` PAYG USD):** [Discord REST API Docs](https://everyinfra.com/en/discord-api?ref=c1-dc-tg-voc-b1) | [Telegram REST API Docs](https://everyinfra.com/en/telegram-api?ref=c1-dc-tg-voc-b1) | [Open Console](https://everyinfra.com/app?ref=c1-dc-tg-voc-b1)
 
 ---
 
@@ -109,4 +109,4 @@ Inspect JSON fields, test payload extraction, and compare per-call spend directl
 
 ---
 
-*Verification note: All `6` Discord and `10` Telegram actions, required parameters, and USD-per-1K rates were verified against live `/api/v1/social/catalog` output (`138` platforms, `1,142` capabilities) on December 21, 2026.*
+*Verification note: All `6` Discord and `10` Telegram actions, required parameters, and USD-per-1K rates were verified against live `/api/v1/social/catalog` output (`176` platforms, `1,784` capabilities) on December 21, 2026.*

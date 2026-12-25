@@ -8,7 +8,7 @@ synced_at: 2026-12-22T04:59:17+08:00
 
 After LinkedIn filed its January 2025 lawsuit against Proxycurl, the team announced **Proxycurl's permanent shutdown** (`nubela.co/blog/goodbye-proxycurl/`) on July 4, 2025—leaving prospecting CRMs, recruiting scrapers, and enrichment pipelines looking for a reliable structured alternative.
 
-**EveryInfra ([everyinfra.com](https://everyinfra.com/en/alternatives/proxycurl?ref=c1-proxycurl-16-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `138` platforms, and `1,142` live JSON endpoints** (including **16 live LinkedIn capabilities** with automatic refunds on failed synchronous calls).
+**EveryInfra ([everyinfra.com](https://everyinfra.com/en/alternatives/proxycurl?ref=c1-proxycurl-16-a)) is strictly pay-as-you-go in USD with `$0/mo` subscription, `176` platforms, and `1,784` live JSON endpoints** (including **16 live LinkedIn capabilities** with automatic refunds on failed synchronous calls).
 
 **Last verified:** December 22, 2026 (`04:57 SGT`) directly against `GET https://api.everyinfra.com/api/v1/social/catalog?platform=linkedin` and live `POST /api/v1/social` probes (`company_profile`: `5,115.7–5,255.3 ms` at **`$0.556 / 1K`**, `profile_search`: `7,481.9 ms` at **`$0.556 / 1K`**, `employees`: `17,374.8 ms` at **`$0.792 / 1K`**, `jobs`: `17,739.7 ms` at **`$0.556 / 1K`**, `HTTP 422` validation guard in `144.6 ms` at **`$0.000`**). Map your legacy Proxycurl paths right in your browser using **[Tool #15: Proxycurl Shutdown Migrator](https://everyinfra.github.io/everyinfra-browser-extension/proxycurl-shutdown-linkedin-migrator.html?ref=c1-proxycurl-16-a)**.
 

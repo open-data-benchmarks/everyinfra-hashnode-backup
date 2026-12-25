@@ -10,7 +10,7 @@ synced_at: 2026-12-24T04:04:46+08:00
 
 Browser-coupled scraping CLIs work fine on a developer laptop until you move to headless Linux, Docker, GitHub Actions, or an autonomous coding agent — where personal cookies expire and local browser profiles risk account locks.
 
-[`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli) (Node.js `>=18` or Python `everyinfra-cli`) takes one setup command to configure **10 coding agent hosts** against **156 platforms (`1,595` structured APIs across `11` categories + `17` AI search tools)** using stateless Bearer authentication, per-key USD spend caps, and zero local browser dependencies.
+[`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli) (Node.js `>=18` or Python `everyinfra-cli`) takes one setup command to configure **10 coding agent hosts** against **176 platforms (`1,784` structured APIs across `11` categories + `17` AI search tools)** using stateless Bearer authentication, per-key USD spend caps, and zero local browser dependencies.
 
 - **Instant No-Signup Key (`$10 USD` min)**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=c1-cli10-hn-b1)
 - **Live Playable Builds (`3` free runs/day)**: [everyinfra.com/en/built](https://everyinfra.com/en/built?ref=c1-cli10-hn-b1)
@@ -51,7 +51,7 @@ Every command uses deterministic gateway schemas rather than asking an LLM to pa
 - **Pay-as-you-go USD from `$0.56 / 1K`**: transparent pricing with per-key USD spend limits and RPM caps (`$0/mo` base)
 
 ```bash
-# Zero-install compact catalog across 156 platforms / 1,595 APIs
+# Zero-install compact catalog across 176 platforms / 1,784 APIs
 npx @everyinfra/cli catalog
 
 # Instant key onboarding via prepaid USD balance (no signup)

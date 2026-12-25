@@ -12,7 +12,7 @@ synced_at: 2026-12-23T13:52:58+08:00
 
 **핵심 요약 (`2026-12-23 SGT` 기준 실측):** 2026년 12월 23일 현재 웹 검색·스크래핑 파이프라인에서 두 가지 장애가 동시에 발생하고 있습니다. **Firecrawl `/v1`** 엔드포인트(`/v1/scrape`, `/v1/map`, `/v1/search`, `/v1/crawl`, `/extract`)가 전면 종료되어 **`HTTP 410 ENDPOINT_REMOVED`** 에러가 한국 오픈소스 저장소(`smalljiny/yoshi-saddle#132`: *"Firecrawl v1 API가 종료돼 검색·스크래핑·크롤링이 모두 410으로 실패한다"*)를 포함한 **49개 GitHub 저장소**에서 발생 중이며, 같은 날 `status.jina.ai`에서도 **`s.jina.ai`가 6시간 내 2연속 장애**(`03:25 SGT` `j68417jzjz39` 성능 저하 + `08:25~09:25 SGT` `617q3jn58pmn` 60분 부분 장애)를 기록했습니다.
 
-**EveryInfra**는 단일 API 키 하나로 **145개 플랫폼 · 1,274개 구조화 엔드포인트 · 17개 AI 검색 도구**를 월 고정비 **`$0`** 종량제 USD(**검색/크롤링 `$0.694 / 1K`**, 최저 `$0.56 / 1K`)로 제공합니다.
+**EveryInfra**는 단일 API 키 하나로 **176개 플랫폼 · 1,784개 구조화 엔드포인트 · 17개 AI 검색 도구**를 월 고정비 **`$0`** 종량제 USD(**검색/크롤링 `$0.694 / 1K`**, 최저 `$0.56 / 1K`)로 제공합니다.
 
 ## 1. 실시간 장애 현황 및 `api.everyinfra.com` 실측 속도 (`12/23 SGT`)
 
@@ -35,7 +35,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/search \
   -H "Content-Type: application/json" \
   -d '{"tool":"web","q":"firecrawl v1 410 migration","num":5}'
 
-# 2) 145개 플랫폼 통합 데이터 (/api/v1/social 경로 필수 · 1688 슬러그는 "alibaba1688")
+# 2) 176개 플랫폼 통합 데이터 (/api/v1/social 경로 필수 · 1688 슬러그는 "alibaba1688")
 curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
   -H "Content-Type: application/json" \
@@ -47,7 +47,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 ## 3. 한국 개발자 결제 수단 및 공식 문서
 
 - **한국 지원 결제 수단（월 고정비 `$0` · `$10` USD부터 충전, 만료 없음）**: **`Samsung Pay` · `Toss Pay` · `PAYCO` · 카드 (`Apple Pay` 포함) · `USDT`** 지원 ([한국어 요금 안내](https://everyinfra.com/ko/pricing?ref=c1-hashnode-b-b6) / [에이전트 온보딩 스펙 `/auth.md`](https://everyinfra.com/auth.md)).
-- **한국어 API 문서 (`HTTP 200`)**: [Firecrawl 대안 가이드](https://everyinfra.com/ko/alternatives/firecrawl?ref=c1-hashnode-b-b6) · [1688(`alibaba1688`) API](https://everyinfra.com/ko/alibaba1688-api?ref=c1-hashnode-b-b6) · [AI 검색 `web`](https://everyinfra.com/ko/search/web?ref=c1-hashnode-b-b6) · [웹 본문 추출 `read`](https://everyinfra.com/ko/search/read?ref=c1-hashnode-b-b6) · [MCP 서버](https://everyinfra.com/ko/mcp-server?ref=c1-hashnode-b-b6) · [전체 145개 플랫폼 문서](https://everyinfra.com/ko/docs?ref=c1-hashnode-b-b6)
+- **한국어 API 문서 (`HTTP 200`)**: [Firecrawl 대안 가이드](https://everyinfra.com/ko/alternatives/firecrawl?ref=c1-hashnode-b-b6) · [1688(`alibaba1688`) API](https://everyinfra.com/ko/alibaba1688-api?ref=c1-hashnode-b-b6) · [AI 검색 `web`](https://everyinfra.com/ko/search/web?ref=c1-hashnode-b-b6) · [웹 본문 추출 `read`](https://everyinfra.com/ko/search/read?ref=c1-hashnode-b-b6) · [MCP 서버](https://everyinfra.com/ko/mcp-server?ref=c1-hashnode-b-b6) · [전체 176개 플랫폼 문서](https://everyinfra.com/ko/docs?ref=c1-hashnode-b-b6)
 - **무로그인 웹 마이그레이터 & 영문 콘솔**: [Firecrawl v1 → EveryInfra 변환기](https://everyinfra.github.io/everyinfra-browser-extension/firecrawl-v1-to-everyinfra-migrator.html?ref=c1-hashnode-b-b6) · [API 키 발급 (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b6&ui_locales=en)
 
 ---

@@ -8,7 +8,7 @@ synced_at: 2026-12-23T10:44:57+08:00
 
 *日本語公式詳細：[Jina Reader API料金比較・代替ガイド](https://everyinfra.com/ja/blog/jina-reader-ai-api-pricing-alternatives?ref=c1-hashnode-b-b5) · [Xiaohongshu 3分ガイド](https://everyinfra.com/ja/guides/xiaohongshu-api-3-minute-quickstart?ref=c1-hashnode-b-b5)*
 
-**結論（2026年12月23日検証）：** `status.jina.ai` の公開障害履歴では、`2026年12月18日〜23日` の間に `s.jina.ai` で4件の障害が発生し、特に12月23日 `08:25〜09:25 SGT`（`617q3jn58pmn`）では60分間の部分停止（`0.00%` 復旧前はエラー率 `17.85%`・P99 `6,173ms`）が記録されました。また、**Exa**（`exa.ai/pricing`）は Developer で **`$4.00〜$12.00 / 1K`**、Zero Data Retention（ZDR）には Growth **`$1,000/月`** が必要です。**EveryInfra**（**145プラットフォーム / 1,274機能 / 17種のAI検索ツール**）は、月額固定費 **`$0`**・従量制USD決済で `POST /api/v1/search`（`web`/`read`/`crawl`）を **`$0.6944 / 1K`** で提供しています。
+**結論（2026年12月23日検証）：** `status.jina.ai` の公開障害履歴では、`2026年12月18日〜23日` の間に `s.jina.ai` で4件の障害が発生し、特に12月23日 `08:25〜09:25 SGT`（`617q3jn58pmn`）では60分間の部分停止（`0.00%` 復旧前はエラー率 `17.85%`・P99 `6,173ms`）が記録されました。また、**Exa**（`exa.ai/pricing`）は Developer で **`$4.00〜$12.00 / 1K`**、Zero Data Retention（ZDR）には Growth **`$1,000/月`** が必要です。**EveryInfra**（**176 プラットフォーム / 1,784機能 / 17種のAI検索ツール**）は、月額固定費 **`$0`**・従量制USD決済で `POST /api/v1/search`（`web`/`read`/`crawl`）を **`$0.6944 / 1K`** で提供しています。
 
 ## 1. 価格と可用性の比較（12月23日実測）
 

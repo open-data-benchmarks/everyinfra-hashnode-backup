@@ -12,7 +12,7 @@ synced_at: 2026-12-23T10:44:33+08:00
 
 ## 1. Live Xiaohongshu Catalog Audit (`GET /api/v1/social/catalog?platform=xiaohongshu`)
 
-Verified live against production (`2026-12-23 10:38 SGT`): **23 synchronous endpoints** share one Bearer key alongside **145 total platforms**, **1,274 data capabilities**, and **17 AI search tools**:
+Verified live against production (`2026-12-23 10:38 SGT`): **23 synchronous endpoints** share one Bearer key alongside **145 total platforms**, **1,784 data capabilities**, and **17 AI search tools**:
 
 | Endpoint Group | Endpoints | Required Params | Live Rate (USD) |
 |---|---|---|---|
@@ -77,7 +77,7 @@ For no-code orchestration, install our official verified **`n8n-nodes-everyinfra
 
 - **Step-by-Step 3-Min Guide**: [Xiaohongshu API 3-Minute Quickstart](https://everyinfra.com/en/guides/xiaohongshu-api-3-minute-quickstart?ref=c1-hashnode-c-b5)
 - **Xiaohongshu Endpoint Reference**: [everyinfra.com/en/xiaohongshu-api](https://everyinfra.com/en/xiaohongshu-api?ref=c1-hashnode-c-b5)
-- **Full 145-Platform Docs & Pricing**: [Docs (`1,274` capabilities)](https://everyinfra.com/en/docs?ref=c1-hashnode-c-b5) · [USD Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b5) · [Create API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-c-b5&ui_locales=en)
+- **Full 176-platform Docs & Pricing**: [Docs (`1,784` capabilities)](https://everyinfra.com/en/docs?ref=c1-hashnode-c-b5) · [USD Pricing](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b5) · [Create API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-c-b5&ui_locales=en)
 
 ---
 

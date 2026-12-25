@@ -10,7 +10,7 @@ Anthropic launched **[Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthrop
 
 That `1M` window makes it tempting to pipe full scraped web pages, YouTube watch HTML, or raw browser captures directly into Opus 5.6 prompts. We benchmarked exact wire payloads today (**Dec 22, 2026 `10:07–10:08 SGT`**): feeding unparsed raw HTML into `$4 / MTok` Opus 5.6 silently multiplies prompt size by **`20.3×` to `174.6×`**—costing **`$552` to `$1,446+` in raw LLM input tokens per 1,000 runs** before Opus 5.6 generates a single output token.
 
-**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-opus56-mcp-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription floor across `139` platforms, `1,151` structured endpoints starting at `$0.56 / 1K`, and `17` web search/read tools at `$0.6944 / 1K` (failed synchronous calls are not charged).** Model your exact Opus 5.6 / Sonnet 5.6 token vs. data bill live in **[Tool #18: Claude Opus 5.6 & Sonnet 5.6 + MCP Cost Calculator](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-opus56-mcp-b1)** or explore all **[22 Free Engineering Utilities](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-opus56-mcp-b1)**.
+**EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-opus56-mcp-b1)) is strictly pay-as-you-go in USD with a `$0/mo` subscription floor across `176` platforms, `1,784` structured endpoints starting at `$0.56 / 1K`, and `17` web search/read tools at `$0.6944 / 1K` (failed synchronous calls are not charged).** Model your exact Opus 5.6 / Sonnet 5.6 token vs. data bill live in **[Tool #18: Claude Opus 5.6 & Sonnet 5.6 + MCP Cost Calculator](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-opus56-mcp-b1)** or explore all **[22 Free Engineering Utilities](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-opus56-mcp-b1)**.
 
 ![Opus 5.6 Agent Payload Benchmark: Raw HTML vs Structured MCP](https://social.everyinfra.com/uploads/2026/12/22/924039d855166bab92f693a7d1e17312.png)
 
@@ -18,7 +18,7 @@ That `1M` window makes it tempting to pipe full scraped web pages, YouTube watch
 
 ## 1. Live Byte & Token Benchmark: Raw HTML vs. Structured JSON / Markdown (`Dec 22, 2026 10:07 SGT`)
 
-All measurements below ran uncached today against live origin URLs and production `api.everyinfra.com` (`GET /api/v1/stats.json` confirms **`139` platforms / `1,151` data capabilities / `17` search tools** live; token estimates marked *est.* use a conservative `4 bytes/token` baseline—actual HTML/JS punctuation frequently tokenizes even higher):
+All measurements below ran uncached today against live origin URLs and production `api.everyinfra.com` (`GET /api/v1/stats.json` confirms **`176` platforms / `1,784` data capabilities / `17` search tools** live; token estimates marked *est.* use a conservative `4 bytes/token` baseline—actual HTML/JS punctuation frequently tokenizes even higher):
 
 | Workload Tested | Raw HTML Fetch Size | Clean EveryInfra Route | Clean Response Payload | Compression Ratio | EveryInfra Fee | Estimated Opus 5.6 `$4/MTok` Input Cost (`1K` Runs) |
 |---|---|---|---|---|---|---|
@@ -127,4 +127,4 @@ if __name__ == "__main__":
 
 - **Model your exact monthly token + data savings:** **[Tool #18: Claude Opus 5.6 & Sonnet 5.6 + MCP Data Cost Calculator](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-opus56-mcp-b1)** | **[22 Free Engineering Utilities](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-opus56-mcp-b1)**
 - **Get your scoped Bearer key (`spend_limit_usd` supported):** **[Open EveryInfra Console (`$10` Never-Expiring Start)](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-opus56-mcp-b1)**
-- **Inspect MCP & API Contracts (`139` platforms / `1,151` capabilities):** **[Hosted MCP Setup](https://everyinfra.com/en/mcp-server?ref=c1-opus56-mcp-b1)** · **[API Documentation](https://everyinfra.com/en/docs?ref=c1-opus56-mcp-b1)** · **[USD Pricing](https://everyinfra.com/en/pricing?ref=c1-opus56-mcp-b1)**
+- **Inspect MCP & API Contracts (`176` platforms / `1,784` capabilities):** **[Hosted MCP Setup](https://everyinfra.com/en/mcp-server?ref=c1-opus56-mcp-b1)** · **[API Documentation](https://everyinfra.com/en/docs?ref=c1-opus56-mcp-b1)** · **[USD Pricing](https://everyinfra.com/en/pricing?ref=c1-opus56-mcp-b1)**

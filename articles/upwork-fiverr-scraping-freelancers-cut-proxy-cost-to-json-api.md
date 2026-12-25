@@ -14,13 +14,13 @@ If you deliver custom lead generation, review datasets, or social media exports 
 
 Instead of spinning up residential proxy pools and headless Chromium containers per gig, you can keep your existing Python delivery pipeline clean and route extraction calls through a single REST JSON gateway.
 
-**Quick Reference (`138` Platforms / `1,142` Capabilities · `$0/mo` PAYG USD):** [Open Console](https://everyinfra.com/app?ref=c1-sm1-freelance-b1) | [Browse No-Login Docs](https://everyinfra.com/en/docs?ref=c1-sm1-freelance-b1) | [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-sm1-freelance-b1)
+**Quick Reference (`176` platforms / `1,784` Capabilities · `$0/mo` PAYG USD):** [Open Console](https://everyinfra.com/app?ref=c1-sm1-freelance-b1) | [Browse No-Login Docs](https://everyinfra.com/en/docs?ref=c1-sm1-freelance-b1) | [Hosted Remote MCP](https://everyinfra.com/en/mcp-server?ref=c1-sm1-freelance-b1)
 
 ---
 
 ## Real Unit Economics on a Typical $250–$350 Client Export
 
-Let's price three recurring freelance deliverables using live production rates across **138 platforms and 1,142 endpoints** (`$0/mo` minimum, zero balance expiration, `$10` minimum top-up via Card or USDT):
+Let's price three recurring freelance deliverables using live production rates across **176 platforms and 1,784 endpoints** (`$0/mo` minimum, zero balance expiration, `$10` minimum top-up via Card or USDT):
 
 | Common Client Deliverable | Legacy Self-Hosted Stack Cost & Failure Point | Structured JSON Endpoint & Live Verified Rate (USD) | API Spend for 2,000 Records |
 |---|---|---|---|
@@ -61,7 +61,7 @@ You can inspect every platform slug and `required_params` without signing in via
 
 ## Step 2: Production Python Delivery Script (CSV/JSON Export + Retry Guardrails)
 
-Below is a minimal dependency-free Python `asyncio`-ready client template you can adapt across all 138 platforms to export clean `.csv` / `.jsonl` files directly for clients:
+Below is a minimal dependency-free Python `asyncio`-ready client template you can adapt across all 176 platforms to export clean `.csv` / `.jsonl` files directly for clients:
 
 ```python
 import csv
@@ -123,7 +123,7 @@ if __name__ == "__main__":
 
 Many SMB buyers prefer receiving live data straight inside Google Sheets or running one-off checks without touching a terminal:
 - **Zero-login browser transcript extraction**: Test live [YouTube Transcript extraction](https://everyinfra.com/en/free-tools/youtube-transcript?ref=c1-sm1-freelance-b1) or [TikTok Transcript extraction](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=c1-sm1-freelance-b1) straight in the browser before writing code.
-- **Remote MCP for AI Agents**: Wire a single bearer key once inside Cursor, Claude Code, or Codex (`https://everyinfra.com/en/mcp-server?ref=c1-sm1-freelance-b1`) to query all 138 platforms straight from agent workflows.
+- **Remote MCP for AI Agents**: Wire a single bearer key once inside Cursor, Claude Code, or Codex (`https://everyinfra.com/en/mcp-server?ref=c1-sm1-freelance-b1`) to query all 176 platforms straight from agent workflows.
 
 ---
 
@@ -142,4 +142,4 @@ Benchmark migration savings and test endpoint payloads locally in-browser with z
 
 ---
 
-*Verification note: This benchmark guide was compiled with AI assistance; platform counts (138 platforms / 1,142 capabilities), per-1K USD rates, and Python snippets were verified against live [EveryInfra](https://everyinfra.com/?ref=c1-sm1-freelance-b1) production endpoints before publishing.*
+*Verification note: This benchmark guide was compiled with AI assistance; platform counts (176 platforms / 1,784 capabilities), per-1K USD rates, and Python snippets were verified against live [EveryInfra](https://everyinfra.com/?ref=c1-sm1-freelance-b1) production endpoints before publishing.*

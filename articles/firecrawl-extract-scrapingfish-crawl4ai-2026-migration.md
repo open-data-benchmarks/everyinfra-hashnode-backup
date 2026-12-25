@@ -16,7 +16,7 @@ If your scraper woke up to **`HTTP 410 Gone`** on Firecrawl `/extract` (`POST /v
 - **Stop paying monthly seat & credit bloat taxes**: Route URL markdown reads (`$0.694 / 1K`), SERP discovery (`$0.694 / 1K`), and `138` typed social/commerce APIs (`$0.556–$1.389 / 1K`) through one stateless gateway with **`$0/mo` subscription**, non-expiring USD balance, and **`$0.00` charge on `HTTP 422`** parameter mistakes.
 - **Check exact TCO first**: Use our zero-login [Web Data API TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html) or inspect [Firecrawl Migration Benchmarks](https://everyinfra.com/en/blog/firecrawl-v1-http-410-migration-alternative?ref=c1-sfish-mig-b).
 
-**Quick Migration Links (`138` Platforms · `$0/mo` PAYG USD):** [Firecrawl v1 410 Audit](https://everyinfra.com/en/blog/firecrawl-v1-http-410-migration-alternative?ref=c1-sfish-mig-b) | [API Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-sfish-mig-b) | [Open Console](https://everyinfra.com/app?ref=c1-sfish-mig-b)
+**Quick Migration Links (`176` platforms · `$0/mo` PAYG USD):** [Firecrawl v1 410 Audit](https://everyinfra.com/en/blog/firecrawl-v1-http-410-migration-alternative?ref=c1-sfish-mig-b) | [API Quickstart Docs](https://everyinfra.com/en/docs?ref=c1-sfish-mig-b) | [Open Console](https://everyinfra.com/app?ref=c1-sfish-mig-b)
 
 ---
 

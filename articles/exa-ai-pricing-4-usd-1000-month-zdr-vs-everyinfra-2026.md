@@ -18,7 +18,7 @@ synced_at: 2026-12-23T10:44:41+08:00
 | **Page Markdown Extract** | `$1.00 / 1K` pages (`Contents`) | **`$0.6944 / 1K`** (`read` / `crawl`) | **Single flat rate** |
 | **Minimum Subscription** | Developer PAYG; Growth **`$1,000/mo`** (`$10,000/yr`) | **`$0/mo`** (`$10` non-expiring start) | No annual lock-in |
 | **Compliance & DPA Access** | ZDR/DPA requires **`Growth ($1k/mo)`** or Enterprise; FAQ notes ZDR excludes 3rd-party gateways | Standard standalone [DPA](https://everyinfra.com/en/legal/dpa?ref=c1-hashnode-d-b5) & [Subprocessors](https://everyinfra.com/en/legal/subprocessors?ref=c1-hashnode-d-b5) public for all tiers | Self-serve transparency |
-| **Platform Scope** | Web index, Websets (`$0.10/ACU + $5/1K`), Agent (`$0.012–$1.00/run`) | **17 Search Tools + 145 Social/Ecom/Video Platforms (`1,274` APIs)** | One Bearer key + MCP |
+| **Platform Scope** | Web index, Websets (`$0.10/ACU + $5/1K`), Agent (`$0.012–$1.00/run`) | **17 Search Tools + 145 Social/Ecom/Video Platforms (`1,784` APIs)** | One Bearer key + MCP |
 
 *Note on data handling: EveryInfra publishes standalone DPA and subprocessor disclosures directly (`everyinfra.com/en/legal/dpa`), plus per-API-key USD spend limits, RPM throttling, IP allowlists, and instant revocation; however, like most non-enterprise gateways, standard API responses are sanitized and logged briefly rather than operating a separate ZDR tier. Choose Exa Growth ($1k/mo+) specifically when contractual ZDR directly with Exa is a hard compliance blocker, and avoid assuming ZDR carries over through any third-party proxy.*
 

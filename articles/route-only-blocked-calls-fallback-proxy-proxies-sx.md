@@ -393,7 +393,7 @@ Fourth, security disclosures highlight why proxy buyers must audit IP sourcing. 
 
 When residential IPs still fail JavaScript or TLS checks, move that guarded domain to a structured data API. In our 30-URL benchmark, 11 of 18 protected sites blocked both datacenter and residential home exits completely. Even when a headless browser over residential proxies solves those challenges, bandwidth jumps and HTML parsers break whenever page markup changes.
 
-On December 16, 2026 at 20:23 SGT, the public [EveryInfra capability catalog](https://api.everyinfra.com/api/v1/social/catalog) listed 138 platforms and 1,142 available capabilities. Sixteen capabilities cover hard targets from our benchmark directly. On the same evening, we ran six live calls plus one deliberate parameter-error test against `POST /api/v1/social` across three Singapore time windows (20:25–20:27 SGT, 20:50–20:53 SGT, and 21:12 SGT).
+On December 16, 2026 at 20:23 SGT, the public [EveryInfra capability catalog](https://api.everyinfra.com/api/v1/social/catalog) listed 176 platforms and 1,784 available capabilities. Sixteen capabilities cover hard targets from our benchmark directly. On the same evening, we ran six live calls plus one deliberate parameter-error test against `POST /api/v1/social` across three Singapore time windows (20:25–20:27 SGT, 20:50–20:53 SGT, and 21:12 SGT).
 
 | Time (December 16, 2026 SGT) | Capability | Parameters | HTTP | Elapsed | Items | `charged_usd` |
 | --- | --- | --- | --- | --- | --- | --- |
