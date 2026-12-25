@@ -3,7 +3,7 @@ title: "Silent HTTP 200 Bot Checks & MCP Token Bloat (9.47M Checks, 156 Platform
 slug: silent-http-200-bot-checks-mcp-token-bloat-2026-audit
 canonical_url: https://everyinfra.hashnode.dev/silent-http-200-bot-checks-mcp-token-bloat-2026-audit
 hashnode_url: https://everyinfra.hashnode.dev/silent-http-200-bot-checks-mcp-token-bloat-2026-audit
-synced_at: 2026-12-24T00:43:52+08:00
+synced_at: 2026-12-25T14:33:06+08:00
 ---
 
 # Silent HTTP 200 Bot Checks, MCP Token Bloat & The 156-Platform Audit (Dec 24, 2026)
@@ -63,7 +63,7 @@ Three cross-market traps caught teams budgeting 2027 scraping pipelines:
 - **Overnight vendor tier splits**: On December 21, 2026, managed browser interaction on legacy stacks jumped from `2` to `7` units/min whenever natural-language prompts ran (**`+250%`**, `3.5x`), underscoring why deterministic flows belong on flat structured REST.
 - **Cross-engine search divergence**: While ChatGPT Search slashed Reddit citations **`99.4%`** (July–November) in favor of docs and GitHub repos, Google AI Mode ranks YouTube `#1` (`5.03%`) and Reddit `#2` (`4.27%`, **`9.29%`** combined, **`94.1%`** outside organic Top 10).
 
-All live EveryInfra REST measurements taken `2026-12-24 00:39 SGT` confirm pure USD billing (`$0/mo`, non-expiring from `$10` USD, `10%–30%` 30d rolling tiers at `$500`/`$1K`/`$2K`):
+All live EveryInfra REST measurements taken `2026-12-24 00:39 SGT` confirm pure USD billing (`$0/mo`, non-expiring from `$10` USD, single top-up bonuses `$100->+$10` to `$5,000->+$1,500`, list pricing):
 
 | Endpoint / Probe (`2026-12-24 00:39 SGT`) | HTTP | Latency | Returned Items | Settled Cost (USD) | Request ID |
 | --- | ---: | ---: | ---: | ---: | --- |
