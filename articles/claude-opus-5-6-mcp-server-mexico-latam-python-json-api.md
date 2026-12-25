@@ -89,5 +89,5 @@ if __name__ == "__main__":
     print(msg.content[0].text)
 ```
 
-- **Empieza gratis (`$0/mes`, recarga minima `$10 USD` sin vencimiento + `10%–30%` de descuento automatico por volumen en 30 dias):** **[Abrir Consola EveryInfra](https://everyinfra.com/app?ref=c1-mx-mcp-a)**
+- **Empieza gratis (`$0/mes`, recarga minima `$10 USD` sin vencimiento + bonos por recarga unica desde `$100 -> +$10` hasta `$5,000 -> +$1,500` (llamadas a tarifa de lista)):** **[Abrir Consola EveryInfra](https://everyinfra.com/app?ref=c1-mx-mcp-a)**
 - **Guias MCP & Documentacion en Espanol:** **[Servidor MCP](https://everyinfra.com/es/mcp-server?ref=c1-mx-mcp-a)** · **[Docs API](https://everyinfra.com/es/docs?ref=c1-mx-mcp-a)** · **[TikTok API](https://everyinfra.com/es/tiktok-api?ref=c1-mx-mcp-a)** · **[YouTube API](https://everyinfra.com/es/youtube-api?ref=c1-mx-mcp-a)** · **[Precios USD](https://everyinfra.com/es/pricing?ref=c1-mx-mcp-a)**
