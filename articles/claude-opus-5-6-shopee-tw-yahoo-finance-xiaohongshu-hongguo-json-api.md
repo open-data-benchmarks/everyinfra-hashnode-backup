@@ -3,7 +3,7 @@ title: "Claude Opus 5.6 實戰串接 Shopee 台灣 / Yahoo Finance (2330.TW) / �
 slug: claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
 canonical_url: https://everyinfra.hashnode.dev/claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
 hashnode_url: https://everyinfra.hashnode.dev/claude-opus-5-6-shopee-tw-yahoo-finance-xiaohongshu-hongguo-json-api
-synced_at: 2026-12-22T10:16:53+08:00
+synced_at: 2026-12-25T14:33:12+08:00
 ---
 
 Anthropic 剛剛推出 **[Claude Opus 5.6 與 Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**，帶來 `1M` Token 上下文與 `128K` 輸出上限（Opus 5.6 `$4 / $20` MTok、Sonnet 5.6 `$2 / $10` MTok），視覺、空間與影音/網頁工作流能力大幅升級。但在台灣與香港開發電商監測、台股分析或短影音內容 Agent 時，許多團隊依舊卡在同一個瓶頸：**雲端機房抓蝦皮台灣、Yahoo Finance、小紅書、紅果短劇頻頻觸發風控，或直接塞整包生 HTML 讓 Opus 5.6 空燒 `$4/MTok` 輸入費用。**
@@ -92,5 +92,5 @@ if __name__ == "__main__":
 }
 ```
 
-- **立即啟用 `$0/月` 控制台（最低 `$10` 儲值永久有效，30 日累計享 `10%–30%` 自動階梯折扣）**：**[前往 EveryInfra 控制台](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-zhtw-bore-b1)**
+- **立即啟用 `$0/月` 控制台（最低 `$10` 儲值永久有效，單筆儲值享 `$100` 送 `$10` 至 `$5,000` 送 `$1,500` 永久贈額（依定價表扣費））**：**[前往 EveryInfra 控制台](https://everyinfra.com/app?utm_source=hashnode&utm_campaign=c1-zhtw-bore-b1)**
 - **先用瀏覽器算成本**：**[Tool #18：Claude 5.6 + MCP 試算機](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-zhtw-bore-b1)** · **[Hosted MCP 文件](https://everyinfra.com/zh/mcp-server?ref=c1-zhtw-bore-b1)**
