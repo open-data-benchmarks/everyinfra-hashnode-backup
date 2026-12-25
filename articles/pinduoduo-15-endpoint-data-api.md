@@ -10,7 +10,7 @@ synced_at: 2026-12-22T00:13:32+08:00
 
 ![Pinduoduo Sync REST Architecture and 50-SKU Subsidy Batching](https://social.everyinfra.com/uploads/2026/12/20/a61313f42dc36c2d7fd0b59fbbe9f525.jpg)
 
-EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1)) operates strictly on pure USD pay-as-you-go billing (`$0/mo` subscription, `$10` minimum non-expiring prepaid wallet, and automatic `10%–30%` monthly volume discounts at `$500` / `$1,000` / `$2,000` USD monthly spend). All `16` endpoint schemas, required inputs, pagination limits, and unit prices below were verified against `GET https://api.everyinfra.com/api/v1/social/catalog?platform=pinduoduo` on December 20, 2026 (`15:23 SGT`).
+EveryInfra ([everyinfra.com/app](https://everyinfra.com/app?ref=c1-pdd-hashnode-b1&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-pdd-b1)) operates strictly on pure USD pay-as-you-go billing (`$0/mo` subscription, `$10` minimum non-expiring prepaid wallet, list-price API billing, and non-expiring single top-up bonuses from `$100 -> +$10` up to `$5,000 -> +$1,500`). All `16` endpoint schemas, required inputs, pagination limits, and unit prices below were verified against `GET https://api.everyinfra.com/api/v1/social/catalog?platform=pinduoduo` on December 20, 2026 (`15:23 SGT`).
 
 ## Complete 16-Endpoint Pinduoduo Sync Catalog (Pure USD Pricing)
 
