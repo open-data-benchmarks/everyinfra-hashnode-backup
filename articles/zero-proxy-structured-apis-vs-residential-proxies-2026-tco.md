@@ -108,4 +108,4 @@ Plug your exact monthly request volume, GB proxy bandwidth, and monthly plan flo
 - **[Tool #3: Flat USD Web Data API Cost & TCO Calculator](https://everyinfra.github.io/everyinfra-browser-extension/api-tco-calculator.html?ref=c1-noproxy-tco-a)**
 - **[21-Tool Open Browser Utility Hub](https://everyinfra.github.io/everyinfra-browser-extension/?ref=c1-noproxy-tco-a)**
 
-**[View Pricing & Top-Up Bonuses (`$0/mo` Base)](https://everyinfra.com/en/pricing?ref=c1-noproxy-tco-a)** · **[Open Free PAYG Console ($10 Never-Expiring Start)](https://everyinfra.com/app?ref=c1-noproxy-tco-a)** · **[Browse All 139 Platform Docs](https://everyinfra.com/en/docs?ref=c1-noproxy-tco-a)**
+**[View Pricing & Top-Up Bonuses (`$0/mo` Base)](https://everyinfra.com/en/pricing?ref=c1-noproxy-tco-a)** · **[Open Free PAYG Console ($10 Never-Expiring Start)](https://everyinfra.com/app?ref=c1-noproxy-tco-a)** · **[Browse All 176 Platform Docs](https://everyinfra.com/en/docs?ref=c1-noproxy-tco-a)**
