@@ -114,4 +114,4 @@ if __name__ == "__main__":
 
 Want to forecast combined Opus 5.6 (`$4/$20` Mtok) / Sonnet 5.6 (`$2/$10` Mtok) context spend alongside flat-USD MCP data calls, or convert existing `curl` commands? Use **[Tool #18: Claude 5.6 + 176-platform MCP Cost Calculator](https://everyinfra.github.io/everyinfra-browser-extension/claude-5-6-mcp-cost-calculator.html?ref=c1-claude56-mcp-a)** and **[Tool #6: cURL to API / MCP Converter](https://everyinfra.github.io/everyinfra-browser-extension/curl-to-api-mcp.html?ref=c1-claude56-mcp-a)**.
 
-**[Open Hosted MCP Overview](https://everyinfra.com/en/mcp-server?ref=c1-claude56-mcp-a)** · **[Get Instant PAYG Key ($0/mo Base)](https://everyinfra.com/app?ref=c1-claude56-mcp-a)** · **[Browse All 138 Platform Docs](https://everyinfra.com/en/docs?ref=c1-claude56-mcp-a)**
+**[Open Hosted MCP Overview](https://everyinfra.com/en/mcp-server?ref=c1-claude56-mcp-a)** · **[Get Instant PAYG Key ($0/mo Base)](https://everyinfra.com/app?ref=c1-claude56-mcp-a)** · **[Browse All 176 Platform Docs](https://everyinfra.com/en/docs?ref=c1-claude56-mcp-a)**
