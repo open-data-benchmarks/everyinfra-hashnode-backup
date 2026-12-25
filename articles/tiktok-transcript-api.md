@@ -42,7 +42,7 @@ Across million-scale TikTok and Douyin ingestion pipelines (`1.01M` Douyin check
 
 ## 3. USD Pricing Parity & Hidden Cost Audit
 
-Rounding 20-second uncaptioned clips up to 1 full minute (`10x` multipliers or expiring `2 units/min` pools) turns an innocent `"from $17/mo"` plan into thousands of dollars once batches cross `100K` videos. By filtering uncaptioned tracks first and pairing API ingest with local tools when needed, teams preserve pure `$0.556 / 1K` unit economics (`10%–30%` automatic volume tiers at `$500`/`$1K`/`$2K` monthly spend).
+Rounding 20-second uncaptioned clips up to 1 full minute (`10x` multipliers or expiring `2 units/min` pools) turns an innocent `"from $17/mo"` plan into thousands of dollars once batches cross `100K` videos. By filtering uncaptioned tracks first and pairing API ingest with local tools when needed, teams preserve pure `$0.556 / 1K` list-price economics (with non-expiring single top-up bonuses from `$100 -> +$10` up to `$5,000 -> +$1,500`).
 
 ## 4. Silent HTTP 200 Failures & Free Zero-Login Tools
 
