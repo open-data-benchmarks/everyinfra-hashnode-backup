@@ -30,7 +30,7 @@ Todas as medicoes abaixo foram executadas ao vivo contra origens publicas e `htt
 
 ## 2. Configuracao MCP em Linux / Cursor / Claude Code (Sem Assinatura Mensal)
 
-Em vez de pagar `$49–$499/mes` fixos com IOF recorrente todo mes mesmo quando o pipeline roda pouco, voce carrega a partir de `$10` (saldo que **nunca expira**, com descontos cumulativos automaticos em 30 dias: `10%` em `$500`, `20%` em `$1,000`, `30%` em `$2,000`) e aplica teto rigido por chave (`spend_limit_usd` -> `HTTP 403 key_spend_limit_reached`):
+Em vez de pagar `$49–$499/mes` fixos com IOF recorrente todo mes mesmo quando o pipeline roda pouco, voce carrega a partir de `$10` (saldo que **nunca expira**, chamadas na tarifa de lista e bonus por recarga unica: `+$10` em `$100`, `+$75` em `$500`, `+$200` em `$1,000`, `+$750` em `$3,000`, `+$1,500` em `$5,000`) e aplica teto rigido por chave (`spend_limit_usd` -> `HTTP 403 key_spend_limit_reached`):
 
 ```json
 {
