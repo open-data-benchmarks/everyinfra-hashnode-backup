@@ -150,12 +150,12 @@ Keep five operational rules from the [OpenAPI 3.1 specification](https://api.eve
 1. **Pass `Idempotency-Key` on every async dispatch**: `POST /api/v1/social` returns `HTTP 202` + `job_id` immediately (usually completing in `1–4` minutes via read-only status polling on `GET /api/v1/jobs/{job_id}`, which does not count toward per-minute rate limits). Because automatic server deduplication aligns to fixed 5-minute UTC clock windows, sending an explicit `Idempotency-Key` header prevents double submissions across window boundaries.
 1. **Scope `country` and `language` strictly by engine**: Two-letter `country` codes (`us`, `gb`, `es`, `mx`, `jp`, `de`, etc. across `40` supported markets) route `chatgpt`, `gemini`, `google_ai_mode`, and `google_ai_overview`, while `copilot` and `perplexity` do not accept `country` and omit it from output rows. `language` applies exclusively to `google_ai_overview`.
 1. **Rely on `HTTP 422` pre-billing schema checks**: Typoing an engine slug (`req_5f20581ff4954b58`) or omitting `prompts` fails in `~164 ms` with `HTTP 422` before any job enters the queue—protecting your agency wallet at **`$0.00`**.
-1. **Apply monthly top-up discounts as your client book scales**: Beyond the `$10` non-expiring minimum top-up, cumulative monthly deposits of **`$500` (`10%` off -> `$1.125/1K`), `$1,000` (`20%` off -> `$1.00/1K`), and `$2,000` (`30%` off -> `$0.875/1K`)** reduce high-volume agency unit costs automatically.
+1. **Scale client books with non-expiring single top-up bonuses**: Beyond the `$10` non-expiring minimum top-up, API calls meter cleanly at `$1.25 / 1K` list price while single top-ups unlock extra non-expiring credit: **`$100 -> +$10`, `$500 -> +$75`, `$1,000 -> +$200`, `$3,000 -> +$750`, and `$5,000 -> +$1,500`**.
 
 Run this quick `curl` sanity suite in terminal to check live directory totals, validate the `HTTP 422` pre-billing schema error guard (`req_5f20581ff4954b58`), and trigger one idempotent multi-engine batch:
 
 ```bash
-# 1. Read live platform/capability counts & discount tiers ($0.00)
+# 1. Read live platform/capability counts & pricing metadata ($0.00)
 curl -sS "https://api.everyinfra.com/api/v1/stats.json" | python3 -m json.tool
 
 # 2. Verify HTTP 422 schema guard on invalid engine (bills $0.00 pre-queue)
