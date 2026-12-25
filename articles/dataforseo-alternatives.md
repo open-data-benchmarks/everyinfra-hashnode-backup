@@ -32,7 +32,7 @@ When replacing DataForSEO's **`$2.00/1K`** synchronous Live SERP tier (`$0.60/1K
 | Benchmark Metric (`2026-12-24` SGT) | EveryInfra `/api/v1/search` (`web`) | DataForSEO Live Mode | Notes & Proof (`req_id` / Pricing) |
 | --- | --- | --- | --- |
 | Live Synchronous Cost / 1K | **`$0.694 / 1K`** (`Bing $0.556/1K`) | `$2.00 / 1K` (Standard queue `$0.60/1K`) | Probe `req_dc63c797a24e4b4d` (`2,847.1 ms`, `5` SERPs) |
-| Minimum Entry Deposit | **`$10` USD** (`$0/mo`, non-expiring) | `$50` USD minimum top-up | Auto `10–30%` discount at `$500`/`$1K`/`$2K` |
+| Minimum Entry Deposit | **`$10` USD** (`$0/mo`, non-expiring) | `$50` USD minimum top-up | Single top-up bonus (`$100->+$10` to `$5,000->+$1,500`; list price calls) |
 | Schema Parameter Guard | **`HTTP 422` in `195.5 ms` (`$0.00`)** | Task queue validation | `query` → suggests `q` cleanly (`req_115375f7c99c4b5b`) |
 | Page Reading & Markdown | Built-in `tool="read"` (`$0.694/1K`) | Separate crawl / content endpoint | `req_5a165497a68a47c0` (`2,695.2 ms`) |
 
