@@ -381,8 +381,8 @@ Under [pricing page](https://everyinfra.com/app?ref=c1-hashnode-b-b2&utm_source=
 | `$1` Free Trial | Star 2 specified GitHub repos, claim in console; valid 24h | 74 calls | 180 calls | 52 pairs (104 calls) | 0.10 days (debugging) | Default 60 RPM account-wide |
 | `$10` Starter Min | Single minimum top-up; paid balance never expires | 740 calls | 1,800 calls | 524 pairs (1,048 calls) | 1.05 days | Default 60 RPM account-wide |
 | `$50` Growth | Paid balance never expires | 3,703 calls | 9,000 calls | 2,623 pairs (5,246 calls) | 5.25 days | Cumulative `$50` raises account to 180 RPM |
-| `$285.83` (30-Day Bill) | Exact total for 15,000 Taobao + 15,000 Xiaohongshu calls | 15,000 calls (`$202.50`) | 15,000 calls (`$83.33`) | 15,000 pairs (30,000 calls) | 30.00 days | Cumulative `$150` raises account to 600 RPM; list price applies under `$500` |
-| `$500` Pro | Calendar-month top-up of `$500` triggers volume tier | 37,037 calls (pre-discount) | 90,000 calls (pre-discount) | 26,239 pairs (pre-discount) | 52.5 days at list price; ~58 days with 10% calendar-month discount | 10% off at `$500`/mo, 20% at `$1,000`, 30% at `$2,000` |
+| `$285.83` (30-Day Bill) | Exact total for 15,000 Taobao + 15,000 Xiaohongshu calls | 15,000 calls (`$202.50`) | 15,000 calls (`$83.33`) | 15,000 pairs (30,000 calls) | 30.00 days | Cumulative `$150` raises account to 600 RPM; calls bill at list price |
+| `$500` Pro | Single `$500` top-up adds `+$75` non-expiring bonus (`$575` balance) | 42,592 calls (list w/ `$575`) | 103,500 calls (list w/ `$575`) | 30,174 pairs (list w/ `$575`) | ~60.3 days (`$575` balance at list price) | Single top-up bonuses: `$100->+$10`, `$500->+$75`, `$1K->+$200`, `$3K->+$750`, `$5K->+$1,500` |
 
 ![Horizontal bar chart comparing call capacity across $1 free trial, $10 minimum top-up, and $50 (180 RPM tier) levels: Taobao-only runs reach 74, 740, and 3,703 calls; Xiaohongshu-only runs reach 180, 1,800, and 9,000 calls; 1:1 mixed workloads reach 52, 524, and 2,623 paired queries.](https://everyinfra.com/articles/capability-denied-trial-key-error/fig-06-topup-runway-chart.en.light.svg)
 
