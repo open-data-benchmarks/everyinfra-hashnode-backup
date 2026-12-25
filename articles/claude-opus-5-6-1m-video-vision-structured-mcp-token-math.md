@@ -116,10 +116,10 @@ if __name__ == "__main__":
     print(analyze_with_opus_56("https://www.youtube.com/watch?v=d2ePTf5T8Ws"))
 ```
 
-### Hybrid Opus 5.6 + Sonnet 5.6 Cost Split + Automatic Volume Discounts
+### Hybrid Opus 5.6 + Sonnet 5.6 Cost Split + Single Top-Up Bonuses
 
 - **Model tiering (`Tool #18`):** Route extraction, filtering, and link triage to **`claude-sonnet-5-6` (`$2 / $10` MTok)** with low effort, and reserve **`claude-opus-5-6` (`$4 / $20` MTok)** for deep video/spatial synthesis over pre-cleaned JSON packets.
-- **Data tiering (`$0/mo` PAYG USD):** EveryInfra balances start at **`$10` and never expire**, with automatic **rolling 30-day cumulative top-up discounts** (`10%` off at `$500` -> `$0.500/1K` data / `$0.625/1K` search; `20%` off at `$1,000` -> `$0.444/1K` / `$0.556/1K`; `30%` off at `$2,000` -> `$0.389/1K` / `$0.486/1K`).
+- **Data tiering (`$0/mo` PAYG USD):** EveryInfra balances start at **`$10` and never expire**, API calls bill at flat catalog list price (starting at `$0.556/1K` social data and `$0.694/1K` search), and single top-ups unlock non-expiring bonus credit (`$100 -> +$10`, `$500 -> +$75`, `$1,000 -> +$200`, `$3,000 -> +$750`, `$5,000 -> +$1,500`).
 
 ---
 
