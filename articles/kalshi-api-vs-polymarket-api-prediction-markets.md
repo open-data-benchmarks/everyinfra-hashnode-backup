@@ -3,15 +3,16 @@ title: "Kalshi API vs Polymarket API: Rate Limits, Signing & Unified Odds Benchm
 slug: kalshi-api-vs-polymarket-api-prediction-markets
 canonical_url: https://everyinfra.com/en/blog/kalshi-api-vs-polymarket-api-prediction-markets
 hashnode_url: https://everyinfra.hashnode.dev/kalshi-api-vs-polymarket-api-prediction-markets
-synced_at: 2026-12-23T01:25:24+08:00
+synced_at: 2026-12-26T22:52:14+08:00
 ---
 
-> **Verified Live Benchmark & Multi-Language Editions (`2026-12-23` · `176` platforms / `1,784` Capabilities / `17` AI Search Tools · `/market/search-seo`: `69` SEO / GEO Capabilities):**
+> **Verified Live Benchmark & Multi-Language Editions (`2026-12-26` · `176` Platforms / `1,820` Capabilities [`Data APIs 156/1,751 · SEO / GEO 20/69`] · `17` AI Search Tools):**
 > - **English Original (Canonical):** [Kalshi API vs Polymarket API: Rate Limits, Signing & Unified Odds Benchmark](https://everyinfra.com/en/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
 > - **中文完整版:** [everyinfra.com/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
 > - **Edición en Español:** [everyinfra.com/es/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/es/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
 > - **日本語完全版:** [everyinfra.com/ja/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/ja/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
-> - **Free Zero-Login Utility:** [Kalshi & Polymarket Odds JSON Builder](https://everyinfra.github.io/everyinfra-browser-extension/kalshi-polymarket-odds-json-builder.html?ref=c1-hashnode-b-b3) · [Generate PAYG API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
+> - **Billing & Year-End Top-Up Bonus (`+5pp`, Dec 25, 2026 – Jan 3, 2027):** `$0/mo` PAYG USD · **Failed synchronous calls are not charged** · `$100+$15` / `$250+$50` / `$500+$125` / `$1,000+$300` / `$5,000+$1,750`
+> - **Free Zero-Login Utility:** [Kalshi & Polymarket Odds JSON Builder](https://everyinfra.github.io/everyinfra-browser-extension/kalshi-polymarket-odds-json-builder.html?ref=c1-hashnode-b-b3) · [Generate PAYG API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3&ui_locales=en)
 
 | Dimension | Kalshi Official API v2 | Polymarket Official Multi-Surface APIs | EveryInfra Unified Prediction Markets API |
 | --- | --- | --- | --- |
@@ -426,4 +427,4 @@ Verification note: Live numbers and rate-limit figures were compiled with AI ass
 ### Multi-Language Links & Live Tooling (`EveryInfra · $0/mo Pay-As-You-Go USD`)
 
 - [English Edition](https://everyinfra.com/en/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3) | [中文版](https://everyinfra.com/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3) | [Español](https://everyinfra.com/es/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3) | [日本語](https://everyinfra.com/ja/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
-- [Free Companion Tool: Kalshi & Polymarket Odds JSON Builder](https://everyinfra.github.io/everyinfra-browser-extension/kalshi-polymarket-odds-json-builder.html?ref=c1-hashnode-b-b3) | [Get API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
+- [Free Companion Tool: Kalshi & Polymarket Odds JSON Builder](https://everyinfra.github.io/everyinfra-browser-extension/kalshi-polymarket-odds-json-builder.html?ref=c1-hashnode-b-b3) | [Get API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3&ui_locales=en)
