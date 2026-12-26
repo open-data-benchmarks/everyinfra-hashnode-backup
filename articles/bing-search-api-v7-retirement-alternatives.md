@@ -3,7 +3,7 @@ title: "Bing Search API v7 Retirement Alternatives (2026 Audit)"
 slug: bing-search-api-v7-retirement-alternatives
 canonical_url: https://everyinfra.com/en/blog/bing-search-api-v7-retirement-alternatives
 hashnode_url: https://everyinfra.hashnode.dev/bing-search-api-v7-retirement-alternatives
-synced_at: 2026-12-26T22:52:14+08:00
+synced_at: 2026-12-26T22:53:33+08:00
 ---
 
 > **Verified Platform Baseline (`2026-12-26` · `176` Platforms / `1,820` Capabilities [`Data APIs 156/1,751 · SEO / GEO 20/69`] · `17` AI Search Tools):**  
@@ -132,7 +132,7 @@ Using verified pricing published as of `2026-12-21` (with all third-party rates 
 
 | Provider & Plan (`2026-12-21` Audited) | `10,000` calls/mo | `100,000` calls/mo | `1,000,000` calls/mo | Billing Mechanics & Operational Caveats |
 | --- | --- | --- | --- | --- |
-| **EveryInfra `bing/search`** ([`/en/pricing`](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b3)) | **`$5.56`** | **`$55.60`** | **`$556.00`** (uniform base rate) | `$10` min top-up, non-expiring; instant bonus balance on single top-ups (`+$10` at `$100` up to `+$1,500` at `$5,000`; `$500` adds `+$75` for `$575`) |
+| **EveryInfra `bing/search`** ([`/en/pricing`](https://everyinfra.com/en/pricing?ref=c1-hashnode-c-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-c-b3)) | **`$5.56`** | **`$55.60`** | **`$556.00`** (uniform base rate) | `$10` min top-up, non-expiring; instant bonus balance on single top-ups (Holiday `+5pp` Dec 25 – Jan 3: `+$15` at `$100` up to `+$1,750` at `$5,000`; `$500` adds `+$125` for `$625`) |
 | **Bright Data SERP API** ([pricing](https://brightdata.com/pricing)) | `$10.00–$15.00` | `$100.00–$150.00` | `$1,000–$1,500` | Manual KYC gating; `2026-12-01` 31-country ban enforced on 3-day notice |
 | **Firecrawl Search** ([pricing](https://www.firecrawl.dev/pricing)) | `$76.00` (`Hobby` rate) | `$198.00` (`Standard` mo) | `$1,596` (`Scale` tier rate) | Consumes `2` quota units/search; monthly plans cost `18%–25%` more than annual & expire |
 | **Microsoft Web IQ / Grounding** ([Bing APIs](https://www.microsoft.com/en-us/bing/apis)) | `$70.00–$140.00` | `$700.00–$1,400.00` | `$7,000–$14,000` | Adds Foundry LLM token spend; prohibits direct raw SERP data extraction |

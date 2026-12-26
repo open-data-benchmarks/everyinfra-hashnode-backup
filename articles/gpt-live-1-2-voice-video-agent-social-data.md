@@ -3,7 +3,7 @@ title: "GPT-Live-1.2 Voice & Video Agents with External Data"
 slug: gpt-live-1-2-voice-video-agent-social-data
 canonical_url: https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data
 hashnode_url: https://everyinfra.hashnode.dev/gpt-live-1-2-voice-video-agent-social-data
-synced_at: 2026-12-26T22:52:14+08:00
+synced_at: 2026-12-26T22:53:33+08:00
 ---
 
 > **Verified Platform Baseline (`2026-12-26` · `176` Platforms / `1,820` Capabilities [`Data APIs 156/1,751 · SEO / GEO 20/69`] · `17` AI Search Tools):**  
@@ -94,7 +94,7 @@ Below is the complete verbatim audit ledger covering successful payloads, empty/
 | `search/web` (`data`-only scoped key) | **`403`** | **`0.129s`** | `scope_denied` listing `allowed product lines: data` | **`$0.000000`** | Stops hopeless retries before they waste voice minutes |
 | `naver/search` (transient source probe `22:38`) | **`503`** | **`0.581s`** | `unavailable` (`retry_after: 900`, `refunded`) | **`$0.000000`** | Explicit `900s` backoff directive avoids blocking the call |
 
-Querying the unauthenticated catalog metrics endpoint [`GET /api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json) confirms the live inventory behind that single key: `157` platforms, `873` structured data capabilities, and `17` search tools backed by one non-expiring USD wallet (`$10` minimum top-up, starting from `$0.000556/call` or `$0.56/1K` at uniform per-call USD prices, plus instant non-expiring bonus balance on single-transaction top-ups: `$100` `+$10`, `$500` `+$75`, `$1,000` `+$200`, `$3,000` `+$750`, and `$5,000` `+$1,500`).
+Querying the unauthenticated catalog metrics endpoint [`GET /api/v1/stats.json`](https://api.everyinfra.com/api/v1/stats.json) confirms the live inventory behind that single key: `176` platforms, `1,820` capabilities (`Data APIs 156/1,751 · SEO / GEO 20/69`), and `17` AI search tools backed by one non-expiring USD wallet (`$10` minimum top-up, starting from `$0.000556/call` or `$0.56/1K` at uniform per-call USD prices, plus Year-End Holiday `+5pp` non-expiring top-up bonus Dec 25, 2026 – Jan 3, 2027: `$100` `+$15`, `$250` `+$50`, `$500` `+$125`, `$1,000` `+$300`, and `$5,000` `+$1,750`).
 
 ---
 
