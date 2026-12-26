@@ -3,7 +3,7 @@ title: "Kalshi API vs Polymarket API: Rate Limits, Signing & Unified Odds Benchm
 slug: kalshi-api-vs-polymarket-api-prediction-markets
 canonical_url: https://everyinfra.com/en/blog/kalshi-api-vs-polymarket-api-prediction-markets
 hashnode_url: https://everyinfra.hashnode.dev/kalshi-api-vs-polymarket-api-prediction-markets
-synced_at: 2026-12-26T22:52:14+08:00
+synced_at: 2026-12-27T02:18:04+08:00
 ---
 
 > **Verified Live Benchmark & Multi-Language Editions (`2026-12-26` · `176` Platforms / `1,820` Capabilities [`Data APIs 156/1,751 · SEO / GEO 20/69`] · `17` AI Search Tools):**
@@ -11,7 +11,7 @@ synced_at: 2026-12-26T22:52:14+08:00
 > - **中文完整版:** [everyinfra.com/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
 > - **Edición en Español:** [everyinfra.com/es/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/es/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
 > - **日本語完全版:** [everyinfra.com/ja/blog/kalshi-api-vs-polymarket-api-prediction-markets](https://everyinfra.com/ja/blog/kalshi-api-vs-polymarket-api-prediction-markets?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3)
-> - **Billing & Year-End Top-Up Bonus (`+5pp`, Dec 25, 2026 – Jan 3, 2027):** `$0/mo` PAYG USD · **Failed synchronous calls are not charged** · `$100+$15` / `$250+$50` / `$500+$125` / `$1,000+$300` / `$5,000+$1,750`
+> - **Billing & Year-End Top-Up Bonus (`+5pp`, Dec 25, 2026 – Jan 3, 2027):** `$0/mo` PAYG USD · **Failed synchronous calls are not charged** · `$100+$15` / `$500+$100` / `$1,000+$250` / `$3,000+$900` / `$5,000+$1,750`
 > - **Free Zero-Login Utility:** [Kalshi & Polymarket Odds JSON Builder](https://everyinfra.github.io/everyinfra-browser-extension/kalshi-polymarket-odds-json-builder.html?ref=c1-hashnode-b-b3) · [Generate PAYG API Key (`/app`)](https://everyinfra.com/app?ref=c1-hashnode-b-b3&utm_source=hashnode&utm_medium=syndication&utm_campaign=c1-hashnode-b-b3&ui_locales=en)
 
 | Dimension | Kalshi Official API v2 | Polymarket Official Multi-Surface APIs | EveryInfra Unified Prediction Markets API |
